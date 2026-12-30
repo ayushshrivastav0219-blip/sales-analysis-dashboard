@@ -1,0 +1,3001 @@
+customer_id,customer_name,region,state,signup_date,segment
+C10000,Customer 0000,Midwest,Illinois,2023-04-18,Mid
+C10001,Customer 0001,South,Florida,2023-12-24,No completed orders
+C10002,Customer 0002,Midwest,Michigan,2023-12-30,Low
+C10003,Customer 0003,West,Washington,2022-06-27,Mid
+C10004,Customer 0004,Midwest,Illinois,2022-01-07,No completed orders
+C10005,Customer 0005,Midwest,Illinois,2022-07-20,No completed orders
+C10006,Customer 0006,Midwest,Illinois,2023-10-02,Mid
+C10007,Customer 0007,South,Georgia,2023-08-17,Mid
+C10008,Customer 0008,Northeast,New York,2022-03-14,No completed orders
+C10009,Customer 0009,South,Florida,2022-04-28,Low
+C10010,Customer 0010,Northeast,New York,2023-02-16,Low
+C10011,Customer 0011,South,Florida,2023-04-28,Mid
+C10012,Customer 0012,West,Colorado,2023-12-19,No completed orders
+C10013,Customer 0013,Northeast,Massachusetts,2023-07-06,Mid
+C10014,Customer 0014,Northeast,Massachusetts,2022-06-04,VIP
+C10015,Customer 0015,South,Texas,2022-01-28,No completed orders
+C10016,Customer 0016,South,Texas,2023-04-08,Mid
+C10017,Customer 0017,Midwest,Michigan,2023-02-09,Low
+C10018,Customer 0018,Midwest,Illinois,2023-11-04,High
+C10019,Customer 0019,West,Washington,2023-02-25,No completed orders
+C10020,Customer 0020,Midwest,Illinois,2023-01-01,Mid
+C10021,Customer 0021,South,Texas,2022-08-10,No completed orders
+C10022,Customer 0022,West,Washington,2022-03-04,No completed orders
+C10023,Customer 0023,Northeast,Pennsylvania,2023-10-02,Low
+C10024,Customer 0024,Northeast,New York,2023-08-27,Low
+C10025,Customer 0025,Northeast,Pennsylvania,2022-04-29,No completed orders
+C10026,Customer 0026,West,Washington,2023-05-29,Mid
+C10027,Customer 0027,South,Georgia,2022-09-23,No completed orders
+C10028,Customer 0028,Northeast,New York,2022-11-16,Low
+C10029,Customer 0029,South,Georgia,2023-09-12,No completed orders
+C10030,Customer 0030,Northeast,New York,2023-09-07,High
+C10031,Customer 0031,Midwest,Michigan,2022-05-20,Mid
+C10032,Customer 0032,South,Florida,2022-08-13,High
+C10033,Customer 0033,South,Florida,2023-08-23,Low
+C10034,Customer 0034,South,Texas,2023-11-01,No completed orders
+C10035,Customer 0035,Midwest,Ohio,2022-02-27,Mid
+C10036,Customer 0036,South,Texas,2023-09-01,High
+C10037,Customer 0037,Northeast,Massachusetts,2022-12-24,VIP
+C10038,Customer 0038,Northeast,Pennsylvania,2023-03-07,High
+C10039,Customer 0039,West,California,2022-02-24,Mid
+C10040,Customer 0040,West,California,2023-05-12,Low
+C10041,Customer 0041,Midwest,Illinois,2023-05-10,No completed orders
+C10042,Customer 0042,South,Texas,2023-04-29,Mid
+C10043,Customer 0043,West,California,2023-08-01,No completed orders
+C10044,Customer 0044,West,California,2023-11-22,High
+C10045,Customer 0045,Midwest,Ohio,2023-09-13,Mid
+C10046,Customer 0046,South,Texas,2023-06-28,Low
+C10047,Customer 0047,South,Georgia,2023-12-18,Low
+C10048,Customer 0048,Northeast,Pennsylvania,2023-05-08,No completed orders
+C10049,Customer 0049,West,Colorado,2023-05-06,Mid
+C10050,Customer 0050,South,Florida,2023-01-31,Low
+C10051,Customer 0051,Northeast,New York,2023-07-16,No completed orders
+C10052,Customer 0052,South,Georgia,2022-02-22,VIP
+C10053,Customer 0053,Midwest,Illinois,2023-01-05,No completed orders
+C10054,Customer 0054,Northeast,Massachusetts,2022-11-07,Mid
+C10055,Customer 0055,West,Washington,2023-10-29,Low
+C10056,Customer 0056,West,Colorado,2022-02-22,VIP
+C10057,Customer 0057,Midwest,Ohio,2023-04-15,No completed orders
+C10058,Customer 0058,South,Georgia,2022-05-15,No completed orders
+C10059,Customer 0059,Midwest,Michigan,2023-10-07,High
+C10060,Customer 0060,Midwest,Ohio,2023-09-14,Low
+C10061,Customer 0061,Midwest,Michigan,2022-06-21,Low
+C10062,Customer 0062,Northeast,New York,2023-09-29,Low
+C10063,Customer 0063,South,Georgia,2022-12-29,No completed orders
+C10064,Customer 0064,Northeast,New York,2023-12-10,No completed orders
+C10065,Customer 0065,South,Georgia,2023-06-17,No completed orders
+C10066,Customer 0066,South,Florida,2022-01-26,No completed orders
+C10067,Customer 0067,Northeast,Pennsylvania,2022-05-28,Low
+C10068,Customer 0068,Northeast,New York,2022-10-22,Mid
+C10069,Customer 0069,Midwest,Ohio,2022-06-04,No completed orders
+C10070,Customer 0070,Northeast,Pennsylvania,2022-04-07,No completed orders
+C10071,Customer 0071,West,California,2023-12-15,Mid
+C10072,Customer 0072,Midwest,Illinois,2023-09-27,Low
+C10073,Customer 0073,South,Texas,2022-11-14,Mid
+C10074,Customer 0074,Midwest,Illinois,2022-06-06,Low
+C10075,Customer 0075,Northeast,Massachusetts,2022-05-13,Mid
+C10076,Customer 0076,West,Washington,2023-10-31,Mid
+C10077,Customer 0077,South,Texas,2022-08-30,Mid
+C10078,Customer 0078,West,California,2022-01-10,Low
+C10079,Customer 0079,Northeast,New York,2022-10-18,VIP
+C10080,Customer 0080,South,Georgia,2022-11-28,Low
+C10081,Customer 0081,South,Georgia,2023-03-31,No completed orders
+C10082,Customer 0082,West,California,2022-09-05,Low
+C10083,Customer 0083,Midwest,Illinois,2023-11-05,VIP
+C10084,Customer 0084,South,Texas,2023-04-15,VIP
+C10085,Customer 0085,South,Georgia,2023-12-22,Mid
+C10086,Customer 0086,South,Georgia,2022-09-25,Low
+C10087,Customer 0087,South,Georgia,2023-04-21,High
+C10088,Customer 0088,South,Texas,2022-09-24,Low
+C10089,Customer 0089,Northeast,Massachusetts,2023-05-26,Mid
+C10090,Customer 0090,West,California,2023-06-29,Mid
+C10091,Customer 0091,West,Colorado,2022-08-23,No completed orders
+C10092,Customer 0092,Northeast,Massachusetts,2023-11-16,Low
+C10093,Customer 0093,Midwest,Illinois,2023-09-18,No completed orders
+C10094,Customer 0094,Northeast,Pennsylvania,2023-10-15,No completed orders
+C10095,Customer 0095,Midwest,Ohio,2022-06-08,Mid
+C10096,Customer 0096,South,Florida,2023-06-09,High
+C10097,Customer 0097,Midwest,Illinois,2022-03-19,No completed orders
+C10098,Customer 0098,West,California,2022-03-19,Low
+C10099,Customer 0099,West,Colorado,2023-12-12,High
+C10100,Customer 0100,Northeast,New York,2022-04-22,Low
+C10101,Customer 0101,West,California,2023-09-23,Mid
+C10102,Customer 0102,Northeast,Pennsylvania,2022-11-11,Mid
+C10103,Customer 0103,Northeast,New York,2022-08-10,Low
+C10104,Customer 0104,Midwest,Ohio,2022-02-23,Low
+C10105,Customer 0105,South,Georgia,2023-05-08,Mid
+C10106,Customer 0106,West,Washington,2023-06-11,High
+C10107,Customer 0107,West,Washington,2022-12-07,High
+C10108,Customer 0108,South,Texas,2023-08-15,Mid
+C10109,Customer 0109,West,Washington,2022-08-24,VIP
+C10110,Customer 0110,South,Florida,2023-02-07,Mid
+C10111,Customer 0111,South,Florida,2022-07-29,Mid
+C10112,Customer 0112,South,Texas,2023-03-02,No completed orders
+C10113,Customer 0113,West,California,2022-04-10,Mid
+C10114,Customer 0114,Northeast,Pennsylvania,2022-12-14,High
+C10115,Customer 0115,Northeast,Pennsylvania,2023-02-06,VIP
+C10116,Customer 0116,South,Georgia,2023-02-11,No completed orders
+C10117,Customer 0117,West,California,2022-11-23,Low
+C10118,Customer 0118,West,Colorado,2023-04-15,High
+C10119,Customer 0119,West,California,2023-01-09,Mid
+C10120,Customer 0120,West,Washington,2022-07-26,No completed orders
+C10121,Customer 0121,West,California,2022-06-07,Low
+C10122,Customer 0122,South,Georgia,2023-04-18,Low
+C10123,Customer 0123,South,Texas,2023-11-17,Low
+C10124,Customer 0124,West,Colorado,2023-07-04,High
+C10125,Customer 0125,Midwest,Illinois,2023-04-12,Mid
+C10126,Customer 0126,South,Georgia,2023-11-04,Low
+C10127,Customer 0127,Northeast,Massachusetts,2023-10-19,Low
+C10128,Customer 0128,West,California,2023-01-05,High
+C10129,Customer 0129,South,Texas,2022-03-21,High
+C10130,Customer 0130,West,Colorado,2023-04-09,No completed orders
+C10131,Customer 0131,South,Texas,2023-03-31,Mid
+C10132,Customer 0132,Northeast,New York,2022-07-22,Mid
+C10133,Customer 0133,West,Washington,2023-09-13,Mid
+C10134,Customer 0134,Northeast,New York,2023-09-28,High
+C10135,Customer 0135,Northeast,New York,2022-08-30,Mid
+C10136,Customer 0136,Midwest,Ohio,2022-12-15,High
+C10137,Customer 0137,West,Colorado,2022-05-23,High
+C10138,Customer 0138,Northeast,Pennsylvania,2022-05-11,Mid
+C10139,Customer 0139,South,Georgia,2022-07-13,Low
+C10140,Customer 0140,West,California,2022-09-25,No completed orders
+C10141,Customer 0141,West,Washington,2022-07-19,Low
+C10142,Customer 0142,South,Texas,2022-04-21,Low
+C10143,Customer 0143,Northeast,Pennsylvania,2022-11-23,Mid
+C10144,Customer 0144,Northeast,Massachusetts,2023-04-01,No completed orders
+C10145,Customer 0145,Northeast,New York,2022-08-26,Mid
+C10146,Customer 0146,Northeast,Pennsylvania,2023-01-25,Low
+C10147,Customer 0147,Midwest,Illinois,2022-07-18,Mid
+C10148,Customer 0148,Northeast,New York,2023-05-29,No completed orders
+C10149,Customer 0149,South,Georgia,2023-04-19,High
+C10150,Customer 0150,Midwest,Ohio,2023-12-02,Mid
+C10151,Customer 0151,Midwest,Michigan,2022-02-08,High
+C10152,Customer 0152,Northeast,Massachusetts,2023-09-15,No completed orders
+C10153,Customer 0153,West,Colorado,2022-09-06,No completed orders
+C10154,Customer 0154,Midwest,Ohio,2022-02-18,Low
+C10155,Customer 0155,West,California,2023-05-19,Low
+C10156,Customer 0156,Northeast,New York,2022-05-06,High
+C10157,Customer 0157,Northeast,Pennsylvania,2022-05-09,No completed orders
+C10158,Customer 0158,West,California,2023-12-17,High
+C10159,Customer 0159,South,Florida,2022-06-11,Low
+C10160,Customer 0160,South,Texas,2023-02-04,Mid
+C10161,Customer 0161,South,Texas,2022-05-27,No completed orders
+C10162,Customer 0162,Midwest,Ohio,2022-04-01,High
+C10163,Customer 0163,West,California,2022-01-01,High
+C10164,Customer 0164,South,Florida,2022-01-12,Low
+C10165,Customer 0165,West,Colorado,2022-12-12,No completed orders
+C10166,Customer 0166,Northeast,New York,2022-11-13,High
+C10167,Customer 0167,Midwest,Illinois,2022-01-29,Low
+C10168,Customer 0168,Midwest,Illinois,2022-09-13,Low
+C10169,Customer 0169,Northeast,Pennsylvania,2022-07-19,No completed orders
+C10170,Customer 0170,Northeast,Massachusetts,2023-02-22,No completed orders
+C10171,Customer 0171,South,Florida,2023-12-28,No completed orders
+C10172,Customer 0172,West,California,2023-05-20,Mid
+C10173,Customer 0173,Midwest,Michigan,2023-11-02,High
+C10174,Customer 0174,West,California,2022-05-21,Low
+C10175,Customer 0175,West,Colorado,2022-06-07,Low
+C10176,Customer 0176,South,Texas,2023-07-03,Mid
+C10177,Customer 0177,West,Colorado,2022-08-15,High
+C10178,Customer 0178,Northeast,New York,2023-09-12,Mid
+C10179,Customer 0179,Northeast,New York,2022-12-05,No completed orders
+C10180,Customer 0180,West,Washington,2022-05-27,Low
+C10181,Customer 0181,West,California,2023-09-09,Low
+C10182,Customer 0182,Northeast,New York,2023-02-06,No completed orders
+C10183,Customer 0183,South,Florida,2023-08-09,Mid
+C10184,Customer 0184,Midwest,Illinois,2022-11-27,Mid
+C10185,Customer 0185,West,Washington,2022-04-03,Mid
+C10186,Customer 0186,Midwest,Michigan,2023-05-13,High
+C10187,Customer 0187,South,Texas,2022-04-01,Mid
+C10188,Customer 0188,South,Florida,2023-04-30,Low
+C10189,Customer 0189,South,Texas,2022-11-01,High
+C10190,Customer 0190,Midwest,Ohio,2023-08-01,High
+C10191,Customer 0191,West,California,2023-09-28,VIP
+C10192,Customer 0192,South,Texas,2022-10-25,Mid
+C10193,Customer 0193,South,Texas,2023-10-06,No completed orders
+C10194,Customer 0194,Northeast,Pennsylvania,2022-03-22,No completed orders
+C10195,Customer 0195,West,California,2022-03-20,Low
+C10196,Customer 0196,West,Colorado,2023-12-27,Mid
+C10197,Customer 0197,Northeast,Pennsylvania,2023-02-24,Low
+C10198,Customer 0198,Northeast,Massachusetts,2022-11-26,High
+C10199,Customer 0199,Midwest,Illinois,2022-04-24,Mid
+C10200,Customer 0200,Northeast,Pennsylvania,2022-07-30,High
+C10201,Customer 0201,West,Colorado,2023-05-16,Low
+C10202,Customer 0202,South,Texas,2023-08-23,No completed orders
+C10203,Customer 0203,Northeast,Pennsylvania,2023-10-31,Low
+C10204,Customer 0204,West,Colorado,2022-10-25,Low
+C10205,Customer 0205,Northeast,New York,2022-11-28,Low
+C10206,Customer 0206,South,Texas,2022-04-30,Mid
+C10207,Customer 0207,Northeast,Pennsylvania,2022-03-02,No completed orders
+C10208,Customer 0208,Northeast,New York,2022-11-16,No completed orders
+C10209,Customer 0209,Northeast,Massachusetts,2023-02-27,No completed orders
+C10210,Customer 0210,Northeast,New York,2022-03-18,No completed orders
+C10211,Customer 0211,Northeast,Pennsylvania,2022-10-26,High
+C10212,Customer 0212,Northeast,New York,2023-04-14,Mid
+C10213,Customer 0213,Midwest,Illinois,2023-08-15,Mid
+C10214,Customer 0214,Midwest,Illinois,2023-11-17,No completed orders
+C10215,Customer 0215,South,Texas,2022-09-06,No completed orders
+C10216,Customer 0216,South,Florida,2022-10-13,No completed orders
+C10217,Customer 0217,South,Texas,2023-10-01,No completed orders
+C10218,Customer 0218,West,Colorado,2023-05-22,VIP
+C10219,Customer 0219,West,Washington,2022-07-19,Low
+C10220,Customer 0220,Northeast,New York,2023-05-16,Mid
+C10221,Customer 0221,Northeast,Pennsylvania,2022-04-25,Low
+C10222,Customer 0222,Northeast,Massachusetts,2022-11-24,Low
+C10223,Customer 0223,South,Georgia,2022-08-12,Mid
+C10224,Customer 0224,Midwest,Illinois,2023-12-26,No completed orders
+C10225,Customer 0225,South,Georgia,2022-01-26,Low
+C10226,Customer 0226,Northeast,Massachusetts,2023-09-18,Low
+C10227,Customer 0227,South,Georgia,2022-07-25,No completed orders
+C10228,Customer 0228,South,Florida,2022-01-27,Mid
+C10229,Customer 0229,Northeast,Pennsylvania,2023-04-27,Low
+C10230,Customer 0230,West,Washington,2023-05-10,Low
+C10231,Customer 0231,Northeast,New York,2022-04-14,Low
+C10232,Customer 0232,West,California,2022-01-28,Mid
+C10233,Customer 0233,Northeast,Pennsylvania,2022-03-23,Mid
+C10234,Customer 0234,West,Colorado,2022-10-26,Mid
+C10235,Customer 0235,West,Washington,2022-04-07,Mid
+C10236,Customer 0236,West,Colorado,2023-05-29,Low
+C10237,Customer 0237,West,California,2022-02-26,Low
+C10238,Customer 0238,West,California,2023-07-30,High
+C10239,Customer 0239,Midwest,Ohio,2023-10-01,VIP
+C10240,Customer 0240,West,Washington,2023-06-08,Mid
+C10241,Customer 0241,Northeast,Pennsylvania,2023-11-21,No completed orders
+C10242,Customer 0242,South,Georgia,2023-11-17,VIP
+C10243,Customer 0243,South,Texas,2022-02-03,Mid
+C10244,Customer 0244,West,Colorado,2022-09-07,Mid
+C10245,Customer 0245,South,Florida,2023-07-09,Mid
+C10246,Customer 0246,South,Georgia,2022-09-05,Mid
+C10247,Customer 0247,Midwest,Illinois,2023-06-23,No completed orders
+C10248,Customer 0248,South,Texas,2023-07-20,No completed orders
+C10249,Customer 0249,Northeast,New York,2023-12-29,No completed orders
+C10250,Customer 0250,South,Georgia,2022-08-29,No completed orders
+C10251,Customer 0251,South,Texas,2022-09-11,No completed orders
+C10252,Customer 0252,Northeast,Pennsylvania,2022-01-18,Low
+C10253,Customer 0253,South,Georgia,2022-07-28,No completed orders
+C10254,Customer 0254,South,Texas,2022-07-24,Mid
+C10255,Customer 0255,South,Georgia,2022-11-27,High
+C10256,Customer 0256,South,Texas,2022-11-04,Low
+C10257,Customer 0257,Midwest,Illinois,2023-09-18,High
+C10258,Customer 0258,South,Florida,2023-07-19,Low
+C10259,Customer 0259,West,California,2023-06-16,Low
+C10260,Customer 0260,West,California,2022-01-04,No completed orders
+C10261,Customer 0261,South,Texas,2022-12-11,High
+C10262,Customer 0262,South,Florida,2023-06-17,Low
+C10263,Customer 0263,South,Texas,2022-06-28,Low
+C10264,Customer 0264,West,California,2022-11-07,Mid
+C10265,Customer 0265,Midwest,Ohio,2023-06-15,Mid
+C10266,Customer 0266,West,Washington,2023-08-04,No completed orders
+C10267,Customer 0267,South,Georgia,2023-09-16,Low
+C10268,Customer 0268,Midwest,Illinois,2022-11-10,VIP
+C10269,Customer 0269,South,Florida,2022-10-19,Mid
+C10270,Customer 0270,West,Colorado,2022-10-07,No completed orders
+C10271,Customer 0271,Northeast,Massachusetts,2023-05-04,High
+C10272,Customer 0272,Midwest,Illinois,2022-11-03,Mid
+C10273,Customer 0273,West,Washington,2022-10-20,VIP
+C10274,Customer 0274,Northeast,Massachusetts,2022-05-03,VIP
+C10275,Customer 0275,Midwest,Illinois,2022-12-16,Mid
+C10276,Customer 0276,Northeast,Massachusetts,2022-06-23,Mid
+C10277,Customer 0277,West,California,2023-01-19,Mid
+C10278,Customer 0278,Northeast,Massachusetts,2023-10-11,Low
+C10279,Customer 0279,West,Colorado,2023-07-21,Low
+C10280,Customer 0280,Northeast,Massachusetts,2022-12-15,No completed orders
+C10281,Customer 0281,West,Colorado,2023-12-15,Low
+C10282,Customer 0282,West,California,2023-12-17,VIP
+C10283,Customer 0283,Midwest,Michigan,2022-11-21,High
+C10284,Customer 0284,West,Colorado,2023-07-12,Mid
+C10285,Customer 0285,West,Colorado,2022-09-07,VIP
+C10286,Customer 0286,West,Colorado,2023-10-04,Low
+C10287,Customer 0287,South,Florida,2022-09-30,No completed orders
+C10288,Customer 0288,Midwest,Ohio,2022-07-08,Mid
+C10289,Customer 0289,Northeast,Pennsylvania,2022-04-08,No completed orders
+C10290,Customer 0290,Midwest,Michigan,2023-09-08,No completed orders
+C10291,Customer 0291,Northeast,Massachusetts,2022-08-05,Low
+C10292,Customer 0292,Midwest,Illinois,2023-08-17,Low
+C10293,Customer 0293,Midwest,Illinois,2022-03-05,No completed orders
+C10294,Customer 0294,South,Texas,2023-01-01,Mid
+C10295,Customer 0295,South,Texas,2022-11-09,Mid
+C10296,Customer 0296,West,California,2022-11-17,Low
+C10297,Customer 0297,West,California,2022-05-03,High
+C10298,Customer 0298,South,Georgia,2022-02-23,Mid
+C10299,Customer 0299,Midwest,Illinois,2022-09-10,VIP
+C10300,Customer 0300,West,Washington,2022-12-10,Mid
+C10301,Customer 0301,Northeast,Massachusetts,2023-08-03,Low
+C10302,Customer 0302,Northeast,New York,2022-12-04,No completed orders
+C10303,Customer 0303,Northeast,Pennsylvania,2022-06-29,No completed orders
+C10304,Customer 0304,Midwest,Michigan,2022-07-11,Low
+C10305,Customer 0305,South,Georgia,2023-03-23,Mid
+C10306,Customer 0306,West,Colorado,2022-11-15,Low
+C10307,Customer 0307,Midwest,Ohio,2023-10-20,Mid
+C10308,Customer 0308,South,Georgia,2022-11-18,Mid
+C10309,Customer 0309,West,California,2023-02-18,No completed orders
+C10310,Customer 0310,West,Colorado,2022-02-16,No completed orders
+C10311,Customer 0311,South,Georgia,2022-05-22,No completed orders
+C10312,Customer 0312,South,Texas,2023-09-13,Mid
+C10313,Customer 0313,South,Florida,2022-09-09,Low
+C10314,Customer 0314,Northeast,Massachusetts,2022-11-04,Low
+C10315,Customer 0315,Northeast,New York,2023-03-07,Mid
+C10316,Customer 0316,West,Colorado,2022-02-12,No completed orders
+C10317,Customer 0317,South,Texas,2023-01-05,VIP
+C10318,Customer 0318,South,Texas,2022-09-10,Mid
+C10319,Customer 0319,West,California,2022-04-19,Low
+C10320,Customer 0320,Midwest,Michigan,2022-11-02,Mid
+C10321,Customer 0321,West,California,2022-11-23,Low
+C10322,Customer 0322,West,Washington,2022-05-17,Low
+C10323,Customer 0323,South,Georgia,2023-02-01,Mid
+C10324,Customer 0324,South,Texas,2023-06-29,Low
+C10325,Customer 0325,West,Colorado,2022-07-15,Low
+C10326,Customer 0326,Midwest,Illinois,2023-12-07,Mid
+C10327,Customer 0327,West,Colorado,2023-03-24,Mid
+C10328,Customer 0328,Northeast,New York,2023-07-19,No completed orders
+C10329,Customer 0329,West,California,2022-02-21,Mid
+C10330,Customer 0330,Midwest,Michigan,2023-07-15,Low
+C10331,Customer 0331,Northeast,Pennsylvania,2022-09-03,High
+C10332,Customer 0332,Midwest,Michigan,2023-06-03,Low
+C10333,Customer 0333,Midwest,Michigan,2023-08-11,Mid
+C10334,Customer 0334,Northeast,Massachusetts,2022-07-02,Mid
+C10335,Customer 0335,South,Texas,2022-07-09,Low
+C10336,Customer 0336,West,California,2022-02-13,Low
+C10337,Customer 0337,South,Florida,2023-03-18,No completed orders
+C10338,Customer 0338,South,Florida,2023-07-20,No completed orders
+C10339,Customer 0339,South,Florida,2022-10-27,Low
+C10340,Customer 0340,South,Texas,2022-04-28,VIP
+C10341,Customer 0341,West,Washington,2022-08-20,Mid
+C10342,Customer 0342,West,California,2022-10-22,Mid
+C10343,Customer 0343,Northeast,New York,2023-10-31,No completed orders
+C10344,Customer 0344,West,California,2022-04-01,Low
+C10345,Customer 0345,West,Washington,2022-09-08,No completed orders
+C10346,Customer 0346,South,Florida,2023-04-11,VIP
+C10347,Customer 0347,West,California,2022-06-22,VIP
+C10348,Customer 0348,Northeast,Massachusetts,2023-10-08,No completed orders
+C10349,Customer 0349,West,California,2023-10-26,Mid
+C10350,Customer 0350,Midwest,Illinois,2022-10-05,High
+C10351,Customer 0351,Midwest,Illinois,2023-06-29,Mid
+C10352,Customer 0352,Northeast,Massachusetts,2023-07-06,Mid
+C10353,Customer 0353,West,Colorado,2023-05-13,VIP
+C10354,Customer 0354,Northeast,New York,2022-05-17,No completed orders
+C10355,Customer 0355,South,Texas,2022-02-06,Mid
+C10356,Customer 0356,Northeast,New York,2022-09-11,High
+C10357,Customer 0357,West,Washington,2022-04-06,VIP
+C10358,Customer 0358,Northeast,Pennsylvania,2022-08-02,Mid
+C10359,Customer 0359,West,California,2023-04-11,No completed orders
+C10360,Customer 0360,Midwest,Ohio,2023-03-06,Low
+C10361,Customer 0361,Northeast,Pennsylvania,2022-06-02,VIP
+C10362,Customer 0362,Northeast,Pennsylvania,2022-01-13,Low
+C10363,Customer 0363,Northeast,Massachusetts,2022-06-14,Low
+C10364,Customer 0364,Midwest,Michigan,2022-11-29,Low
+C10365,Customer 0365,West,Colorado,2023-07-23,No completed orders
+C10366,Customer 0366,Northeast,Pennsylvania,2022-09-24,No completed orders
+C10367,Customer 0367,West,California,2022-07-28,No completed orders
+C10368,Customer 0368,Northeast,New York,2023-02-07,Low
+C10369,Customer 0369,West,California,2022-02-22,Low
+C10370,Customer 0370,West,Colorado,2022-06-14,Mid
+C10371,Customer 0371,West,Washington,2022-01-27,Mid
+C10372,Customer 0372,Midwest,Illinois,2023-01-19,Mid
+C10373,Customer 0373,West,Washington,2022-11-20,Mid
+C10374,Customer 0374,Northeast,New York,2023-03-02,No completed orders
+C10375,Customer 0375,Northeast,Pennsylvania,2023-03-27,Mid
+C10376,Customer 0376,Northeast,Massachusetts,2022-10-16,Low
+C10377,Customer 0377,South,Georgia,2023-09-27,No completed orders
+C10378,Customer 0378,West,California,2023-11-02,High
+C10379,Customer 0379,Midwest,Ohio,2022-03-22,Mid
+C10380,Customer 0380,West,California,2023-11-03,Low
+C10381,Customer 0381,Northeast,Pennsylvania,2022-05-24,Mid
+C10382,Customer 0382,West,Washington,2022-07-01,No completed orders
+C10383,Customer 0383,Northeast,Massachusetts,2023-01-22,No completed orders
+C10384,Customer 0384,South,Florida,2022-01-22,High
+C10385,Customer 0385,Midwest,Illinois,2022-09-23,No completed orders
+C10386,Customer 0386,West,Colorado,2022-05-23,High
+C10387,Customer 0387,Midwest,Ohio,2022-12-19,Mid
+C10388,Customer 0388,Northeast,Pennsylvania,2023-08-18,Mid
+C10389,Customer 0389,Midwest,Illinois,2023-11-06,Mid
+C10390,Customer 0390,Northeast,New York,2022-06-04,High
+C10391,Customer 0391,West,Colorado,2023-02-02,Mid
+C10392,Customer 0392,Midwest,Illinois,2022-12-13,No completed orders
+C10393,Customer 0393,Northeast,New York,2022-10-31,Mid
+C10394,Customer 0394,Northeast,Pennsylvania,2023-04-07,High
+C10395,Customer 0395,Northeast,New York,2023-12-24,Mid
+C10396,Customer 0396,West,California,2022-10-23,Low
+C10397,Customer 0397,South,Florida,2022-02-17,No completed orders
+C10398,Customer 0398,West,California,2023-10-31,Low
+C10399,Customer 0399,Midwest,Illinois,2023-11-12,No completed orders
+C10400,Customer 0400,Midwest,Illinois,2022-08-24,Mid
+C10401,Customer 0401,Northeast,New York,2023-01-02,High
+C10402,Customer 0402,West,California,2023-09-22,VIP
+C10403,Customer 0403,South,Georgia,2023-01-03,No completed orders
+C10404,Customer 0404,Midwest,Illinois,2022-12-18,High
+C10405,Customer 0405,Midwest,Illinois,2023-11-05,Mid
+C10406,Customer 0406,Midwest,Illinois,2023-08-29,Low
+C10407,Customer 0407,West,Washington,2023-01-06,Mid
+C10408,Customer 0408,Northeast,Pennsylvania,2022-04-28,VIP
+C10409,Customer 0409,South,Florida,2022-11-17,Low
+C10410,Customer 0410,South,Texas,2023-05-09,No completed orders
+C10411,Customer 0411,South,Texas,2022-07-18,Mid
+C10412,Customer 0412,Northeast,Massachusetts,2023-01-28,Low
+C10413,Customer 0413,Northeast,New York,2023-04-26,Low
+C10414,Customer 0414,South,Georgia,2022-03-04,Low
+C10415,Customer 0415,South,Georgia,2023-02-20,Low
+C10416,Customer 0416,South,Florida,2023-06-23,Low
+C10417,Customer 0417,Midwest,Michigan,2022-06-06,Low
+C10418,Customer 0418,Midwest,Illinois,2023-02-05,Low
+C10419,Customer 0419,South,Texas,2023-06-02,Mid
+C10420,Customer 0420,South,Georgia,2022-02-02,No completed orders
+C10421,Customer 0421,Northeast,Pennsylvania,2023-04-16,Mid
+C10422,Customer 0422,Midwest,Illinois,2022-07-09,VIP
+C10423,Customer 0423,South,Florida,2022-10-18,Mid
+C10424,Customer 0424,Northeast,New York,2023-04-19,Mid
+C10425,Customer 0425,South,Florida,2022-01-04,Mid
+C10426,Customer 0426,South,Georgia,2022-01-13,Low
+C10427,Customer 0427,Northeast,Pennsylvania,2022-11-23,Low
+C10428,Customer 0428,Midwest,Ohio,2023-11-25,Low
+C10429,Customer 0429,Midwest,Michigan,2022-01-05,High
+C10430,Customer 0430,Midwest,Ohio,2023-07-30,Low
+C10431,Customer 0431,Midwest,Michigan,2022-02-24,Mid
+C10432,Customer 0432,Midwest,Illinois,2022-12-23,High
+C10433,Customer 0433,South,Florida,2022-11-11,Mid
+C10434,Customer 0434,West,Washington,2022-12-08,Low
+C10435,Customer 0435,South,Florida,2022-03-01,Mid
+C10436,Customer 0436,South,Texas,2023-07-05,Mid
+C10437,Customer 0437,Midwest,Illinois,2022-07-21,High
+C10438,Customer 0438,South,Georgia,2023-07-17,No completed orders
+C10439,Customer 0439,South,Texas,2023-04-24,Low
+C10440,Customer 0440,West,Washington,2023-02-07,Low
+C10441,Customer 0441,West,Washington,2022-08-14,Mid
+C10442,Customer 0442,West,Washington,2023-04-22,No completed orders
+C10443,Customer 0443,South,Texas,2023-12-30,No completed orders
+C10444,Customer 0444,South,Texas,2023-11-05,Mid
+C10445,Customer 0445,West,California,2023-10-31,Mid
+C10446,Customer 0446,South,Texas,2022-06-10,High
+C10447,Customer 0447,West,California,2023-03-04,No completed orders
+C10448,Customer 0448,South,Texas,2022-10-18,Low
+C10449,Customer 0449,Northeast,New York,2023-12-07,VIP
+C10450,Customer 0450,Northeast,Pennsylvania,2023-11-25,No completed orders
+C10451,Customer 0451,West,Washington,2023-09-26,No completed orders
+C10452,Customer 0452,Northeast,New York,2022-04-29,Mid
+C10453,Customer 0453,South,Florida,2022-08-21,Low
+C10454,Customer 0454,South,Texas,2023-06-04,Mid
+C10455,Customer 0455,Northeast,Massachusetts,2023-07-02,No completed orders
+C10456,Customer 0456,South,Texas,2022-09-13,Mid
+C10457,Customer 0457,West,California,2022-04-10,No completed orders
+C10458,Customer 0458,Northeast,New York,2022-04-10,No completed orders
+C10459,Customer 0459,West,Washington,2023-05-15,High
+C10460,Customer 0460,West,Washington,2022-11-28,VIP
+C10461,Customer 0461,South,Florida,2022-12-25,High
+C10462,Customer 0462,Northeast,Massachusetts,2023-08-19,Mid
+C10463,Customer 0463,Midwest,Michigan,2022-01-13,Mid
+C10464,Customer 0464,Northeast,Pennsylvania,2023-07-05,Low
+C10465,Customer 0465,South,Florida,2022-07-20,VIP
+C10466,Customer 0466,West,Washington,2023-11-11,High
+C10467,Customer 0467,West,Washington,2023-11-29,Mid
+C10468,Customer 0468,West,California,2023-01-02,Mid
+C10469,Customer 0469,South,Florida,2022-08-19,No completed orders
+C10470,Customer 0470,Midwest,Illinois,2022-06-20,Low
+C10471,Customer 0471,Midwest,Michigan,2022-05-13,Mid
+C10472,Customer 0472,South,Florida,2023-12-31,Mid
+C10473,Customer 0473,Midwest,Michigan,2022-05-17,Mid
+C10474,Customer 0474,Northeast,Pennsylvania,2022-11-22,No completed orders
+C10475,Customer 0475,Northeast,Massachusetts,2022-12-16,No completed orders
+C10476,Customer 0476,South,Georgia,2023-05-11,No completed orders
+C10477,Customer 0477,Northeast,Massachusetts,2023-09-08,No completed orders
+C10478,Customer 0478,Northeast,New York,2023-02-12,No completed orders
+C10479,Customer 0479,West,California,2023-07-08,Mid
+C10480,Customer 0480,West,California,2023-02-18,No completed orders
+C10481,Customer 0481,Midwest,Michigan,2022-11-15,Mid
+C10482,Customer 0482,West,Washington,2022-04-26,Mid
+C10483,Customer 0483,West,California,2022-06-02,High
+C10484,Customer 0484,Northeast,Massachusetts,2022-11-12,Mid
+C10485,Customer 0485,South,Texas,2022-02-03,High
+C10486,Customer 0486,South,Georgia,2022-08-19,No completed orders
+C10487,Customer 0487,Northeast,Pennsylvania,2022-12-04,VIP
+C10488,Customer 0488,West,California,2022-12-12,Mid
+C10489,Customer 0489,South,Georgia,2023-08-18,Mid
+C10490,Customer 0490,South,Florida,2023-12-08,Mid
+C10491,Customer 0491,Northeast,New York,2023-06-17,Low
+C10492,Customer 0492,Northeast,Pennsylvania,2022-02-28,High
+C10493,Customer 0493,West,California,2022-10-26,Low
+C10494,Customer 0494,Northeast,New York,2023-06-17,No completed orders
+C10495,Customer 0495,Northeast,New York,2023-03-11,High
+C10496,Customer 0496,South,Florida,2022-12-01,No completed orders
+C10497,Customer 0497,South,Florida,2022-11-15,Mid
+C10498,Customer 0498,Midwest,Illinois,2022-10-24,VIP
+C10499,Customer 0499,South,Texas,2023-02-27,High
+C10500,Customer 0500,Northeast,New York,2022-05-11,Mid
+C10501,Customer 0501,South,Georgia,2023-01-13,High
+C10502,Customer 0502,West,Colorado,2022-05-31,No completed orders
+C10503,Customer 0503,Midwest,Michigan,2023-05-13,Low
+C10504,Customer 0504,Midwest,Ohio,2023-09-24,High
+C10505,Customer 0505,Midwest,Ohio,2023-01-06,Low
+C10506,Customer 0506,West,Colorado,2022-10-10,Low
+C10507,Customer 0507,Northeast,Massachusetts,2023-11-18,No completed orders
+C10508,Customer 0508,South,Florida,2023-04-27,High
+C10509,Customer 0509,South,Texas,2022-11-09,Mid
+C10510,Customer 0510,South,Florida,2022-01-22,No completed orders
+C10511,Customer 0511,West,California,2022-01-12,VIP
+C10512,Customer 0512,South,Texas,2022-06-11,Low
+C10513,Customer 0513,West,Colorado,2022-06-22,Low
+C10514,Customer 0514,West,Colorado,2023-06-11,Low
+C10515,Customer 0515,South,Texas,2023-01-01,No completed orders
+C10516,Customer 0516,West,California,2023-12-31,No completed orders
+C10517,Customer 0517,Midwest,Illinois,2023-01-30,Low
+C10518,Customer 0518,West,Colorado,2023-10-22,No completed orders
+C10519,Customer 0519,South,Texas,2023-02-08,No completed orders
+C10520,Customer 0520,South,Texas,2022-09-19,VIP
+C10521,Customer 0521,South,Texas,2023-06-06,High
+C10522,Customer 0522,Northeast,Pennsylvania,2022-11-25,Low
+C10523,Customer 0523,South,Florida,2022-07-20,VIP
+C10524,Customer 0524,West,Colorado,2022-12-12,No completed orders
+C10525,Customer 0525,Midwest,Michigan,2023-05-01,No completed orders
+C10526,Customer 0526,Northeast,New York,2022-10-02,Mid
+C10527,Customer 0527,South,Georgia,2023-05-29,High
+C10528,Customer 0528,Northeast,Massachusetts,2023-12-17,No completed orders
+C10529,Customer 0529,Northeast,Massachusetts,2022-10-28,No completed orders
+C10530,Customer 0530,West,California,2022-08-04,Mid
+C10531,Customer 0531,South,Georgia,2022-10-21,Low
+C10532,Customer 0532,South,Georgia,2023-09-04,Low
+C10533,Customer 0533,Midwest,Ohio,2022-05-11,No completed orders
+C10534,Customer 0534,Northeast,New York,2023-12-12,No completed orders
+C10535,Customer 0535,South,Georgia,2022-10-30,No completed orders
+C10536,Customer 0536,Midwest,Michigan,2023-09-07,Mid
+C10537,Customer 0537,Midwest,Ohio,2023-07-29,Low
+C10538,Customer 0538,West,Washington,2023-07-27,Mid
+C10539,Customer 0539,Midwest,Illinois,2023-10-26,Mid
+C10540,Customer 0540,South,Texas,2022-05-15,VIP
+C10541,Customer 0541,West,Colorado,2023-03-10,VIP
+C10542,Customer 0542,West,Washington,2022-03-14,No completed orders
+C10543,Customer 0543,West,California,2022-08-07,Mid
+C10544,Customer 0544,West,Colorado,2022-01-30,Low
+C10545,Customer 0545,West,California,2023-05-14,Mid
+C10546,Customer 0546,West,California,2023-03-20,No completed orders
+C10547,Customer 0547,Northeast,New York,2023-06-25,High
+C10548,Customer 0548,West,Washington,2022-05-09,No completed orders
+C10549,Customer 0549,South,Florida,2022-08-31,Mid
+C10550,Customer 0550,Midwest,Illinois,2023-05-09,No completed orders
+C10551,Customer 0551,Midwest,Ohio,2023-08-27,No completed orders
+C10552,Customer 0552,West,Washington,2023-10-09,Mid
+C10553,Customer 0553,West,Washington,2022-02-23,No completed orders
+C10554,Customer 0554,South,Florida,2022-10-21,No completed orders
+C10555,Customer 0555,West,Colorado,2022-01-08,High
+C10556,Customer 0556,West,Colorado,2023-08-21,Mid
+C10557,Customer 0557,South,Texas,2022-03-31,VIP
+C10558,Customer 0558,Northeast,Pennsylvania,2023-08-24,No completed orders
+C10559,Customer 0559,Northeast,Massachusetts,2022-04-24,No completed orders
+C10560,Customer 0560,West,California,2022-01-12,High
+C10561,Customer 0561,South,Florida,2023-10-04,No completed orders
+C10562,Customer 0562,West,Colorado,2022-11-17,No completed orders
+C10563,Customer 0563,South,Georgia,2022-11-07,Low
+C10564,Customer 0564,West,Washington,2023-04-18,No completed orders
+C10565,Customer 0565,South,Texas,2022-07-20,VIP
+C10566,Customer 0566,West,California,2023-05-20,No completed orders
+C10567,Customer 0567,Northeast,New York,2022-11-10,Mid
+C10568,Customer 0568,Midwest,Michigan,2022-07-19,Mid
+C10569,Customer 0569,West,Washington,2022-10-16,Low
+C10570,Customer 0570,West,Washington,2022-01-05,Mid
+C10571,Customer 0571,West,Colorado,2022-08-09,Mid
+C10572,Customer 0572,Northeast,Pennsylvania,2023-03-08,Mid
+C10573,Customer 0573,South,Georgia,2022-04-11,Low
+C10574,Customer 0574,Northeast,New York,2022-03-28,Low
+C10575,Customer 0575,Northeast,Massachusetts,2023-04-24,Mid
+C10576,Customer 0576,Midwest,Michigan,2022-11-09,High
+C10577,Customer 0577,Midwest,Michigan,2022-04-10,No completed orders
+C10578,Customer 0578,West,California,2023-06-30,No completed orders
+C10579,Customer 0579,West,Washington,2023-07-21,High
+C10580,Customer 0580,West,Colorado,2022-01-26,Low
+C10581,Customer 0581,West,California,2022-05-28,Low
+C10582,Customer 0582,Northeast,Massachusetts,2022-09-28,No completed orders
+C10583,Customer 0583,Northeast,New York,2023-06-18,High
+C10584,Customer 0584,Midwest,Michigan,2022-02-24,Mid
+C10585,Customer 0585,West,California,2023-08-12,VIP
+C10586,Customer 0586,Northeast,New York,2022-08-22,Low
+C10587,Customer 0587,South,Texas,2022-04-02,High
+C10588,Customer 0588,Midwest,Illinois,2023-09-23,Low
+C10589,Customer 0589,Northeast,Massachusetts,2022-03-05,Low
+C10590,Customer 0590,South,Texas,2022-04-05,Low
+C10591,Customer 0591,West,Washington,2023-11-25,Mid
+C10592,Customer 0592,Midwest,Ohio,2023-01-15,Low
+C10593,Customer 0593,Northeast,Massachusetts,2022-12-05,Low
+C10594,Customer 0594,West,Colorado,2023-05-17,Low
+C10595,Customer 0595,South,Florida,2023-04-06,Mid
+C10596,Customer 0596,West,Washington,2023-03-24,Mid
+C10597,Customer 0597,South,Georgia,2022-01-17,No completed orders
+C10598,Customer 0598,Midwest,Illinois,2023-02-07,High
+C10599,Customer 0599,South,Georgia,2022-07-23,VIP
+C10600,Customer 0600,South,Georgia,2023-08-13,High
+C10601,Customer 0601,West,California,2023-01-04,Mid
+C10602,Customer 0602,Northeast,New York,2022-04-01,No completed orders
+C10603,Customer 0603,Northeast,Massachusetts,2023-10-09,Mid
+C10604,Customer 0604,South,Texas,2022-07-27,Low
+C10605,Customer 0605,Midwest,Ohio,2022-07-18,No completed orders
+C10606,Customer 0606,West,Colorado,2023-11-15,Mid
+C10607,Customer 0607,West,Washington,2023-07-20,No completed orders
+C10608,Customer 0608,South,Texas,2023-09-20,No completed orders
+C10609,Customer 0609,South,Texas,2023-04-29,High
+C10610,Customer 0610,Northeast,Pennsylvania,2023-10-27,High
+C10611,Customer 0611,Midwest,Illinois,2022-03-26,No completed orders
+C10612,Customer 0612,West,Washington,2023-03-14,Mid
+C10613,Customer 0613,Midwest,Michigan,2022-08-03,Low
+C10614,Customer 0614,Midwest,Illinois,2022-10-18,No completed orders
+C10615,Customer 0615,South,Florida,2022-06-23,Low
+C10616,Customer 0616,West,Washington,2022-05-30,Low
+C10617,Customer 0617,South,Texas,2022-11-20,No completed orders
+C10618,Customer 0618,Northeast,Massachusetts,2023-11-02,Low
+C10619,Customer 0619,South,Florida,2023-04-09,VIP
+C10620,Customer 0620,Northeast,New York,2022-09-13,High
+C10621,Customer 0621,Northeast,Pennsylvania,2022-11-13,No completed orders
+C10622,Customer 0622,Northeast,Massachusetts,2023-01-22,No completed orders
+C10623,Customer 0623,South,Texas,2022-06-28,Mid
+C10624,Customer 0624,Midwest,Michigan,2023-01-16,No completed orders
+C10625,Customer 0625,South,Georgia,2023-05-23,Mid
+C10626,Customer 0626,South,Texas,2022-06-27,Mid
+C10627,Customer 0627,West,California,2023-03-03,Mid
+C10628,Customer 0628,West,Washington,2023-06-02,No completed orders
+C10629,Customer 0629,South,Florida,2023-01-15,No completed orders
+C10630,Customer 0630,South,Georgia,2022-08-02,No completed orders
+C10631,Customer 0631,West,Washington,2023-02-09,VIP
+C10632,Customer 0632,Northeast,Massachusetts,2023-08-03,Mid
+C10633,Customer 0633,South,Texas,2022-06-11,No completed orders
+C10634,Customer 0634,West,Washington,2023-02-24,Mid
+C10635,Customer 0635,South,Georgia,2023-05-12,No completed orders
+C10636,Customer 0636,West,Washington,2022-08-23,No completed orders
+C10637,Customer 0637,Midwest,Ohio,2022-10-10,VIP
+C10638,Customer 0638,Midwest,Illinois,2023-10-11,High
+C10639,Customer 0639,South,Georgia,2022-09-23,Low
+C10640,Customer 0640,South,Texas,2023-03-13,High
+C10641,Customer 0641,South,Texas,2022-04-20,No completed orders
+C10642,Customer 0642,Northeast,New York,2023-11-07,No completed orders
+C10643,Customer 0643,West,Colorado,2023-03-12,High
+C10644,Customer 0644,South,Florida,2023-07-10,No completed orders
+C10645,Customer 0645,Midwest,Michigan,2023-03-16,Low
+C10646,Customer 0646,West,Washington,2022-09-17,No completed orders
+C10647,Customer 0647,West,Washington,2022-09-06,Low
+C10648,Customer 0648,South,Florida,2023-05-27,No completed orders
+C10649,Customer 0649,South,Texas,2023-09-20,Mid
+C10650,Customer 0650,West,Washington,2022-04-04,Mid
+C10651,Customer 0651,Midwest,Michigan,2023-09-10,Low
+C10652,Customer 0652,West,Colorado,2023-08-29,VIP
+C10653,Customer 0653,West,Washington,2022-03-21,Low
+C10654,Customer 0654,West,Colorado,2022-03-20,Mid
+C10655,Customer 0655,Northeast,Pennsylvania,2023-05-23,Mid
+C10656,Customer 0656,Midwest,Ohio,2023-09-08,Low
+C10657,Customer 0657,Northeast,Massachusetts,2022-10-15,Mid
+C10658,Customer 0658,Midwest,Illinois,2023-04-13,VIP
+C10659,Customer 0659,West,California,2023-12-31,Mid
+C10660,Customer 0660,South,Georgia,2022-08-24,Low
+C10661,Customer 0661,South,Texas,2022-06-14,No completed orders
+C10662,Customer 0662,Northeast,Massachusetts,2023-12-25,Low
+C10663,Customer 0663,West,Colorado,2022-07-24,High
+C10664,Customer 0664,Northeast,New York,2022-12-11,No completed orders
+C10665,Customer 0665,Northeast,Pennsylvania,2022-11-19,Mid
+C10666,Customer 0666,South,Florida,2023-01-17,No completed orders
+C10667,Customer 0667,Northeast,New York,2022-07-16,Mid
+C10668,Customer 0668,South,Texas,2023-05-11,Low
+C10669,Customer 0669,South,Georgia,2023-05-21,Low
+C10670,Customer 0670,South,Georgia,2022-05-27,Low
+C10671,Customer 0671,Northeast,Pennsylvania,2022-12-18,Mid
+C10672,Customer 0672,Northeast,Pennsylvania,2022-02-11,Low
+C10673,Customer 0673,South,Texas,2022-06-11,No completed orders
+C10674,Customer 0674,Northeast,Pennsylvania,2023-12-22,VIP
+C10675,Customer 0675,Midwest,Illinois,2023-01-05,Mid
+C10676,Customer 0676,Northeast,New York,2023-03-31,Mid
+C10677,Customer 0677,South,Georgia,2023-10-11,Mid
+C10678,Customer 0678,South,Florida,2023-06-06,VIP
+C10679,Customer 0679,South,Florida,2023-08-02,High
+C10680,Customer 0680,Northeast,Pennsylvania,2023-06-04,Mid
+C10681,Customer 0681,Northeast,New York,2022-12-31,High
+C10682,Customer 0682,West,Washington,2023-04-07,VIP
+C10683,Customer 0683,Northeast,Pennsylvania,2022-07-30,No completed orders
+C10684,Customer 0684,South,Florida,2023-10-13,No completed orders
+C10685,Customer 0685,South,Florida,2022-05-12,No completed orders
+C10686,Customer 0686,South,Florida,2023-10-08,VIP
+C10687,Customer 0687,South,Georgia,2023-10-04,Low
+C10688,Customer 0688,West,California,2022-04-14,Low
+C10689,Customer 0689,West,Colorado,2023-06-03,No completed orders
+C10690,Customer 0690,South,Georgia,2023-12-24,No completed orders
+C10691,Customer 0691,South,Georgia,2023-02-22,No completed orders
+C10692,Customer 0692,South,Florida,2022-09-06,No completed orders
+C10693,Customer 0693,South,Florida,2023-10-04,Low
+C10694,Customer 0694,Midwest,Ohio,2023-01-10,Low
+C10695,Customer 0695,Northeast,New York,2022-03-30,Low
+C10696,Customer 0696,South,Georgia,2022-07-01,Mid
+C10697,Customer 0697,West,Washington,2023-05-14,High
+C10698,Customer 0698,Northeast,Pennsylvania,2022-11-29,Low
+C10699,Customer 0699,South,Texas,2022-06-08,Mid
+C10700,Customer 0700,Midwest,Michigan,2023-08-07,No completed orders
+C10701,Customer 0701,Northeast,Massachusetts,2022-03-30,Mid
+C10702,Customer 0702,Northeast,Pennsylvania,2022-06-09,High
+C10703,Customer 0703,Northeast,New York,2022-12-06,Low
+C10704,Customer 0704,West,Washington,2022-01-29,High
+C10705,Customer 0705,Northeast,Massachusetts,2022-10-10,Low
+C10706,Customer 0706,Northeast,Massachusetts,2023-10-27,No completed orders
+C10707,Customer 0707,Northeast,New York,2023-11-19,Low
+C10708,Customer 0708,Northeast,Massachusetts,2023-09-29,High
+C10709,Customer 0709,Midwest,Illinois,2022-08-25,Low
+C10710,Customer 0710,South,Florida,2022-02-17,No completed orders
+C10711,Customer 0711,Midwest,Illinois,2023-08-18,High
+C10712,Customer 0712,Midwest,Ohio,2022-09-30,High
+C10713,Customer 0713,West,Washington,2023-07-01,No completed orders
+C10714,Customer 0714,Northeast,New York,2022-03-28,Low
+C10715,Customer 0715,West,Colorado,2023-05-03,High
+C10716,Customer 0716,Midwest,Michigan,2023-03-05,Mid
+C10717,Customer 0717,Northeast,New York,2023-11-03,Mid
+C10718,Customer 0718,West,California,2022-03-16,No completed orders
+C10719,Customer 0719,West,Colorado,2022-10-25,No completed orders
+C10720,Customer 0720,South,Texas,2023-12-24,High
+C10721,Customer 0721,West,Colorado,2022-10-12,No completed orders
+C10722,Customer 0722,South,Florida,2023-04-26,High
+C10723,Customer 0723,Midwest,Ohio,2022-04-28,Mid
+C10724,Customer 0724,West,California,2023-06-16,Mid
+C10725,Customer 0725,South,Florida,2022-07-21,Low
+C10726,Customer 0726,West,California,2023-02-22,High
+C10727,Customer 0727,South,Florida,2023-10-05,Low
+C10728,Customer 0728,West,Washington,2023-04-28,No completed orders
+C10729,Customer 0729,Midwest,Illinois,2022-12-13,Low
+C10730,Customer 0730,Northeast,Massachusetts,2022-05-19,Low
+C10731,Customer 0731,South,Florida,2022-09-07,High
+C10732,Customer 0732,South,Georgia,2023-09-12,Low
+C10733,Customer 0733,Northeast,New York,2022-06-07,VIP
+C10734,Customer 0734,Northeast,Pennsylvania,2023-04-25,High
+C10735,Customer 0735,South,Georgia,2022-12-21,Mid
+C10736,Customer 0736,Northeast,Pennsylvania,2022-08-23,VIP
+C10737,Customer 0737,Northeast,Pennsylvania,2023-06-08,VIP
+C10738,Customer 0738,West,Washington,2022-09-22,Mid
+C10739,Customer 0739,Midwest,Michigan,2022-07-29,No completed orders
+C10740,Customer 0740,West,Colorado,2023-01-22,Mid
+C10741,Customer 0741,South,Florida,2023-07-08,No completed orders
+C10742,Customer 0742,West,California,2023-09-23,No completed orders
+C10743,Customer 0743,Midwest,Ohio,2023-04-05,Low
+C10744,Customer 0744,Northeast,Pennsylvania,2023-04-29,Mid
+C10745,Customer 0745,Northeast,Pennsylvania,2023-07-29,No completed orders
+C10746,Customer 0746,Midwest,Ohio,2022-07-16,No completed orders
+C10747,Customer 0747,Northeast,New York,2022-07-03,No completed orders
+C10748,Customer 0748,South,Georgia,2022-12-20,High
+C10749,Customer 0749,West,California,2023-04-06,No completed orders
+C10750,Customer 0750,Northeast,New York,2023-04-17,Low
+C10751,Customer 0751,Northeast,Massachusetts,2022-04-23,Mid
+C10752,Customer 0752,West,Colorado,2023-07-24,Low
+C10753,Customer 0753,Midwest,Illinois,2022-09-23,Mid
+C10754,Customer 0754,Northeast,Massachusetts,2023-10-03,Mid
+C10755,Customer 0755,West,California,2023-06-13,High
+C10756,Customer 0756,West,Washington,2023-12-19,No completed orders
+C10757,Customer 0757,South,Texas,2023-04-07,No completed orders
+C10758,Customer 0758,Midwest,Ohio,2023-01-21,Mid
+C10759,Customer 0759,South,Florida,2022-05-18,No completed orders
+C10760,Customer 0760,Northeast,New York,2022-10-19,Low
+C10761,Customer 0761,Midwest,Illinois,2023-09-19,Mid
+C10762,Customer 0762,South,Georgia,2022-10-06,Mid
+C10763,Customer 0763,Midwest,Illinois,2022-02-08,High
+C10764,Customer 0764,West,California,2022-06-28,Mid
+C10765,Customer 0765,Northeast,New York,2023-03-11,No completed orders
+C10766,Customer 0766,Midwest,Michigan,2023-04-05,Low
+C10767,Customer 0767,Northeast,Massachusetts,2023-12-20,High
+C10768,Customer 0768,West,California,2023-11-13,Mid
+C10769,Customer 0769,South,Georgia,2023-01-23,Low
+C10770,Customer 0770,Midwest,Illinois,2023-02-09,Low
+C10771,Customer 0771,Midwest,Ohio,2023-08-08,Mid
+C10772,Customer 0772,South,Texas,2022-02-05,High
+C10773,Customer 0773,Midwest,Michigan,2023-03-11,Low
+C10774,Customer 0774,West,Colorado,2022-12-13,Low
+C10775,Customer 0775,Midwest,Michigan,2023-07-26,No completed orders
+C10776,Customer 0776,West,California,2023-08-08,Low
+C10777,Customer 0777,West,California,2023-04-24,High
+C10778,Customer 0778,South,Georgia,2023-04-25,VIP
+C10779,Customer 0779,South,Georgia,2023-05-20,No completed orders
+C10780,Customer 0780,Northeast,New York,2023-02-28,No completed orders
+C10781,Customer 0781,West,Colorado,2022-06-16,Mid
+C10782,Customer 0782,South,Georgia,2022-07-27,High
+C10783,Customer 0783,South,Florida,2023-06-26,Low
+C10784,Customer 0784,Northeast,Massachusetts,2023-03-28,High
+C10785,Customer 0785,West,California,2022-06-23,Mid
+C10786,Customer 0786,South,Texas,2023-10-03,No completed orders
+C10787,Customer 0787,Midwest,Illinois,2023-12-17,Mid
+C10788,Customer 0788,Northeast,New York,2023-04-03,Low
+C10789,Customer 0789,West,Colorado,2022-06-16,Mid
+C10790,Customer 0790,Northeast,Massachusetts,2023-11-16,No completed orders
+C10791,Customer 0791,Northeast,Pennsylvania,2022-06-22,Mid
+C10792,Customer 0792,West,California,2022-11-12,Low
+C10793,Customer 0793,West,Colorado,2023-09-19,Low
+C10794,Customer 0794,Northeast,New York,2023-01-16,Mid
+C10795,Customer 0795,South,Georgia,2022-06-27,No completed orders
+C10796,Customer 0796,West,California,2022-02-28,Low
+C10797,Customer 0797,West,California,2022-09-21,Mid
+C10798,Customer 0798,South,Texas,2023-05-06,No completed orders
+C10799,Customer 0799,South,Georgia,2023-06-06,High
+C10800,Customer 0800,West,California,2022-06-12,Mid
+C10801,Customer 0801,West,Washington,2022-04-26,Mid
+C10802,Customer 0802,West,Washington,2023-05-28,VIP
+C10803,Customer 0803,Midwest,Michigan,2022-04-27,High
+C10804,Customer 0804,Northeast,Massachusetts,2022-02-16,No completed orders
+C10805,Customer 0805,West,California,2022-12-22,Mid
+C10806,Customer 0806,West,Washington,2023-02-21,Mid
+C10807,Customer 0807,West,California,2022-06-27,VIP
+C10808,Customer 0808,Northeast,Pennsylvania,2022-06-04,No completed orders
+C10809,Customer 0809,Northeast,Pennsylvania,2022-06-22,Low
+C10810,Customer 0810,West,California,2022-09-08,Low
+C10811,Customer 0811,Northeast,Pennsylvania,2022-01-07,High
+C10812,Customer 0812,West,California,2022-01-09,High
+C10813,Customer 0813,South,Florida,2022-09-28,Low
+C10814,Customer 0814,Midwest,Ohio,2022-01-15,No completed orders
+C10815,Customer 0815,West,California,2022-08-21,Mid
+C10816,Customer 0816,South,Florida,2023-03-01,Mid
+C10817,Customer 0817,South,Texas,2022-01-23,Mid
+C10818,Customer 0818,Midwest,Michigan,2023-03-28,High
+C10819,Customer 0819,Midwest,Michigan,2023-03-30,No completed orders
+C10820,Customer 0820,South,Georgia,2023-02-23,Low
+C10821,Customer 0821,Midwest,Ohio,2023-04-03,Mid
+C10822,Customer 0822,West,Washington,2023-08-14,Mid
+C10823,Customer 0823,South,Florida,2022-02-21,No completed orders
+C10824,Customer 0824,Northeast,Pennsylvania,2022-05-04,High
+C10825,Customer 0825,South,Florida,2022-08-20,No completed orders
+C10826,Customer 0826,South,Florida,2023-05-18,Mid
+C10827,Customer 0827,Northeast,Massachusetts,2023-09-30,No completed orders
+C10828,Customer 0828,Northeast,Massachusetts,2023-11-02,Low
+C10829,Customer 0829,Midwest,Ohio,2023-03-01,Mid
+C10830,Customer 0830,South,Georgia,2022-10-27,Low
+C10831,Customer 0831,West,Washington,2022-10-28,VIP
+C10832,Customer 0832,South,Georgia,2022-02-13,Low
+C10833,Customer 0833,Northeast,Pennsylvania,2022-12-06,No completed orders
+C10834,Customer 0834,West,Washington,2023-01-10,Mid
+C10835,Customer 0835,West,Colorado,2022-06-02,Mid
+C10836,Customer 0836,South,Texas,2023-07-15,Low
+C10837,Customer 0837,Northeast,Pennsylvania,2023-08-16,No completed orders
+C10838,Customer 0838,Northeast,New York,2022-08-09,Low
+C10839,Customer 0839,South,Florida,2023-10-30,Mid
+C10840,Customer 0840,South,Texas,2022-03-20,No completed orders
+C10841,Customer 0841,South,Florida,2023-10-27,VIP
+C10842,Customer 0842,Northeast,Massachusetts,2023-07-15,High
+C10843,Customer 0843,South,Georgia,2022-06-13,Mid
+C10844,Customer 0844,West,California,2023-04-20,No completed orders
+C10845,Customer 0845,Midwest,Michigan,2022-08-15,High
+C10846,Customer 0846,South,Georgia,2023-08-07,High
+C10847,Customer 0847,Northeast,Massachusetts,2022-04-28,High
+C10848,Customer 0848,South,Florida,2022-06-28,High
+C10849,Customer 0849,South,Georgia,2022-08-13,Mid
+C10850,Customer 0850,West,California,2022-05-26,High
+C10851,Customer 0851,West,Colorado,2022-08-31,High
+C10852,Customer 0852,West,California,2023-03-16,No completed orders
+C10853,Customer 0853,West,Colorado,2023-04-08,No completed orders
+C10854,Customer 0854,West,California,2023-02-09,Low
+C10855,Customer 0855,West,Colorado,2022-05-19,No completed orders
+C10856,Customer 0856,Northeast,Pennsylvania,2022-05-28,High
+C10857,Customer 0857,Northeast,New York,2023-11-03,Low
+C10858,Customer 0858,South,Florida,2022-07-03,No completed orders
+C10859,Customer 0859,Midwest,Ohio,2022-03-17,No completed orders
+C10860,Customer 0860,Northeast,New York,2022-11-28,Low
+C10861,Customer 0861,West,Washington,2022-01-06,Low
+C10862,Customer 0862,Midwest,Michigan,2022-09-08,VIP
+C10863,Customer 0863,South,Texas,2023-09-17,No completed orders
+C10864,Customer 0864,Northeast,Pennsylvania,2022-07-15,High
+C10865,Customer 0865,South,Georgia,2023-05-29,High
+C10866,Customer 0866,Northeast,Massachusetts,2022-12-24,Low
+C10867,Customer 0867,West,Washington,2022-09-17,No completed orders
+C10868,Customer 0868,Midwest,Ohio,2023-04-28,No completed orders
+C10869,Customer 0869,West,California,2023-03-11,Mid
+C10870,Customer 0870,South,Florida,2022-08-21,Low
+C10871,Customer 0871,South,Georgia,2022-06-13,Mid
+C10872,Customer 0872,South,Texas,2023-11-01,No completed orders
+C10873,Customer 0873,West,Colorado,2022-05-03,Mid
+C10874,Customer 0874,West,Colorado,2023-12-02,Mid
+C10875,Customer 0875,Northeast,Pennsylvania,2022-12-10,Mid
+C10876,Customer 0876,West,Washington,2023-12-29,Mid
+C10877,Customer 0877,Northeast,Massachusetts,2022-09-15,High
+C10878,Customer 0878,West,Washington,2023-02-17,Low
+C10879,Customer 0879,Northeast,Pennsylvania,2023-03-26,Mid
+C10880,Customer 0880,South,Georgia,2022-09-05,Mid
+C10881,Customer 0881,West,Washington,2022-06-09,High
+C10882,Customer 0882,Northeast,Pennsylvania,2023-01-15,Mid
+C10883,Customer 0883,South,Florida,2023-04-29,Mid
+C10884,Customer 0884,South,Florida,2022-07-10,No completed orders
+C10885,Customer 0885,South,Texas,2023-07-14,No completed orders
+C10886,Customer 0886,Midwest,Ohio,2023-04-12,No completed orders
+C10887,Customer 0887,West,Washington,2022-05-02,Low
+C10888,Customer 0888,West,Colorado,2023-11-17,Low
+C10889,Customer 0889,South,Georgia,2022-02-02,High
+C10890,Customer 0890,South,Texas,2023-04-23,Low
+C10891,Customer 0891,South,Florida,2022-11-17,High
+C10892,Customer 0892,South,Georgia,2023-04-23,VIP
+C10893,Customer 0893,Northeast,Massachusetts,2023-07-20,Mid
+C10894,Customer 0894,West,Washington,2023-05-17,No completed orders
+C10895,Customer 0895,West,Colorado,2023-04-21,VIP
+C10896,Customer 0896,West,Washington,2023-09-06,No completed orders
+C10897,Customer 0897,South,Georgia,2023-05-28,No completed orders
+C10898,Customer 0898,South,Florida,2023-08-18,VIP
+C10899,Customer 0899,South,Texas,2022-10-22,No completed orders
+C10900,Customer 0900,South,Florida,2022-05-29,No completed orders
+C10901,Customer 0901,South,Georgia,2022-06-21,VIP
+C10902,Customer 0902,Northeast,Massachusetts,2023-03-23,No completed orders
+C10903,Customer 0903,Northeast,Pennsylvania,2023-01-24,Mid
+C10904,Customer 0904,West,California,2022-02-26,No completed orders
+C10905,Customer 0905,South,Georgia,2022-05-30,High
+C10906,Customer 0906,West,California,2023-12-08,No completed orders
+C10907,Customer 0907,Northeast,Pennsylvania,2023-06-15,Mid
+C10908,Customer 0908,Midwest,Ohio,2023-07-06,High
+C10909,Customer 0909,Northeast,Pennsylvania,2022-05-24,Mid
+C10910,Customer 0910,South,Georgia,2022-02-16,Mid
+C10911,Customer 0911,Northeast,Pennsylvania,2022-08-01,High
+C10912,Customer 0912,Northeast,Pennsylvania,2023-09-18,Mid
+C10913,Customer 0913,West,Washington,2023-01-05,Low
+C10914,Customer 0914,South,Georgia,2023-07-27,No completed orders
+C10915,Customer 0915,Midwest,Illinois,2022-12-22,High
+C10916,Customer 0916,South,Texas,2022-12-24,Low
+C10917,Customer 0917,South,Florida,2023-03-15,Mid
+C10918,Customer 0918,South,Georgia,2023-12-02,No completed orders
+C10919,Customer 0919,Northeast,Pennsylvania,2022-11-16,VIP
+C10920,Customer 0920,West,Washington,2023-03-11,High
+C10921,Customer 0921,West,Washington,2023-11-03,Low
+C10922,Customer 0922,West,Washington,2022-09-29,No completed orders
+C10923,Customer 0923,South,Georgia,2023-09-06,VIP
+C10924,Customer 0924,Northeast,Pennsylvania,2023-01-26,No completed orders
+C10925,Customer 0925,West,California,2023-10-04,No completed orders
+C10926,Customer 0926,South,Florida,2022-12-08,No completed orders
+C10927,Customer 0927,Northeast,Massachusetts,2023-04-05,VIP
+C10928,Customer 0928,South,Georgia,2022-08-24,Mid
+C10929,Customer 0929,West,Washington,2023-04-09,Mid
+C10930,Customer 0930,Midwest,Michigan,2022-08-27,VIP
+C10931,Customer 0931,West,Washington,2023-03-21,Mid
+C10932,Customer 0932,West,Colorado,2023-07-30,High
+C10933,Customer 0933,Northeast,New York,2022-11-14,Low
+C10934,Customer 0934,West,Colorado,2022-11-10,Mid
+C10935,Customer 0935,South,Texas,2022-08-24,No completed orders
+C10936,Customer 0936,Midwest,Ohio,2023-06-18,High
+C10937,Customer 0937,Northeast,Pennsylvania,2023-03-09,Mid
+C10938,Customer 0938,West,Colorado,2023-01-13,No completed orders
+C10939,Customer 0939,South,Florida,2022-01-19,VIP
+C10940,Customer 0940,Northeast,Massachusetts,2022-03-22,Mid
+C10941,Customer 0941,South,Texas,2022-01-06,Mid
+C10942,Customer 0942,Northeast,Pennsylvania,2023-09-13,Mid
+C10943,Customer 0943,Northeast,New York,2023-09-14,Low
+C10944,Customer 0944,Midwest,Illinois,2022-02-19,Low
+C10945,Customer 0945,South,Florida,2022-02-03,High
+C10946,Customer 0946,West,California,2023-07-25,Low
+C10947,Customer 0947,South,Texas,2023-01-19,Mid
+C10948,Customer 0948,West,Washington,2022-08-14,VIP
+C10949,Customer 0949,South,Georgia,2023-03-25,Low
+C10950,Customer 0950,Midwest,Illinois,2022-06-22,No completed orders
+C10951,Customer 0951,Midwest,Michigan,2022-05-25,No completed orders
+C10952,Customer 0952,South,Florida,2022-09-26,Low
+C10953,Customer 0953,West,California,2023-10-16,No completed orders
+C10954,Customer 0954,South,Georgia,2023-07-15,Mid
+C10955,Customer 0955,Northeast,Massachusetts,2022-05-19,Low
+C10956,Customer 0956,Midwest,Michigan,2023-02-15,No completed orders
+C10957,Customer 0957,West,California,2023-10-08,VIP
+C10958,Customer 0958,Northeast,New York,2023-11-26,High
+C10959,Customer 0959,South,Texas,2023-07-11,VIP
+C10960,Customer 0960,West,Washington,2022-04-05,No completed orders
+C10961,Customer 0961,West,Colorado,2022-06-25,Mid
+C10962,Customer 0962,West,Colorado,2022-06-09,Mid
+C10963,Customer 0963,South,Florida,2022-04-21,Low
+C10964,Customer 0964,Midwest,Ohio,2022-05-08,Low
+C10965,Customer 0965,South,Georgia,2022-08-19,High
+C10966,Customer 0966,West,Washington,2023-02-10,High
+C10967,Customer 0967,South,Texas,2022-10-18,Mid
+C10968,Customer 0968,West,California,2022-11-04,Low
+C10969,Customer 0969,South,Texas,2022-06-29,High
+C10970,Customer 0970,Midwest,Ohio,2022-04-21,Low
+C10971,Customer 0971,Midwest,Ohio,2023-12-31,No completed orders
+C10972,Customer 0972,South,Florida,2023-03-14,Mid
+C10973,Customer 0973,West,Washington,2022-06-17,No completed orders
+C10974,Customer 0974,South,Georgia,2023-08-15,VIP
+C10975,Customer 0975,Midwest,Michigan,2023-08-30,Mid
+C10976,Customer 0976,South,Texas,2023-12-07,High
+C10977,Customer 0977,South,Texas,2022-04-27,High
+C10978,Customer 0978,South,Texas,2023-04-13,High
+C10979,Customer 0979,Northeast,Pennsylvania,2023-12-17,Low
+C10980,Customer 0980,Northeast,Massachusetts,2023-08-12,No completed orders
+C10981,Customer 0981,Midwest,Michigan,2022-06-14,Low
+C10982,Customer 0982,Midwest,Ohio,2023-10-14,No completed orders
+C10983,Customer 0983,Midwest,Ohio,2022-11-04,Mid
+C10984,Customer 0984,Northeast,New York,2022-12-23,Mid
+C10985,Customer 0985,South,Florida,2023-02-12,VIP
+C10986,Customer 0986,Northeast,New York,2023-07-18,No completed orders
+C10987,Customer 0987,West,Washington,2022-03-29,Mid
+C10988,Customer 0988,West,California,2023-01-29,High
+C10989,Customer 0989,South,Texas,2023-08-20,Mid
+C10990,Customer 0990,Midwest,Illinois,2023-02-05,High
+C10991,Customer 0991,Northeast,Pennsylvania,2022-07-20,No completed orders
+C10992,Customer 0992,South,Georgia,2022-02-11,No completed orders
+C10993,Customer 0993,Northeast,Massachusetts,2023-02-05,No completed orders
+C10994,Customer 0994,South,Florida,2023-05-29,Low
+C10995,Customer 0995,Midwest,Michigan,2023-02-06,No completed orders
+C10996,Customer 0996,West,Washington,2023-12-16,Mid
+C10997,Customer 0997,Northeast,Massachusetts,2023-03-16,No completed orders
+C10998,Customer 0998,South,Florida,2023-01-07,Mid
+C10999,Customer 0999,Midwest,Ohio,2022-02-10,Mid
+C11000,Customer 1000,West,Washington,2023-02-12,High
+C11001,Customer 1001,Midwest,Michigan,2022-05-04,High
+C11002,Customer 1002,South,Florida,2023-06-14,High
+C11003,Customer 1003,Midwest,Ohio,2022-04-28,Mid
+C11004,Customer 1004,South,Texas,2023-10-24,Low
+C11005,Customer 1005,West,Colorado,2022-08-09,Mid
+C11006,Customer 1006,South,Georgia,2022-11-13,No completed orders
+C11007,Customer 1007,Midwest,Illinois,2022-04-16,High
+C11008,Customer 1008,Northeast,New York,2022-06-03,Mid
+C11009,Customer 1009,South,Georgia,2023-11-05,Mid
+C11010,Customer 1010,West,California,2022-07-27,VIP
+C11011,Customer 1011,Midwest,Michigan,2023-01-10,Low
+C11012,Customer 1012,South,Georgia,2023-12-18,Low
+C11013,Customer 1013,West,Colorado,2023-04-01,High
+C11014,Customer 1014,West,California,2022-01-31,Low
+C11015,Customer 1015,South,Florida,2022-09-18,Low
+C11016,Customer 1016,South,Florida,2022-10-10,No completed orders
+C11017,Customer 1017,South,Georgia,2022-07-21,Low
+C11018,Customer 1018,Midwest,Illinois,2022-06-26,No completed orders
+C11019,Customer 1019,South,Texas,2023-01-03,High
+C11020,Customer 1020,South,Texas,2022-10-03,Mid
+C11021,Customer 1021,West,Colorado,2022-08-03,Mid
+C11022,Customer 1022,West,Colorado,2022-10-29,No completed orders
+C11023,Customer 1023,West,California,2022-09-08,Mid
+C11024,Customer 1024,West,California,2022-06-16,No completed orders
+C11025,Customer 1025,West,California,2022-11-27,High
+C11026,Customer 1026,West,Colorado,2023-11-19,Mid
+C11027,Customer 1027,West,Washington,2023-01-05,Low
+C11028,Customer 1028,South,Texas,2023-03-13,Mid
+C11029,Customer 1029,South,Texas,2023-12-20,No completed orders
+C11030,Customer 1030,South,Florida,2023-03-24,Low
+C11031,Customer 1031,Midwest,Ohio,2022-06-13,VIP
+C11032,Customer 1032,South,Texas,2022-10-18,Low
+C11033,Customer 1033,South,Georgia,2022-12-23,Low
+C11034,Customer 1034,Midwest,Ohio,2022-12-13,No completed orders
+C11035,Customer 1035,South,Texas,2022-04-20,Mid
+C11036,Customer 1036,Northeast,Pennsylvania,2022-03-19,Low
+C11037,Customer 1037,West,Colorado,2022-09-13,Mid
+C11038,Customer 1038,West,California,2023-10-30,Low
+C11039,Customer 1039,Northeast,New York,2023-06-08,No completed orders
+C11040,Customer 1040,Northeast,New York,2023-09-07,No completed orders
+C11041,Customer 1041,South,Georgia,2022-05-08,Mid
+C11042,Customer 1042,West,Washington,2022-10-30,Low
+C11043,Customer 1043,West,Colorado,2023-03-01,No completed orders
+C11044,Customer 1044,Northeast,Massachusetts,2022-11-14,Mid
+C11045,Customer 1045,West,Washington,2022-11-01,Mid
+C11046,Customer 1046,Northeast,Massachusetts,2022-09-20,Low
+C11047,Customer 1047,South,Georgia,2022-02-07,No completed orders
+C11048,Customer 1048,West,Washington,2023-09-18,Mid
+C11049,Customer 1049,Northeast,Pennsylvania,2023-11-13,Mid
+C11050,Customer 1050,Northeast,Pennsylvania,2022-03-01,High
+C11051,Customer 1051,South,Georgia,2022-10-29,Mid
+C11052,Customer 1052,Midwest,Michigan,2023-01-14,Mid
+C11053,Customer 1053,West,Washington,2023-07-27,Mid
+C11054,Customer 1054,West,California,2023-12-22,Mid
+C11055,Customer 1055,Northeast,Massachusetts,2022-10-31,No completed orders
+C11056,Customer 1056,Northeast,Pennsylvania,2023-07-01,Mid
+C11057,Customer 1057,West,Colorado,2023-11-16,Mid
+C11058,Customer 1058,South,Florida,2023-08-30,No completed orders
+C11059,Customer 1059,West,California,2022-08-01,Mid
+C11060,Customer 1060,Midwest,Ohio,2023-08-20,High
+C11061,Customer 1061,Northeast,Pennsylvania,2022-10-28,Mid
+C11062,Customer 1062,West,California,2022-01-13,Low
+C11063,Customer 1063,Northeast,New York,2023-07-08,No completed orders
+C11064,Customer 1064,South,Texas,2023-09-02,VIP
+C11065,Customer 1065,Midwest,Michigan,2022-09-08,Low
+C11066,Customer 1066,South,Florida,2022-11-26,Low
+C11067,Customer 1067,Midwest,Illinois,2022-09-23,Low
+C11068,Customer 1068,Midwest,Illinois,2022-03-27,No completed orders
+C11069,Customer 1069,West,California,2023-12-28,No completed orders
+C11070,Customer 1070,West,Washington,2022-01-17,VIP
+C11071,Customer 1071,South,Georgia,2023-02-10,Mid
+C11072,Customer 1072,Northeast,Massachusetts,2022-01-11,Mid
+C11073,Customer 1073,West,Colorado,2023-05-19,VIP
+C11074,Customer 1074,West,Colorado,2023-10-20,Low
+C11075,Customer 1075,South,Georgia,2023-04-15,Mid
+C11076,Customer 1076,South,Texas,2023-03-19,High
+C11077,Customer 1077,South,Georgia,2023-08-28,Low
+C11078,Customer 1078,Northeast,New York,2023-12-13,No completed orders
+C11079,Customer 1079,Midwest,Ohio,2023-09-22,High
+C11080,Customer 1080,South,Georgia,2022-06-18,Mid
+C11081,Customer 1081,West,California,2023-02-16,No completed orders
+C11082,Customer 1082,West,California,2023-08-21,Mid
+C11083,Customer 1083,West,California,2022-08-04,Low
+C11084,Customer 1084,South,Texas,2023-05-08,High
+C11085,Customer 1085,South,Florida,2022-01-17,High
+C11086,Customer 1086,West,Colorado,2023-10-03,No completed orders
+C11087,Customer 1087,West,California,2023-03-25,VIP
+C11088,Customer 1088,South,Florida,2023-06-27,Mid
+C11089,Customer 1089,West,Colorado,2023-08-26,Low
+C11090,Customer 1090,Northeast,Pennsylvania,2022-06-09,High
+C11091,Customer 1091,West,California,2022-11-25,Mid
+C11092,Customer 1092,Northeast,Massachusetts,2023-09-19,No completed orders
+C11093,Customer 1093,Northeast,New York,2022-05-01,Mid
+C11094,Customer 1094,South,Texas,2023-08-24,No completed orders
+C11095,Customer 1095,Northeast,New York,2022-07-30,VIP
+C11096,Customer 1096,Northeast,Massachusetts,2023-02-25,No completed orders
+C11097,Customer 1097,Northeast,New York,2023-01-08,VIP
+C11098,Customer 1098,South,Texas,2023-05-17,High
+C11099,Customer 1099,West,California,2023-09-03,High
+C11100,Customer 1100,Northeast,Massachusetts,2022-09-12,Mid
+C11101,Customer 1101,Midwest,Ohio,2022-05-06,Low
+C11102,Customer 1102,West,Washington,2022-11-05,No completed orders
+C11103,Customer 1103,Northeast,New York,2023-03-23,Low
+C11104,Customer 1104,Northeast,Massachusetts,2023-07-02,Mid
+C11105,Customer 1105,West,Washington,2023-07-04,Low
+C11106,Customer 1106,West,California,2022-09-06,Mid
+C11107,Customer 1107,South,Georgia,2023-11-15,Low
+C11108,Customer 1108,West,Colorado,2022-03-02,No completed orders
+C11109,Customer 1109,Northeast,Massachusetts,2022-03-27,High
+C11110,Customer 1110,South,Florida,2022-01-19,Mid
+C11111,Customer 1111,West,Colorado,2023-11-08,High
+C11112,Customer 1112,South,Florida,2022-05-12,Low
+C11113,Customer 1113,West,Washington,2023-03-16,Low
+C11114,Customer 1114,South,Florida,2023-08-17,Mid
+C11115,Customer 1115,West,California,2023-07-14,No completed orders
+C11116,Customer 1116,South,Georgia,2023-11-24,Mid
+C11117,Customer 1117,South,Texas,2022-02-09,No completed orders
+C11118,Customer 1118,Northeast,New York,2022-10-25,Low
+C11119,Customer 1119,Northeast,Pennsylvania,2023-01-05,Mid
+C11120,Customer 1120,West,Washington,2023-05-24,Mid
+C11121,Customer 1121,Northeast,Massachusetts,2023-03-31,High
+C11122,Customer 1122,Northeast,New York,2023-02-13,No completed orders
+C11123,Customer 1123,Northeast,New York,2022-08-12,Mid
+C11124,Customer 1124,Northeast,Pennsylvania,2022-03-19,Mid
+C11125,Customer 1125,West,Washington,2022-11-12,High
+C11126,Customer 1126,South,Texas,2022-07-09,Mid
+C11127,Customer 1127,West,Colorado,2023-02-09,High
+C11128,Customer 1128,Northeast,Massachusetts,2023-08-05,VIP
+C11129,Customer 1129,Midwest,Michigan,2023-02-08,Mid
+C11130,Customer 1130,South,Florida,2023-03-02,High
+C11131,Customer 1131,South,Florida,2022-01-31,Mid
+C11132,Customer 1132,West,Colorado,2023-04-16,High
+C11133,Customer 1133,West,Colorado,2022-11-17,Low
+C11134,Customer 1134,West,California,2022-04-01,Mid
+C11135,Customer 1135,Northeast,Pennsylvania,2022-06-06,No completed orders
+C11136,Customer 1136,Northeast,Pennsylvania,2023-07-24,No completed orders
+C11137,Customer 1137,Midwest,Ohio,2023-11-01,Low
+C11138,Customer 1138,South,Texas,2023-01-06,No completed orders
+C11139,Customer 1139,West,California,2023-12-14,Mid
+C11140,Customer 1140,Midwest,Illinois,2022-05-12,Mid
+C11141,Customer 1141,Midwest,Illinois,2022-08-07,Mid
+C11142,Customer 1142,West,Colorado,2023-11-10,High
+C11143,Customer 1143,Midwest,Michigan,2022-05-08,Mid
+C11144,Customer 1144,Northeast,Massachusetts,2023-04-27,Mid
+C11145,Customer 1145,Northeast,Massachusetts,2022-06-10,Low
+C11146,Customer 1146,Midwest,Michigan,2022-08-30,No completed orders
+C11147,Customer 1147,South,Florida,2022-12-15,High
+C11148,Customer 1148,South,Florida,2022-09-20,Mid
+C11149,Customer 1149,South,Florida,2023-10-01,Mid
+C11150,Customer 1150,West,California,2023-12-12,Mid
+C11151,Customer 1151,West,California,2023-01-01,Mid
+C11152,Customer 1152,Midwest,Ohio,2023-01-19,Mid
+C11153,Customer 1153,South,Georgia,2022-02-10,High
+C11154,Customer 1154,South,Texas,2022-06-20,No completed orders
+C11155,Customer 1155,South,Texas,2022-01-30,No completed orders
+C11156,Customer 1156,South,Texas,2023-09-18,Mid
+C11157,Customer 1157,Midwest,Michigan,2022-06-15,Mid
+C11158,Customer 1158,Midwest,Ohio,2022-09-06,No completed orders
+C11159,Customer 1159,Northeast,Massachusetts,2023-09-08,Low
+C11160,Customer 1160,Northeast,Massachusetts,2023-06-05,Mid
+C11161,Customer 1161,Northeast,New York,2023-03-30,Mid
+C11162,Customer 1162,West,Colorado,2022-01-29,Mid
+C11163,Customer 1163,Midwest,Illinois,2023-02-15,No completed orders
+C11164,Customer 1164,Northeast,New York,2023-02-14,VIP
+C11165,Customer 1165,West,Colorado,2022-08-21,Low
+C11166,Customer 1166,South,Florida,2023-06-28,Mid
+C11167,Customer 1167,South,Texas,2023-11-10,Low
+C11168,Customer 1168,West,Washington,2022-07-09,Mid
+C11169,Customer 1169,Northeast,New York,2022-08-30,No completed orders
+C11170,Customer 1170,Northeast,Pennsylvania,2022-08-24,Mid
+C11171,Customer 1171,Midwest,Michigan,2023-09-02,High
+C11172,Customer 1172,Northeast,New York,2022-02-26,Mid
+C11173,Customer 1173,Midwest,Ohio,2023-10-17,Low
+C11174,Customer 1174,Northeast,New York,2023-07-20,No completed orders
+C11175,Customer 1175,Northeast,Massachusetts,2022-12-19,No completed orders
+C11176,Customer 1176,Northeast,New York,2023-03-02,VIP
+C11177,Customer 1177,South,Texas,2023-10-15,Mid
+C11178,Customer 1178,Northeast,Massachusetts,2023-07-16,Mid
+C11179,Customer 1179,Northeast,Pennsylvania,2022-07-22,No completed orders
+C11180,Customer 1180,West,Colorado,2022-02-06,No completed orders
+C11181,Customer 1181,South,Texas,2023-04-26,No completed orders
+C11182,Customer 1182,South,Georgia,2022-04-17,Mid
+C11183,Customer 1183,Northeast,New York,2022-03-06,No completed orders
+C11184,Customer 1184,South,Georgia,2023-12-19,Mid
+C11185,Customer 1185,South,Texas,2022-12-12,VIP
+C11186,Customer 1186,Midwest,Ohio,2023-04-21,No completed orders
+C11187,Customer 1187,Northeast,New York,2022-06-08,Mid
+C11188,Customer 1188,West,Colorado,2022-03-16,No completed orders
+C11189,Customer 1189,West,California,2022-02-15,No completed orders
+C11190,Customer 1190,Northeast,Pennsylvania,2022-09-16,Low
+C11191,Customer 1191,Northeast,New York,2022-01-03,Mid
+C11192,Customer 1192,Northeast,Massachusetts,2022-11-03,Mid
+C11193,Customer 1193,Midwest,Illinois,2022-08-26,High
+C11194,Customer 1194,Northeast,Pennsylvania,2023-01-20,Mid
+C11195,Customer 1195,West,Washington,2023-03-07,No completed orders
+C11196,Customer 1196,West,Colorado,2022-08-14,High
+C11197,Customer 1197,West,Colorado,2022-11-29,No completed orders
+C11198,Customer 1198,South,Florida,2022-02-27,High
+C11199,Customer 1199,West,California,2022-08-09,Mid
+C11200,Customer 1200,Northeast,New York,2023-12-16,No completed orders
+C11201,Customer 1201,South,Texas,2023-12-25,Mid
+C11202,Customer 1202,South,Georgia,2022-12-21,No completed orders
+C11203,Customer 1203,West,Colorado,2023-11-17,Mid
+C11204,Customer 1204,Midwest,Ohio,2023-01-01,Low
+C11205,Customer 1205,West,Colorado,2022-04-02,Mid
+C11206,Customer 1206,Northeast,New York,2023-09-26,No completed orders
+C11207,Customer 1207,West,Colorado,2022-10-31,Low
+C11208,Customer 1208,South,Florida,2023-03-24,Low
+C11209,Customer 1209,South,Texas,2023-04-19,No completed orders
+C11210,Customer 1210,West,California,2022-08-13,Mid
+C11211,Customer 1211,South,Florida,2023-06-20,VIP
+C11212,Customer 1212,South,Florida,2023-01-01,No completed orders
+C11213,Customer 1213,Midwest,Illinois,2022-09-25,No completed orders
+C11214,Customer 1214,Northeast,Massachusetts,2022-08-06,No completed orders
+C11215,Customer 1215,South,Texas,2023-06-29,Mid
+C11216,Customer 1216,Northeast,Pennsylvania,2022-07-02,Mid
+C11217,Customer 1217,Northeast,Massachusetts,2022-04-01,Mid
+C11218,Customer 1218,West,California,2023-10-06,No completed orders
+C11219,Customer 1219,Midwest,Ohio,2022-08-31,Low
+C11220,Customer 1220,South,Georgia,2023-04-13,No completed orders
+C11221,Customer 1221,South,Florida,2023-06-07,High
+C11222,Customer 1222,South,Georgia,2023-09-04,High
+C11223,Customer 1223,Midwest,Ohio,2023-04-02,Mid
+C11224,Customer 1224,West,Colorado,2023-06-01,No completed orders
+C11225,Customer 1225,West,California,2023-09-04,No completed orders
+C11226,Customer 1226,South,Texas,2023-11-20,Low
+C11227,Customer 1227,South,Florida,2022-02-04,Mid
+C11228,Customer 1228,South,Georgia,2023-06-27,High
+C11229,Customer 1229,Midwest,Michigan,2022-05-08,Mid
+C11230,Customer 1230,South,Georgia,2023-10-13,Mid
+C11231,Customer 1231,Midwest,Michigan,2022-02-05,No completed orders
+C11232,Customer 1232,Midwest,Ohio,2022-06-30,Low
+C11233,Customer 1233,South,Texas,2022-05-21,Mid
+C11234,Customer 1234,South,Georgia,2023-03-17,No completed orders
+C11235,Customer 1235,South,Florida,2022-01-04,Low
+C11236,Customer 1236,Northeast,New York,2022-01-13,High
+C11237,Customer 1237,Northeast,New York,2023-01-04,Mid
+C11238,Customer 1238,West,Colorado,2023-12-11,No completed orders
+C11239,Customer 1239,South,Texas,2023-01-21,High
+C11240,Customer 1240,Northeast,New York,2022-11-22,Mid
+C11241,Customer 1241,Midwest,Michigan,2023-04-26,No completed orders
+C11242,Customer 1242,West,California,2023-02-07,High
+C11243,Customer 1243,South,Texas,2022-10-08,Mid
+C11244,Customer 1244,West,Colorado,2023-03-06,Mid
+C11245,Customer 1245,West,Washington,2022-01-03,Mid
+C11246,Customer 1246,Midwest,Michigan,2022-06-28,Mid
+C11247,Customer 1247,Midwest,Ohio,2023-05-07,High
+C11248,Customer 1248,Northeast,New York,2022-09-07,Low
+C11249,Customer 1249,West,California,2022-02-09,Low
+C11250,Customer 1250,South,Georgia,2022-04-01,Mid
+C11251,Customer 1251,West,California,2023-09-25,Mid
+C11252,Customer 1252,Midwest,Ohio,2022-08-29,Mid
+C11253,Customer 1253,Northeast,Massachusetts,2022-01-17,No completed orders
+C11254,Customer 1254,Northeast,Massachusetts,2023-06-17,High
+C11255,Customer 1255,Midwest,Michigan,2023-01-23,No completed orders
+C11256,Customer 1256,Midwest,Ohio,2022-11-26,High
+C11257,Customer 1257,Northeast,Massachusetts,2023-10-16,Mid
+C11258,Customer 1258,West,Washington,2022-08-18,High
+C11259,Customer 1259,West,Washington,2023-02-22,Low
+C11260,Customer 1260,South,Georgia,2023-06-28,High
+C11261,Customer 1261,South,Texas,2023-03-21,VIP
+C11262,Customer 1262,Northeast,New York,2022-06-01,Mid
+C11263,Customer 1263,West,Washington,2023-05-13,Mid
+C11264,Customer 1264,South,Florida,2023-06-27,VIP
+C11265,Customer 1265,West,California,2022-03-31,VIP
+C11266,Customer 1266,South,Georgia,2022-05-01,No completed orders
+C11267,Customer 1267,Midwest,Ohio,2023-05-08,Low
+C11268,Customer 1268,South,Texas,2022-03-28,No completed orders
+C11269,Customer 1269,Northeast,Pennsylvania,2023-10-05,Mid
+C11270,Customer 1270,West,Colorado,2022-03-21,Low
+C11271,Customer 1271,South,Florida,2023-12-13,Mid
+C11272,Customer 1272,South,Texas,2023-05-06,Low
+C11273,Customer 1273,West,California,2022-11-20,Mid
+C11274,Customer 1274,West,Washington,2022-07-15,Mid
+C11275,Customer 1275,West,California,2022-09-09,Low
+C11276,Customer 1276,Northeast,Massachusetts,2023-07-01,Mid
+C11277,Customer 1277,Midwest,Illinois,2023-07-04,No completed orders
+C11278,Customer 1278,West,California,2022-06-02,VIP
+C11279,Customer 1279,South,Florida,2023-02-01,No completed orders
+C11280,Customer 1280,Northeast,Pennsylvania,2023-12-26,Mid
+C11281,Customer 1281,West,Colorado,2022-07-07,Mid
+C11282,Customer 1282,South,Texas,2023-05-22,Low
+C11283,Customer 1283,Midwest,Illinois,2022-05-06,No completed orders
+C11284,Customer 1284,West,Washington,2023-09-01,Low
+C11285,Customer 1285,Midwest,Ohio,2022-05-05,High
+C11286,Customer 1286,South,Georgia,2022-08-06,Mid
+C11287,Customer 1287,South,Georgia,2022-12-02,High
+C11288,Customer 1288,South,Florida,2022-09-28,Low
+C11289,Customer 1289,Northeast,New York,2022-05-05,VIP
+C11290,Customer 1290,West,California,2023-04-13,No completed orders
+C11291,Customer 1291,West,California,2022-01-15,Low
+C11292,Customer 1292,South,Florida,2023-12-19,No completed orders
+C11293,Customer 1293,South,Texas,2022-02-08,Mid
+C11294,Customer 1294,West,California,2022-09-01,No completed orders
+C11295,Customer 1295,Northeast,Pennsylvania,2023-11-10,No completed orders
+C11296,Customer 1296,South,Georgia,2022-04-24,No completed orders
+C11297,Customer 1297,South,Florida,2022-02-23,Mid
+C11298,Customer 1298,Midwest,Michigan,2023-06-28,Low
+C11299,Customer 1299,Northeast,Pennsylvania,2022-02-23,Low
+C11300,Customer 1300,Midwest,Michigan,2023-10-19,High
+C11301,Customer 1301,South,Georgia,2022-11-26,No completed orders
+C11302,Customer 1302,Midwest,Illinois,2023-09-27,Mid
+C11303,Customer 1303,Northeast,Pennsylvania,2022-06-28,Low
+C11304,Customer 1304,South,Georgia,2022-04-14,No completed orders
+C11305,Customer 1305,South,Georgia,2023-12-04,Low
+C11306,Customer 1306,Northeast,Massachusetts,2023-07-11,High
+C11307,Customer 1307,Northeast,Pennsylvania,2023-10-28,High
+C11308,Customer 1308,Northeast,Pennsylvania,2022-08-22,No completed orders
+C11309,Customer 1309,South,Georgia,2022-10-23,Low
+C11310,Customer 1310,Northeast,Pennsylvania,2023-02-26,VIP
+C11311,Customer 1311,West,Colorado,2022-11-24,Low
+C11312,Customer 1312,South,Florida,2022-06-27,No completed orders
+C11313,Customer 1313,West,Colorado,2022-10-01,VIP
+C11314,Customer 1314,West,Washington,2023-03-21,No completed orders
+C11315,Customer 1315,Northeast,Pennsylvania,2022-01-28,VIP
+C11316,Customer 1316,Midwest,Michigan,2022-09-03,Mid
+C11317,Customer 1317,West,Colorado,2022-08-02,Low
+C11318,Customer 1318,Midwest,Ohio,2022-02-21,Mid
+C11319,Customer 1319,South,Florida,2022-03-31,Low
+C11320,Customer 1320,South,Texas,2022-12-28,No completed orders
+C11321,Customer 1321,Northeast,Massachusetts,2022-03-16,Mid
+C11322,Customer 1322,South,Florida,2022-09-09,VIP
+C11323,Customer 1323,West,Washington,2023-02-14,No completed orders
+C11324,Customer 1324,West,Colorado,2023-09-30,Mid
+C11325,Customer 1325,Northeast,Pennsylvania,2022-03-14,High
+C11326,Customer 1326,Midwest,Illinois,2022-11-14,Low
+C11327,Customer 1327,South,Florida,2022-03-17,Low
+C11328,Customer 1328,West,Colorado,2022-11-09,No completed orders
+C11329,Customer 1329,Northeast,Pennsylvania,2022-12-17,No completed orders
+C11330,Customer 1330,West,Colorado,2023-08-07,Mid
+C11331,Customer 1331,West,Colorado,2022-11-19,No completed orders
+C11332,Customer 1332,Northeast,Pennsylvania,2023-11-14,No completed orders
+C11333,Customer 1333,Northeast,Pennsylvania,2022-04-11,High
+C11334,Customer 1334,West,Washington,2022-02-08,Mid
+C11335,Customer 1335,Northeast,New York,2022-01-04,Low
+C11336,Customer 1336,South,Florida,2022-09-18,Low
+C11337,Customer 1337,West,Colorado,2022-05-21,Mid
+C11338,Customer 1338,Midwest,Illinois,2022-03-08,Low
+C11339,Customer 1339,South,Georgia,2022-06-22,Low
+C11340,Customer 1340,South,Florida,2023-12-13,Low
+C11341,Customer 1341,Northeast,Pennsylvania,2023-08-08,VIP
+C11342,Customer 1342,West,California,2022-01-14,No completed orders
+C11343,Customer 1343,South,Georgia,2023-10-31,Mid
+C11344,Customer 1344,Northeast,Massachusetts,2022-05-30,Low
+C11345,Customer 1345,South,Florida,2022-10-24,Low
+C11346,Customer 1346,West,Washington,2022-08-28,Mid
+C11347,Customer 1347,Northeast,Massachusetts,2022-10-23,No completed orders
+C11348,Customer 1348,West,Colorado,2023-07-10,High
+C11349,Customer 1349,Midwest,Illinois,2023-06-05,No completed orders
+C11350,Customer 1350,West,Colorado,2023-03-10,High
+C11351,Customer 1351,West,Colorado,2023-04-03,Mid
+C11352,Customer 1352,West,California,2023-06-16,High
+C11353,Customer 1353,West,California,2022-05-15,VIP
+C11354,Customer 1354,Northeast,Massachusetts,2022-10-16,Low
+C11355,Customer 1355,West,Colorado,2022-03-20,Mid
+C11356,Customer 1356,South,Georgia,2023-05-30,No completed orders
+C11357,Customer 1357,South,Georgia,2022-11-16,Mid
+C11358,Customer 1358,West,Colorado,2023-04-11,VIP
+C11359,Customer 1359,West,Washington,2023-02-17,No completed orders
+C11360,Customer 1360,Midwest,Ohio,2022-07-19,High
+C11361,Customer 1361,South,Texas,2022-04-12,No completed orders
+C11362,Customer 1362,South,Florida,2023-12-12,Low
+C11363,Customer 1363,South,Texas,2022-08-03,Mid
+C11364,Customer 1364,South,Texas,2022-03-21,No completed orders
+C11365,Customer 1365,South,Georgia,2022-08-12,Low
+C11366,Customer 1366,Northeast,Pennsylvania,2023-10-21,No completed orders
+C11367,Customer 1367,Northeast,Massachusetts,2022-07-10,High
+C11368,Customer 1368,West,California,2023-12-22,High
+C11369,Customer 1369,South,Texas,2022-12-03,Mid
+C11370,Customer 1370,West,California,2023-09-22,Mid
+C11371,Customer 1371,Midwest,Michigan,2023-04-22,High
+C11372,Customer 1372,Northeast,New York,2022-02-02,VIP
+C11373,Customer 1373,Northeast,New York,2023-01-07,Low
+C11374,Customer 1374,Northeast,Pennsylvania,2022-11-01,High
+C11375,Customer 1375,West,Colorado,2022-05-28,Low
+C11376,Customer 1376,Northeast,Pennsylvania,2023-02-06,Low
+C11377,Customer 1377,South,Texas,2022-03-17,High
+C11378,Customer 1378,West,Washington,2023-05-25,Low
+C11379,Customer 1379,West,California,2023-08-23,High
+C11380,Customer 1380,Northeast,Pennsylvania,2022-03-09,Low
+C11381,Customer 1381,Northeast,New York,2022-12-16,No completed orders
+C11382,Customer 1382,Northeast,Pennsylvania,2023-04-24,No completed orders
+C11383,Customer 1383,Northeast,Massachusetts,2022-02-15,Mid
+C11384,Customer 1384,Northeast,Pennsylvania,2022-10-12,No completed orders
+C11385,Customer 1385,Midwest,Ohio,2022-07-08,Mid
+C11386,Customer 1386,West,California,2022-01-29,No completed orders
+C11387,Customer 1387,South,Georgia,2023-08-10,Mid
+C11388,Customer 1388,Midwest,Ohio,2022-11-21,Mid
+C11389,Customer 1389,Northeast,Massachusetts,2023-07-03,Low
+C11390,Customer 1390,West,Washington,2023-03-05,Mid
+C11391,Customer 1391,Midwest,Ohio,2023-10-02,VIP
+C11392,Customer 1392,West,Washington,2023-12-29,Low
+C11393,Customer 1393,West,California,2023-03-16,Mid
+C11394,Customer 1394,South,Texas,2022-09-15,Low
+C11395,Customer 1395,Northeast,New York,2022-11-05,No completed orders
+C11396,Customer 1396,Northeast,New York,2023-08-26,High
+C11397,Customer 1397,South,Georgia,2022-11-08,Low
+C11398,Customer 1398,West,California,2023-01-15,Mid
+C11399,Customer 1399,South,Texas,2022-05-22,VIP
+C11400,Customer 1400,West,California,2023-12-24,Mid
+C11401,Customer 1401,South,Georgia,2023-04-21,Mid
+C11402,Customer 1402,Northeast,Massachusetts,2022-08-30,Mid
+C11403,Customer 1403,South,Texas,2023-03-04,Low
+C11404,Customer 1404,Midwest,Ohio,2022-10-20,Low
+C11405,Customer 1405,Midwest,Illinois,2022-04-24,Low
+C11406,Customer 1406,South,Texas,2023-10-01,Low
+C11407,Customer 1407,Northeast,New York,2023-10-09,No completed orders
+C11408,Customer 1408,West,Colorado,2023-09-02,VIP
+C11409,Customer 1409,Northeast,New York,2022-09-26,Mid
+C11410,Customer 1410,West,Washington,2022-07-07,Mid
+C11411,Customer 1411,Northeast,Pennsylvania,2022-02-06,No completed orders
+C11412,Customer 1412,Northeast,Pennsylvania,2023-06-19,No completed orders
+C11413,Customer 1413,South,Florida,2022-08-28,No completed orders
+C11414,Customer 1414,South,Texas,2023-10-14,VIP
+C11415,Customer 1415,South,Florida,2023-09-27,VIP
+C11416,Customer 1416,South,Texas,2022-04-04,No completed orders
+C11417,Customer 1417,West,Washington,2023-11-01,No completed orders
+C11418,Customer 1418,South,Texas,2022-04-13,High
+C11419,Customer 1419,South,Florida,2022-12-24,Mid
+C11420,Customer 1420,South,Florida,2022-12-12,Low
+C11421,Customer 1421,Northeast,Pennsylvania,2023-11-30,No completed orders
+C11422,Customer 1422,Midwest,Ohio,2023-04-25,Mid
+C11423,Customer 1423,Northeast,Pennsylvania,2023-10-01,High
+C11424,Customer 1424,Midwest,Ohio,2023-03-11,No completed orders
+C11425,Customer 1425,Northeast,Pennsylvania,2023-08-26,Mid
+C11426,Customer 1426,West,Washington,2023-09-15,No completed orders
+C11427,Customer 1427,South,Georgia,2023-09-20,No completed orders
+C11428,Customer 1428,West,Washington,2022-10-28,VIP
+C11429,Customer 1429,South,Georgia,2022-10-06,VIP
+C11430,Customer 1430,Northeast,Massachusetts,2023-12-20,High
+C11431,Customer 1431,West,Washington,2023-07-07,Low
+C11432,Customer 1432,Midwest,Ohio,2023-11-01,Mid
+C11433,Customer 1433,West,Colorado,2023-02-26,Mid
+C11434,Customer 1434,South,Florida,2023-11-10,No completed orders
+C11435,Customer 1435,Midwest,Illinois,2023-06-10,No completed orders
+C11436,Customer 1436,West,Colorado,2023-06-27,Low
+C11437,Customer 1437,Midwest,Michigan,2022-05-10,High
+C11438,Customer 1438,South,Texas,2023-02-18,High
+C11439,Customer 1439,Midwest,Michigan,2023-06-18,Low
+C11440,Customer 1440,Midwest,Ohio,2023-07-10,VIP
+C11441,Customer 1441,West,California,2023-12-01,Mid
+C11442,Customer 1442,South,Florida,2022-08-27,Mid
+C11443,Customer 1443,South,Georgia,2022-08-09,VIP
+C11444,Customer 1444,West,California,2023-12-09,No completed orders
+C11445,Customer 1445,South,Georgia,2023-12-21,Mid
+C11446,Customer 1446,West,Washington,2022-05-12,Mid
+C11447,Customer 1447,South,Texas,2022-10-04,High
+C11448,Customer 1448,Northeast,Massachusetts,2023-11-24,Low
+C11449,Customer 1449,West,Washington,2022-05-26,Mid
+C11450,Customer 1450,Northeast,Pennsylvania,2023-07-26,VIP
+C11451,Customer 1451,Northeast,Pennsylvania,2022-03-23,Low
+C11452,Customer 1452,Midwest,Illinois,2022-05-11,Mid
+C11453,Customer 1453,West,Colorado,2023-07-28,VIP
+C11454,Customer 1454,West,Washington,2023-03-20,Mid
+C11455,Customer 1455,South,Texas,2023-02-10,No completed orders
+C11456,Customer 1456,Northeast,Pennsylvania,2023-09-18,Mid
+C11457,Customer 1457,West,Washington,2022-08-13,Low
+C11458,Customer 1458,Northeast,Massachusetts,2023-01-03,High
+C11459,Customer 1459,Northeast,Pennsylvania,2023-03-21,No completed orders
+C11460,Customer 1460,South,Texas,2023-06-25,High
+C11461,Customer 1461,South,Texas,2022-08-31,Mid
+C11462,Customer 1462,West,Colorado,2023-04-08,High
+C11463,Customer 1463,West,California,2022-11-24,Low
+C11464,Customer 1464,Midwest,Illinois,2023-01-31,No completed orders
+C11465,Customer 1465,Northeast,New York,2023-09-22,Mid
+C11466,Customer 1466,South,Georgia,2022-10-15,High
+C11467,Customer 1467,South,Texas,2023-05-03,VIP
+C11468,Customer 1468,Northeast,New York,2023-11-19,High
+C11469,Customer 1469,South,Florida,2023-07-11,High
+C11470,Customer 1470,South,Texas,2023-12-23,Low
+C11471,Customer 1471,Northeast,Massachusetts,2023-03-02,No completed orders
+C11472,Customer 1472,Midwest,Ohio,2022-07-25,No completed orders
+C11473,Customer 1473,Midwest,Ohio,2023-12-25,High
+C11474,Customer 1474,Northeast,Massachusetts,2023-04-16,VIP
+C11475,Customer 1475,South,Georgia,2022-06-26,Low
+C11476,Customer 1476,West,Washington,2022-08-20,No completed orders
+C11477,Customer 1477,West,Washington,2022-07-11,Mid
+C11478,Customer 1478,West,California,2023-09-01,No completed orders
+C11479,Customer 1479,South,Texas,2022-03-09,VIP
+C11480,Customer 1480,West,California,2023-06-25,No completed orders
+C11481,Customer 1481,South,Texas,2023-02-09,No completed orders
+C11482,Customer 1482,South,Texas,2022-02-23,High
+C11483,Customer 1483,Northeast,New York,2023-03-24,No completed orders
+C11484,Customer 1484,South,Texas,2023-07-04,Low
+C11485,Customer 1485,South,Texas,2023-06-14,Low
+C11486,Customer 1486,South,Florida,2023-01-21,High
+C11487,Customer 1487,West,California,2022-09-02,Low
+C11488,Customer 1488,South,Texas,2022-04-30,No completed orders
+C11489,Customer 1489,South,Texas,2022-01-09,Low
+C11490,Customer 1490,Northeast,New York,2022-09-20,VIP
+C11491,Customer 1491,South,Texas,2023-04-07,Low
+C11492,Customer 1492,South,Florida,2022-01-28,Low
+C11493,Customer 1493,South,Florida,2023-12-31,Low
+C11494,Customer 1494,Northeast,Pennsylvania,2023-03-04,Mid
+C11495,Customer 1495,West,Washington,2022-08-04,High
+C11496,Customer 1496,West,Washington,2023-12-04,No completed orders
+C11497,Customer 1497,South,Georgia,2022-05-15,Mid
+C11498,Customer 1498,Midwest,Illinois,2023-12-01,No completed orders
+C11499,Customer 1499,West,Colorado,2022-07-25,Low
+C11500,Customer 1500,West,Colorado,2022-10-05,Mid
+C11501,Customer 1501,Midwest,Ohio,2022-11-07,Low
+C11502,Customer 1502,West,Colorado,2023-12-28,Low
+C11503,Customer 1503,West,California,2022-07-03,No completed orders
+C11504,Customer 1504,West,Colorado,2023-12-12,Low
+C11505,Customer 1505,South,Florida,2022-09-11,Mid
+C11506,Customer 1506,Northeast,New York,2022-07-28,VIP
+C11507,Customer 1507,Northeast,New York,2023-04-11,No completed orders
+C11508,Customer 1508,South,Georgia,2023-05-22,Mid
+C11509,Customer 1509,South,Florida,2022-09-09,High
+C11510,Customer 1510,South,Texas,2022-04-08,No completed orders
+C11511,Customer 1511,Midwest,Ohio,2022-10-17,Low
+C11512,Customer 1512,Midwest,Michigan,2023-01-30,Low
+C11513,Customer 1513,West,Washington,2022-01-30,No completed orders
+C11514,Customer 1514,Northeast,New York,2022-02-27,Low
+C11515,Customer 1515,Northeast,New York,2023-11-02,Low
+C11516,Customer 1516,West,California,2022-01-27,Low
+C11517,Customer 1517,West,Colorado,2022-10-25,High
+C11518,Customer 1518,West,Colorado,2023-07-12,Low
+C11519,Customer 1519,West,Colorado,2022-08-28,VIP
+C11520,Customer 1520,West,Washington,2022-12-28,No completed orders
+C11521,Customer 1521,South,Georgia,2022-03-05,No completed orders
+C11522,Customer 1522,South,Florida,2023-08-03,High
+C11523,Customer 1523,South,Florida,2023-04-08,VIP
+C11524,Customer 1524,Midwest,Illinois,2023-09-14,Low
+C11525,Customer 1525,West,Washington,2023-09-23,VIP
+C11526,Customer 1526,South,Florida,2022-09-14,No completed orders
+C11527,Customer 1527,Midwest,Illinois,2022-01-31,High
+C11528,Customer 1528,South,Florida,2022-09-10,No completed orders
+C11529,Customer 1529,Northeast,Pennsylvania,2022-04-17,Mid
+C11530,Customer 1530,Northeast,Massachusetts,2023-01-25,High
+C11531,Customer 1531,Northeast,Massachusetts,2022-04-17,Mid
+C11532,Customer 1532,West,California,2023-11-04,Mid
+C11533,Customer 1533,South,Texas,2023-03-16,Mid
+C11534,Customer 1534,West,California,2022-07-04,High
+C11535,Customer 1535,Midwest,Illinois,2023-11-04,No completed orders
+C11536,Customer 1536,Northeast,Pennsylvania,2023-07-16,Low
+C11537,Customer 1537,Northeast,Pennsylvania,2022-11-16,Low
+C11538,Customer 1538,West,Washington,2022-04-17,VIP
+C11539,Customer 1539,South,Florida,2022-09-08,Mid
+C11540,Customer 1540,West,Washington,2023-03-03,Mid
+C11541,Customer 1541,Northeast,Massachusetts,2023-07-14,No completed orders
+C11542,Customer 1542,Midwest,Ohio,2022-07-11,No completed orders
+C11543,Customer 1543,West,Washington,2023-06-27,Mid
+C11544,Customer 1544,Northeast,Pennsylvania,2022-07-26,Mid
+C11545,Customer 1545,South,Florida,2022-06-30,High
+C11546,Customer 1546,West,Washington,2022-11-23,Low
+C11547,Customer 1547,South,Florida,2022-04-28,Low
+C11548,Customer 1548,South,Texas,2022-10-23,Mid
+C11549,Customer 1549,South,Texas,2022-09-19,High
+C11550,Customer 1550,South,Texas,2022-07-24,No completed orders
+C11551,Customer 1551,West,Washington,2023-07-21,VIP
+C11552,Customer 1552,West,Colorado,2022-08-31,Mid
+C11553,Customer 1553,South,Georgia,2023-05-23,No completed orders
+C11554,Customer 1554,West,Colorado,2023-06-10,High
+C11555,Customer 1555,Northeast,New York,2023-05-02,Low
+C11556,Customer 1556,Northeast,Pennsylvania,2022-07-16,Low
+C11557,Customer 1557,Midwest,Michigan,2023-08-29,Mid
+C11558,Customer 1558,West,Washington,2022-06-22,No completed orders
+C11559,Customer 1559,Northeast,New York,2022-07-22,No completed orders
+C11560,Customer 1560,Northeast,Massachusetts,2023-10-01,VIP
+C11561,Customer 1561,South,Georgia,2022-09-05,No completed orders
+C11562,Customer 1562,West,Colorado,2023-05-24,No completed orders
+C11563,Customer 1563,Northeast,Massachusetts,2022-01-31,No completed orders
+C11564,Customer 1564,South,Florida,2023-03-25,Mid
+C11565,Customer 1565,West,Washington,2023-09-27,No completed orders
+C11566,Customer 1566,South,Texas,2023-06-02,No completed orders
+C11567,Customer 1567,Northeast,Massachusetts,2023-03-02,VIP
+C11568,Customer 1568,Northeast,New York,2023-09-12,High
+C11569,Customer 1569,South,Georgia,2022-08-06,Mid
+C11570,Customer 1570,South,Georgia,2022-10-03,Mid
+C11571,Customer 1571,West,Washington,2022-02-20,No completed orders
+C11572,Customer 1572,Midwest,Ohio,2023-05-25,Low
+C11573,Customer 1573,Midwest,Michigan,2023-06-13,VIP
+C11574,Customer 1574,West,Washington,2023-07-03,VIP
+C11575,Customer 1575,South,Georgia,2023-07-01,Mid
+C11576,Customer 1576,South,Florida,2022-04-03,No completed orders
+C11577,Customer 1577,West,California,2023-05-02,No completed orders
+C11578,Customer 1578,South,Texas,2023-07-12,High
+C11579,Customer 1579,West,California,2022-05-29,No completed orders
+C11580,Customer 1580,West,Washington,2022-12-14,High
+C11581,Customer 1581,Northeast,Massachusetts,2023-10-29,No completed orders
+C11582,Customer 1582,South,Florida,2022-10-30,No completed orders
+C11583,Customer 1583,Northeast,New York,2023-07-04,No completed orders
+C11584,Customer 1584,Northeast,Pennsylvania,2023-01-23,High
+C11585,Customer 1585,South,Florida,2023-04-26,High
+C11586,Customer 1586,South,Georgia,2023-04-03,Low
+C11587,Customer 1587,West,Washington,2023-04-21,No completed orders
+C11588,Customer 1588,West,Washington,2023-07-23,Low
+C11589,Customer 1589,West,Washington,2023-10-23,Mid
+C11590,Customer 1590,South,Texas,2022-08-04,Mid
+C11591,Customer 1591,South,Texas,2023-11-09,No completed orders
+C11592,Customer 1592,South,Florida,2023-04-04,Mid
+C11593,Customer 1593,Northeast,Pennsylvania,2023-03-11,Mid
+C11594,Customer 1594,West,California,2022-08-28,Low
+C11595,Customer 1595,South,Florida,2022-11-01,Mid
+C11596,Customer 1596,Northeast,Pennsylvania,2023-04-21,Low
+C11597,Customer 1597,West,Colorado,2022-09-23,No completed orders
+C11598,Customer 1598,South,Florida,2022-07-29,High
+C11599,Customer 1599,Northeast,New York,2023-08-21,Mid
+C11600,Customer 1600,Northeast,New York,2022-10-31,No completed orders
+C11601,Customer 1601,Midwest,Ohio,2023-04-16,Mid
+C11602,Customer 1602,West,Colorado,2022-01-23,No completed orders
+C11603,Customer 1603,Northeast,New York,2022-02-26,No completed orders
+C11604,Customer 1604,West,Colorado,2023-09-12,No completed orders
+C11605,Customer 1605,West,Colorado,2022-04-14,No completed orders
+C11606,Customer 1606,West,California,2023-08-04,No completed orders
+C11607,Customer 1607,Northeast,Massachusetts,2023-10-20,Mid
+C11608,Customer 1608,Northeast,New York,2022-12-18,Low
+C11609,Customer 1609,West,Colorado,2023-10-08,Mid
+C11610,Customer 1610,South,Florida,2022-11-08,Low
+C11611,Customer 1611,Midwest,Illinois,2023-11-26,Mid
+C11612,Customer 1612,West,California,2022-06-23,Mid
+C11613,Customer 1613,Northeast,Massachusetts,2022-11-09,High
+C11614,Customer 1614,West,California,2022-10-11,Low
+C11615,Customer 1615,West,California,2023-07-27,Low
+C11616,Customer 1616,West,California,2022-02-01,Low
+C11617,Customer 1617,South,Florida,2023-08-28,No completed orders
+C11618,Customer 1618,West,Colorado,2022-01-18,High
+C11619,Customer 1619,South,Florida,2022-08-19,High
+C11620,Customer 1620,West,California,2023-03-12,Low
+C11621,Customer 1621,West,Washington,2022-04-17,No completed orders
+C11622,Customer 1622,West,Colorado,2022-12-24,No completed orders
+C11623,Customer 1623,South,Texas,2023-12-29,Mid
+C11624,Customer 1624,Northeast,New York,2023-08-24,Low
+C11625,Customer 1625,Northeast,New York,2022-01-23,No completed orders
+C11626,Customer 1626,South,Georgia,2023-03-08,Mid
+C11627,Customer 1627,South,Texas,2023-03-13,No completed orders
+C11628,Customer 1628,Midwest,Ohio,2022-02-19,Low
+C11629,Customer 1629,South,Georgia,2023-04-20,VIP
+C11630,Customer 1630,West,Washington,2023-01-16,Mid
+C11631,Customer 1631,West,Washington,2023-05-13,High
+C11632,Customer 1632,South,Texas,2022-08-06,Mid
+C11633,Customer 1633,West,California,2022-07-06,No completed orders
+C11634,Customer 1634,Midwest,Illinois,2023-06-22,No completed orders
+C11635,Customer 1635,South,Georgia,2023-06-11,Mid
+C11636,Customer 1636,Northeast,New York,2022-04-29,No completed orders
+C11637,Customer 1637,West,California,2022-06-07,VIP
+C11638,Customer 1638,West,Colorado,2023-03-05,High
+C11639,Customer 1639,West,Washington,2023-08-29,No completed orders
+C11640,Customer 1640,West,Washington,2022-05-28,Mid
+C11641,Customer 1641,West,Colorado,2022-06-09,No completed orders
+C11642,Customer 1642,South,Florida,2023-08-13,Mid
+C11643,Customer 1643,Midwest,Michigan,2023-05-24,Mid
+C11644,Customer 1644,South,Florida,2023-10-21,Low
+C11645,Customer 1645,West,Colorado,2023-07-26,Mid
+C11646,Customer 1646,Northeast,Pennsylvania,2023-11-27,VIP
+C11647,Customer 1647,South,Florida,2022-05-18,Mid
+C11648,Customer 1648,West,California,2022-07-18,Mid
+C11649,Customer 1649,South,Georgia,2022-06-23,Low
+C11650,Customer 1650,West,California,2022-02-10,Mid
+C11651,Customer 1651,South,Texas,2023-07-23,No completed orders
+C11652,Customer 1652,West,Washington,2023-04-29,High
+C11653,Customer 1653,West,Colorado,2022-03-04,High
+C11654,Customer 1654,South,Texas,2022-05-25,No completed orders
+C11655,Customer 1655,West,Colorado,2022-05-20,Low
+C11656,Customer 1656,South,Georgia,2022-10-22,No completed orders
+C11657,Customer 1657,Midwest,Michigan,2022-11-29,VIP
+C11658,Customer 1658,Midwest,Ohio,2022-07-30,Mid
+C11659,Customer 1659,West,California,2023-11-11,High
+C11660,Customer 1660,Northeast,Massachusetts,2022-06-05,Mid
+C11661,Customer 1661,Northeast,New York,2023-02-15,Mid
+C11662,Customer 1662,Midwest,Michigan,2022-11-16,No completed orders
+C11663,Customer 1663,Midwest,Ohio,2022-10-11,Low
+C11664,Customer 1664,South,Florida,2023-08-26,Mid
+C11665,Customer 1665,Northeast,Massachusetts,2023-12-16,No completed orders
+C11666,Customer 1666,South,Georgia,2022-01-05,Mid
+C11667,Customer 1667,West,Washington,2022-12-05,High
+C11668,Customer 1668,Northeast,Pennsylvania,2022-03-28,Low
+C11669,Customer 1669,South,Georgia,2022-11-13,Mid
+C11670,Customer 1670,West,Colorado,2023-03-27,No completed orders
+C11671,Customer 1671,Northeast,Massachusetts,2022-10-28,No completed orders
+C11672,Customer 1672,West,Colorado,2022-08-14,Mid
+C11673,Customer 1673,South,Texas,2022-08-16,No completed orders
+C11674,Customer 1674,West,California,2022-08-07,High
+C11675,Customer 1675,West,Washington,2022-08-26,Mid
+C11676,Customer 1676,West,Colorado,2022-10-01,Mid
+C11677,Customer 1677,Northeast,New York,2023-05-18,No completed orders
+C11678,Customer 1678,South,Florida,2022-03-12,Mid
+C11679,Customer 1679,West,California,2022-01-30,Mid
+C11680,Customer 1680,South,Florida,2023-01-13,Low
+C11681,Customer 1681,Northeast,New York,2023-05-13,Mid
+C11682,Customer 1682,Northeast,Pennsylvania,2022-07-08,No completed orders
+C11683,Customer 1683,West,Colorado,2022-05-27,No completed orders
+C11684,Customer 1684,Midwest,Michigan,2023-04-02,No completed orders
+C11685,Customer 1685,Midwest,Michigan,2022-10-08,Mid
+C11686,Customer 1686,West,California,2023-06-22,Mid
+C11687,Customer 1687,South,Florida,2022-04-17,Mid
+C11688,Customer 1688,South,Texas,2022-03-30,High
+C11689,Customer 1689,South,Florida,2023-02-08,Low
+C11690,Customer 1690,Midwest,Ohio,2022-10-14,Mid
+C11691,Customer 1691,Northeast,Pennsylvania,2023-06-17,VIP
+C11692,Customer 1692,West,California,2023-01-05,Mid
+C11693,Customer 1693,West,Colorado,2022-09-16,Mid
+C11694,Customer 1694,South,Florida,2022-04-27,No completed orders
+C11695,Customer 1695,Midwest,Michigan,2022-04-30,Low
+C11696,Customer 1696,Northeast,Massachusetts,2023-07-06,High
+C11697,Customer 1697,West,Washington,2022-06-15,No completed orders
+C11698,Customer 1698,West,Colorado,2023-01-02,Low
+C11699,Customer 1699,West,Colorado,2023-08-21,Mid
+C11700,Customer 1700,South,Texas,2023-10-18,Low
+C11701,Customer 1701,Northeast,Massachusetts,2022-07-15,High
+C11702,Customer 1702,Northeast,New York,2022-03-22,No completed orders
+C11703,Customer 1703,Northeast,Massachusetts,2023-07-20,Mid
+C11704,Customer 1704,Northeast,Pennsylvania,2023-05-17,Low
+C11705,Customer 1705,Northeast,Pennsylvania,2022-08-30,Mid
+C11706,Customer 1706,West,California,2023-03-10,Low
+C11707,Customer 1707,Northeast,Massachusetts,2022-05-18,No completed orders
+C11708,Customer 1708,Northeast,Massachusetts,2023-05-27,No completed orders
+C11709,Customer 1709,West,Washington,2023-06-15,No completed orders
+C11710,Customer 1710,Midwest,Illinois,2022-08-07,Low
+C11711,Customer 1711,West,California,2022-12-09,No completed orders
+C11712,Customer 1712,Midwest,Ohio,2022-09-01,Mid
+C11713,Customer 1713,West,Washington,2022-01-23,No completed orders
+C11714,Customer 1714,Midwest,Michigan,2022-04-03,Mid
+C11715,Customer 1715,South,Florida,2023-12-02,No completed orders
+C11716,Customer 1716,Midwest,Ohio,2022-11-29,High
+C11717,Customer 1717,South,Florida,2022-04-18,Mid
+C11718,Customer 1718,South,Georgia,2022-02-02,No completed orders
+C11719,Customer 1719,South,Florida,2022-09-15,Low
+C11720,Customer 1720,Northeast,Massachusetts,2023-12-19,High
+C11721,Customer 1721,West,California,2022-10-08,Mid
+C11722,Customer 1722,South,Georgia,2023-12-31,High
+C11723,Customer 1723,Northeast,Pennsylvania,2022-12-24,Low
+C11724,Customer 1724,South,Texas,2023-07-12,Mid
+C11725,Customer 1725,West,Washington,2023-07-28,Low
+C11726,Customer 1726,South,Texas,2022-01-21,Low
+C11727,Customer 1727,Midwest,Michigan,2022-01-05,Mid
+C11728,Customer 1728,West,California,2023-11-05,Mid
+C11729,Customer 1729,Northeast,New York,2023-11-12,High
+C11730,Customer 1730,West,California,2022-04-07,Mid
+C11731,Customer 1731,South,Florida,2023-04-17,No completed orders
+C11732,Customer 1732,Northeast,New York,2023-11-06,No completed orders
+C11733,Customer 1733,Midwest,Ohio,2023-11-25,VIP
+C11734,Customer 1734,West,Colorado,2022-08-05,No completed orders
+C11735,Customer 1735,South,Georgia,2023-08-20,No completed orders
+C11736,Customer 1736,Midwest,Illinois,2023-04-17,Mid
+C11737,Customer 1737,South,Texas,2023-11-09,High
+C11738,Customer 1738,Midwest,Illinois,2022-04-18,No completed orders
+C11739,Customer 1739,Midwest,Michigan,2023-03-15,No completed orders
+C11740,Customer 1740,Midwest,Ohio,2022-01-18,No completed orders
+C11741,Customer 1741,Midwest,Ohio,2022-09-18,No completed orders
+C11742,Customer 1742,Northeast,Pennsylvania,2022-01-09,No completed orders
+C11743,Customer 1743,Midwest,Ohio,2022-11-20,No completed orders
+C11744,Customer 1744,Midwest,Illinois,2023-08-16,Low
+C11745,Customer 1745,Midwest,Ohio,2023-04-26,No completed orders
+C11746,Customer 1746,Northeast,Pennsylvania,2022-08-20,High
+C11747,Customer 1747,South,Texas,2022-11-08,Low
+C11748,Customer 1748,South,Florida,2022-09-26,Low
+C11749,Customer 1749,Northeast,Massachusetts,2023-06-19,Low
+C11750,Customer 1750,Northeast,New York,2022-07-14,No completed orders
+C11751,Customer 1751,South,Texas,2022-03-09,High
+C11752,Customer 1752,West,Washington,2023-01-05,No completed orders
+C11753,Customer 1753,Northeast,Massachusetts,2023-08-29,Low
+C11754,Customer 1754,West,California,2022-12-15,No completed orders
+C11755,Customer 1755,South,Florida,2022-05-30,Mid
+C11756,Customer 1756,West,Washington,2022-02-03,Mid
+C11757,Customer 1757,South,Florida,2023-11-21,High
+C11758,Customer 1758,South,Georgia,2023-07-10,No completed orders
+C11759,Customer 1759,Midwest,Illinois,2022-04-24,Mid
+C11760,Customer 1760,West,Washington,2022-02-23,Mid
+C11761,Customer 1761,South,Texas,2022-04-05,High
+C11762,Customer 1762,South,Georgia,2022-10-02,Low
+C11763,Customer 1763,Midwest,Illinois,2023-08-16,No completed orders
+C11764,Customer 1764,West,Colorado,2022-04-27,VIP
+C11765,Customer 1765,Northeast,New York,2023-08-21,No completed orders
+C11766,Customer 1766,South,Texas,2022-01-02,Low
+C11767,Customer 1767,South,Florida,2023-06-24,No completed orders
+C11768,Customer 1768,West,Colorado,2022-07-26,Low
+C11769,Customer 1769,South,Texas,2023-12-03,Low
+C11770,Customer 1770,South,Texas,2022-12-14,No completed orders
+C11771,Customer 1771,West,Colorado,2022-07-17,Mid
+C11772,Customer 1772,South,Texas,2022-06-27,High
+C11773,Customer 1773,Northeast,New York,2023-08-27,Low
+C11774,Customer 1774,Northeast,Pennsylvania,2022-10-22,Mid
+C11775,Customer 1775,Northeast,New York,2022-09-14,VIP
+C11776,Customer 1776,Northeast,Pennsylvania,2023-06-22,Low
+C11777,Customer 1777,South,Georgia,2023-01-28,Mid
+C11778,Customer 1778,West,Colorado,2023-04-30,High
+C11779,Customer 1779,West,California,2022-11-22,Mid
+C11780,Customer 1780,Northeast,New York,2022-02-16,Mid
+C11781,Customer 1781,Midwest,Ohio,2022-01-05,Mid
+C11782,Customer 1782,Northeast,Massachusetts,2022-01-29,No completed orders
+C11783,Customer 1783,West,Colorado,2023-02-24,Mid
+C11784,Customer 1784,Northeast,Massachusetts,2023-01-10,Mid
+C11785,Customer 1785,Midwest,Michigan,2023-06-30,No completed orders
+C11786,Customer 1786,South,Georgia,2023-10-16,Mid
+C11787,Customer 1787,Midwest,Michigan,2022-05-08,No completed orders
+C11788,Customer 1788,South,Texas,2023-11-30,No completed orders
+C11789,Customer 1789,West,California,2023-11-12,No completed orders
+C11790,Customer 1790,Northeast,New York,2023-03-26,Low
+C11791,Customer 1791,West,Washington,2023-01-23,Low
+C11792,Customer 1792,South,Texas,2022-05-09,Mid
+C11793,Customer 1793,West,Colorado,2022-05-11,Mid
+C11794,Customer 1794,West,California,2022-01-14,Low
+C11795,Customer 1795,West,Colorado,2023-04-17,High
+C11796,Customer 1796,Northeast,Pennsylvania,2022-11-13,High
+C11797,Customer 1797,South,Texas,2022-05-21,No completed orders
+C11798,Customer 1798,South,Texas,2022-04-08,No completed orders
+C11799,Customer 1799,South,Florida,2022-02-16,Low
+C11800,Customer 1800,Midwest,Ohio,2023-04-13,No completed orders
+C11801,Customer 1801,West,California,2023-05-16,No completed orders
+C11802,Customer 1802,West,Washington,2023-04-07,No completed orders
+C11803,Customer 1803,South,Texas,2022-03-22,High
+C11804,Customer 1804,Midwest,Illinois,2022-01-31,Low
+C11805,Customer 1805,West,Colorado,2022-03-19,No completed orders
+C11806,Customer 1806,West,Colorado,2023-07-03,No completed orders
+C11807,Customer 1807,Northeast,New York,2023-06-25,High
+C11808,Customer 1808,South,Georgia,2022-08-04,No completed orders
+C11809,Customer 1809,West,Washington,2022-02-10,Mid
+C11810,Customer 1810,South,Florida,2022-08-22,Mid
+C11811,Customer 1811,South,Texas,2023-08-15,Low
+C11812,Customer 1812,West,Washington,2022-04-15,VIP
+C11813,Customer 1813,West,Washington,2023-08-05,No completed orders
+C11814,Customer 1814,West,Washington,2022-12-05,Low
+C11815,Customer 1815,West,California,2022-04-14,Mid
+C11816,Customer 1816,South,Texas,2023-11-13,High
+C11817,Customer 1817,South,Florida,2023-01-14,Mid
+C11818,Customer 1818,South,Texas,2023-05-06,Mid
+C11819,Customer 1819,Midwest,Illinois,2022-03-12,Low
+C11820,Customer 1820,South,Florida,2022-09-29,High
+C11821,Customer 1821,Midwest,Michigan,2023-04-07,No completed orders
+C11822,Customer 1822,South,Florida,2023-04-17,Mid
+C11823,Customer 1823,West,California,2022-02-15,Mid
+C11824,Customer 1824,South,Georgia,2023-03-18,No completed orders
+C11825,Customer 1825,South,Florida,2023-11-21,Mid
+C11826,Customer 1826,Northeast,Pennsylvania,2023-07-29,Low
+C11827,Customer 1827,Northeast,New York,2022-06-01,VIP
+C11828,Customer 1828,West,Washington,2023-10-29,Mid
+C11829,Customer 1829,South,Texas,2023-05-14,No completed orders
+C11830,Customer 1830,Northeast,Massachusetts,2022-02-11,High
+C11831,Customer 1831,West,California,2022-04-04,VIP
+C11832,Customer 1832,Midwest,Michigan,2023-11-04,No completed orders
+C11833,Customer 1833,Northeast,New York,2022-06-03,VIP
+C11834,Customer 1834,South,Florida,2022-03-12,Mid
+C11835,Customer 1835,Northeast,New York,2022-11-26,Mid
+C11836,Customer 1836,Midwest,Michigan,2023-01-19,Mid
+C11837,Customer 1837,South,Florida,2023-02-23,High
+C11838,Customer 1838,Northeast,Pennsylvania,2023-04-26,Low
+C11839,Customer 1839,Northeast,Massachusetts,2023-12-31,VIP
+C11840,Customer 1840,Midwest,Ohio,2023-07-09,Mid
+C11841,Customer 1841,Northeast,New York,2022-01-19,Mid
+C11842,Customer 1842,West,Washington,2022-03-06,Mid
+C11843,Customer 1843,Northeast,Massachusetts,2022-01-01,Mid
+C11844,Customer 1844,Midwest,Illinois,2022-10-16,Low
+C11845,Customer 1845,South,Florida,2022-09-13,Mid
+C11846,Customer 1846,South,Texas,2023-11-13,No completed orders
+C11847,Customer 1847,Northeast,New York,2022-09-25,High
+C11848,Customer 1848,West,California,2022-01-23,High
+C11849,Customer 1849,West,Washington,2023-10-08,No completed orders
+C11850,Customer 1850,Northeast,New York,2022-07-09,High
+C11851,Customer 1851,Northeast,New York,2023-10-29,No completed orders
+C11852,Customer 1852,West,Washington,2023-07-20,Low
+C11853,Customer 1853,South,Texas,2023-10-05,Low
+C11854,Customer 1854,Northeast,New York,2023-08-22,Low
+C11855,Customer 1855,Northeast,Massachusetts,2022-04-15,No completed orders
+C11856,Customer 1856,Midwest,Illinois,2023-04-03,No completed orders
+C11857,Customer 1857,West,Colorado,2022-10-28,VIP
+C11858,Customer 1858,Midwest,Ohio,2023-04-05,Mid
+C11859,Customer 1859,West,Colorado,2023-06-29,No completed orders
+C11860,Customer 1860,South,Georgia,2023-01-01,VIP
+C11861,Customer 1861,South,Georgia,2022-08-17,Low
+C11862,Customer 1862,South,Florida,2023-10-31,Mid
+C11863,Customer 1863,South,Florida,2023-04-30,High
+C11864,Customer 1864,Northeast,Pennsylvania,2023-10-09,No completed orders
+C11865,Customer 1865,Northeast,New York,2022-06-23,Low
+C11866,Customer 1866,South,Georgia,2023-09-04,Mid
+C11867,Customer 1867,Midwest,Illinois,2022-08-25,No completed orders
+C11868,Customer 1868,Northeast,New York,2022-12-03,No completed orders
+C11869,Customer 1869,South,Texas,2023-09-21,Mid
+C11870,Customer 1870,Midwest,Illinois,2022-09-16,Mid
+C11871,Customer 1871,Midwest,Illinois,2022-07-02,Mid
+C11872,Customer 1872,West,Colorado,2023-10-31,Low
+C11873,Customer 1873,West,California,2023-12-05,Mid
+C11874,Customer 1874,Midwest,Michigan,2022-08-16,Mid
+C11875,Customer 1875,Northeast,Massachusetts,2022-08-12,No completed orders
+C11876,Customer 1876,South,Georgia,2022-06-16,No completed orders
+C11877,Customer 1877,Midwest,Ohio,2022-01-18,Mid
+C11878,Customer 1878,South,Texas,2023-02-08,Mid
+C11879,Customer 1879,Northeast,New York,2022-07-06,Mid
+C11880,Customer 1880,Northeast,Massachusetts,2023-09-12,Mid
+C11881,Customer 1881,South,Georgia,2022-05-05,Low
+C11882,Customer 1882,South,Texas,2023-04-09,No completed orders
+C11883,Customer 1883,Northeast,Massachusetts,2023-01-05,Mid
+C11884,Customer 1884,West,Colorado,2023-03-23,Low
+C11885,Customer 1885,West,Colorado,2022-03-24,No completed orders
+C11886,Customer 1886,Northeast,Massachusetts,2022-12-07,Mid
+C11887,Customer 1887,West,California,2023-04-03,Low
+C11888,Customer 1888,Northeast,New York,2022-09-06,High
+C11889,Customer 1889,West,Washington,2023-10-01,Mid
+C11890,Customer 1890,West,Washington,2023-01-22,Mid
+C11891,Customer 1891,Northeast,New York,2022-09-22,No completed orders
+C11892,Customer 1892,West,California,2022-01-23,High
+C11893,Customer 1893,West,Washington,2022-05-03,High
+C11894,Customer 1894,West,Colorado,2022-12-14,No completed orders
+C11895,Customer 1895,West,California,2022-10-20,Mid
+C11896,Customer 1896,Midwest,Ohio,2023-09-29,Mid
+C11897,Customer 1897,Northeast,New York,2023-07-28,Low
+C11898,Customer 1898,West,California,2022-04-27,Mid
+C11899,Customer 1899,Midwest,Ohio,2023-03-08,No completed orders
+C11900,Customer 1900,Midwest,Illinois,2022-11-28,Low
+C11901,Customer 1901,South,Texas,2022-03-15,High
+C11902,Customer 1902,Midwest,Michigan,2023-05-02,High
+C11903,Customer 1903,Northeast,New York,2023-01-28,No completed orders
+C11904,Customer 1904,West,California,2022-03-05,No completed orders
+C11905,Customer 1905,Northeast,Pennsylvania,2022-12-08,Low
+C11906,Customer 1906,West,Washington,2023-06-19,No completed orders
+C11907,Customer 1907,West,California,2022-08-27,No completed orders
+C11908,Customer 1908,South,Florida,2022-09-18,High
+C11909,Customer 1909,South,Florida,2022-03-22,VIP
+C11910,Customer 1910,South,Texas,2022-05-30,Mid
+C11911,Customer 1911,West,Washington,2023-12-18,Mid
+C11912,Customer 1912,West,Washington,2023-03-30,Low
+C11913,Customer 1913,South,Texas,2022-05-09,High
+C11914,Customer 1914,Northeast,Pennsylvania,2022-12-19,No completed orders
+C11915,Customer 1915,Northeast,Massachusetts,2022-05-21,No completed orders
+C11916,Customer 1916,South,Georgia,2022-11-20,Mid
+C11917,Customer 1917,West,California,2022-04-17,Mid
+C11918,Customer 1918,West,California,2023-03-28,VIP
+C11919,Customer 1919,Northeast,Pennsylvania,2023-02-21,Mid
+C11920,Customer 1920,West,Colorado,2023-04-08,No completed orders
+C11921,Customer 1921,South,Texas,2022-11-20,Mid
+C11922,Customer 1922,West,Colorado,2022-07-28,No completed orders
+C11923,Customer 1923,South,Texas,2022-07-02,Mid
+C11924,Customer 1924,Midwest,Ohio,2022-06-07,High
+C11925,Customer 1925,West,California,2022-11-10,No completed orders
+C11926,Customer 1926,South,Florida,2022-11-26,Mid
+C11927,Customer 1927,Midwest,Michigan,2023-05-07,Low
+C11928,Customer 1928,West,Colorado,2022-02-08,Mid
+C11929,Customer 1929,Northeast,Pennsylvania,2022-07-25,Mid
+C11930,Customer 1930,Northeast,New York,2023-09-15,Mid
+C11931,Customer 1931,Midwest,Michigan,2023-10-31,Mid
+C11932,Customer 1932,South,Florida,2023-11-11,VIP
+C11933,Customer 1933,Northeast,Massachusetts,2022-08-12,High
+C11934,Customer 1934,South,Georgia,2022-04-11,Low
+C11935,Customer 1935,West,Washington,2022-05-25,Low
+C11936,Customer 1936,South,Florida,2022-04-07,No completed orders
+C11937,Customer 1937,South,Florida,2023-11-28,Low
+C11938,Customer 1938,West,Washington,2023-10-07,Mid
+C11939,Customer 1939,South,Georgia,2023-08-15,VIP
+C11940,Customer 1940,West,Washington,2023-06-17,No completed orders
+C11941,Customer 1941,South,Florida,2022-09-08,Low
+C11942,Customer 1942,West,California,2022-12-14,Mid
+C11943,Customer 1943,Midwest,Ohio,2023-09-07,No completed orders
+C11944,Customer 1944,Northeast,Pennsylvania,2023-08-18,No completed orders
+C11945,Customer 1945,West,Washington,2023-01-14,VIP
+C11946,Customer 1946,South,Texas,2023-09-04,High
+C11947,Customer 1947,Northeast,Massachusetts,2022-09-11,No completed orders
+C11948,Customer 1948,Northeast,Pennsylvania,2022-10-29,High
+C11949,Customer 1949,Midwest,Illinois,2023-09-05,High
+C11950,Customer 1950,Northeast,New York,2022-10-02,Mid
+C11951,Customer 1951,South,Florida,2023-07-04,High
+C11952,Customer 1952,Northeast,Massachusetts,2022-11-27,VIP
+C11953,Customer 1953,South,Texas,2022-08-06,Low
+C11954,Customer 1954,South,Georgia,2022-06-09,High
+C11955,Customer 1955,South,Georgia,2023-03-19,Low
+C11956,Customer 1956,South,Florida,2022-12-17,High
+C11957,Customer 1957,Northeast,Massachusetts,2022-09-27,Mid
+C11958,Customer 1958,Midwest,Illinois,2023-06-27,Mid
+C11959,Customer 1959,South,Georgia,2022-01-01,Mid
+C11960,Customer 1960,Midwest,Michigan,2022-03-09,No completed orders
+C11961,Customer 1961,Northeast,Massachusetts,2023-12-04,Mid
+C11962,Customer 1962,Northeast,Massachusetts,2023-04-30,No completed orders
+C11963,Customer 1963,South,Georgia,2023-02-06,Low
+C11964,Customer 1964,South,Georgia,2022-01-11,No completed orders
+C11965,Customer 1965,South,Texas,2023-03-13,Mid
+C11966,Customer 1966,West,Colorado,2022-11-14,Mid
+C11967,Customer 1967,South,Georgia,2023-03-14,No completed orders
+C11968,Customer 1968,South,Georgia,2022-01-30,No completed orders
+C11969,Customer 1969,Midwest,Ohio,2023-02-06,Mid
+C11970,Customer 1970,Northeast,Massachusetts,2023-02-26,High
+C11971,Customer 1971,South,Texas,2022-07-31,Low
+C11972,Customer 1972,South,Florida,2022-02-09,Mid
+C11973,Customer 1973,South,Texas,2023-12-11,No completed orders
+C11974,Customer 1974,Northeast,Massachusetts,2023-06-02,VIP
+C11975,Customer 1975,West,California,2023-03-30,Low
+C11976,Customer 1976,West,Washington,2023-07-14,High
+C11977,Customer 1977,Northeast,Massachusetts,2023-05-05,Mid
+C11978,Customer 1978,Midwest,Illinois,2022-04-09,Mid
+C11979,Customer 1979,West,Colorado,2022-11-28,Mid
+C11980,Customer 1980,South,Florida,2023-10-11,No completed orders
+C11981,Customer 1981,West,Colorado,2022-07-30,Mid
+C11982,Customer 1982,Midwest,Illinois,2023-12-11,Low
+C11983,Customer 1983,West,Colorado,2022-02-16,No completed orders
+C11984,Customer 1984,West,California,2022-08-30,VIP
+C11985,Customer 1985,Northeast,Massachusetts,2022-09-13,Mid
+C11986,Customer 1986,South,Florida,2023-03-27,Low
+C11987,Customer 1987,South,Florida,2022-05-09,No completed orders
+C11988,Customer 1988,Northeast,Massachusetts,2022-06-17,Mid
+C11989,Customer 1989,South,Georgia,2023-04-29,Mid
+C11990,Customer 1990,West,California,2022-07-27,Mid
+C11991,Customer 1991,Northeast,Pennsylvania,2023-10-04,Mid
+C11992,Customer 1992,South,Texas,2023-09-28,VIP
+C11993,Customer 1993,West,California,2022-08-10,Low
+C11994,Customer 1994,South,Texas,2023-02-13,Low
+C11995,Customer 1995,South,Georgia,2022-09-01,High
+C11996,Customer 1996,West,California,2022-09-09,No completed orders
+C11997,Customer 1997,South,Florida,2023-05-05,Low
+C11998,Customer 1998,Northeast,Massachusetts,2022-08-02,Mid
+C11999,Customer 1999,Northeast,Pennsylvania,2022-04-19,High
+C12000,Customer 2000,West,Washington,2022-07-09,No completed orders
+C12001,Customer 2001,South,Georgia,2023-11-10,Mid
+C12002,Customer 2002,South,Georgia,2022-07-09,Low
+C12003,Customer 2003,Northeast,Pennsylvania,2022-09-23,High
+C12004,Customer 2004,South,Georgia,2023-04-05,No completed orders
+C12005,Customer 2005,West,California,2022-03-15,Low
+C12006,Customer 2006,South,Florida,2022-07-15,Low
+C12007,Customer 2007,West,Washington,2022-05-08,No completed orders
+C12008,Customer 2008,South,Texas,2023-11-06,VIP
+C12009,Customer 2009,South,Texas,2023-11-12,Low
+C12010,Customer 2010,West,California,2023-07-06,No completed orders
+C12011,Customer 2011,South,Georgia,2022-06-30,Low
+C12012,Customer 2012,South,Florida,2023-03-26,Mid
+C12013,Customer 2013,West,California,2023-04-29,Mid
+C12014,Customer 2014,South,Georgia,2023-09-27,VIP
+C12015,Customer 2015,South,Georgia,2022-04-25,Low
+C12016,Customer 2016,West,Colorado,2023-06-22,VIP
+C12017,Customer 2017,Northeast,Pennsylvania,2022-05-22,High
+C12018,Customer 2018,South,Georgia,2023-02-20,No completed orders
+C12019,Customer 2019,Northeast,New York,2023-10-04,Mid
+C12020,Customer 2020,South,Georgia,2022-02-15,Low
+C12021,Customer 2021,Northeast,Massachusetts,2022-04-19,Low
+C12022,Customer 2022,Midwest,Ohio,2023-08-17,High
+C12023,Customer 2023,Northeast,Massachusetts,2022-01-14,Mid
+C12024,Customer 2024,Midwest,Ohio,2023-05-16,No completed orders
+C12025,Customer 2025,South,Florida,2023-01-01,Mid
+C12026,Customer 2026,South,Georgia,2022-09-11,Low
+C12027,Customer 2027,South,Texas,2023-09-22,Mid
+C12028,Customer 2028,Midwest,Illinois,2023-09-12,No completed orders
+C12029,Customer 2029,South,Texas,2022-08-26,Mid
+C12030,Customer 2030,South,Georgia,2022-01-04,VIP
+C12031,Customer 2031,West,Washington,2022-04-04,No completed orders
+C12032,Customer 2032,Midwest,Ohio,2022-03-20,High
+C12033,Customer 2033,Northeast,Massachusetts,2023-12-19,VIP
+C12034,Customer 2034,West,Washington,2023-03-12,Mid
+C12035,Customer 2035,South,Florida,2023-05-10,High
+C12036,Customer 2036,Northeast,New York,2022-06-18,Low
+C12037,Customer 2037,South,Texas,2023-09-14,No completed orders
+C12038,Customer 2038,Northeast,Pennsylvania,2023-06-12,High
+C12039,Customer 2039,Northeast,Massachusetts,2023-07-04,Mid
+C12040,Customer 2040,West,California,2022-12-08,Mid
+C12041,Customer 2041,Northeast,Massachusetts,2023-05-25,Low
+C12042,Customer 2042,West,Washington,2023-02-02,Low
+C12043,Customer 2043,West,California,2022-10-08,Mid
+C12044,Customer 2044,Midwest,Illinois,2023-03-10,High
+C12045,Customer 2045,Midwest,Michigan,2022-08-25,High
+C12046,Customer 2046,Midwest,Illinois,2023-11-27,High
+C12047,Customer 2047,West,California,2023-06-08,Low
+C12048,Customer 2048,South,Florida,2023-06-24,High
+C12049,Customer 2049,Northeast,Massachusetts,2023-06-08,Mid
+C12050,Customer 2050,South,Georgia,2022-11-24,No completed orders
+C12051,Customer 2051,South,Georgia,2023-11-25,No completed orders
+C12052,Customer 2052,Northeast,New York,2022-06-01,Mid
+C12053,Customer 2053,Midwest,Ohio,2023-02-20,High
+C12054,Customer 2054,Northeast,New York,2022-02-20,High
+C12055,Customer 2055,West,Washington,2022-08-04,High
+C12056,Customer 2056,South,Texas,2023-02-24,High
+C12057,Customer 2057,Northeast,New York,2022-12-24,No completed orders
+C12058,Customer 2058,Northeast,Pennsylvania,2023-11-19,Low
+C12059,Customer 2059,South,Texas,2023-03-25,No completed orders
+C12060,Customer 2060,South,Florida,2022-10-28,No completed orders
+C12061,Customer 2061,Northeast,New York,2022-11-08,No completed orders
+C12062,Customer 2062,South,Georgia,2023-03-23,Mid
+C12063,Customer 2063,Northeast,Pennsylvania,2023-08-01,Mid
+C12064,Customer 2064,South,Florida,2022-07-21,No completed orders
+C12065,Customer 2065,South,Georgia,2023-03-03,No completed orders
+C12066,Customer 2066,South,Florida,2023-02-24,Mid
+C12067,Customer 2067,South,Texas,2022-01-07,High
+C12068,Customer 2068,Northeast,New York,2023-10-29,Low
+C12069,Customer 2069,Northeast,New York,2023-02-20,Low
+C12070,Customer 2070,Northeast,New York,2022-06-26,VIP
+C12071,Customer 2071,West,California,2023-04-08,Low
+C12072,Customer 2072,West,California,2023-05-10,High
+C12073,Customer 2073,West,Washington,2023-10-31,Mid
+C12074,Customer 2074,South,Texas,2022-01-25,Mid
+C12075,Customer 2075,South,Florida,2022-10-30,VIP
+C12076,Customer 2076,South,Florida,2022-05-12,Mid
+C12077,Customer 2077,West,Colorado,2023-02-24,Mid
+C12078,Customer 2078,West,Washington,2023-01-02,Low
+C12079,Customer 2079,West,Colorado,2022-12-13,High
+C12080,Customer 2080,West,Washington,2023-12-18,No completed orders
+C12081,Customer 2081,South,Texas,2023-01-24,VIP
+C12082,Customer 2082,West,Washington,2022-10-28,Low
+C12083,Customer 2083,West,Washington,2022-02-19,High
+C12084,Customer 2084,South,Florida,2022-07-31,Low
+C12085,Customer 2085,West,Washington,2023-10-18,Mid
+C12086,Customer 2086,Northeast,Massachusetts,2022-11-26,High
+C12087,Customer 2087,West,California,2023-10-27,High
+C12088,Customer 2088,West,California,2023-01-24,Mid
+C12089,Customer 2089,Northeast,Pennsylvania,2023-02-05,Mid
+C12090,Customer 2090,Midwest,Michigan,2022-11-10,High
+C12091,Customer 2091,Northeast,New York,2023-02-11,Mid
+C12092,Customer 2092,West,Colorado,2022-02-18,No completed orders
+C12093,Customer 2093,West,Colorado,2022-02-12,Mid
+C12094,Customer 2094,Midwest,Illinois,2022-12-14,High
+C12095,Customer 2095,West,Colorado,2023-03-13,No completed orders
+C12096,Customer 2096,Northeast,Massachusetts,2023-02-07,VIP
+C12097,Customer 2097,South,Georgia,2022-11-10,Low
+C12098,Customer 2098,South,Florida,2022-08-03,Mid
+C12099,Customer 2099,Northeast,Massachusetts,2023-06-02,Mid
+C12100,Customer 2100,South,Texas,2023-03-18,Low
+C12101,Customer 2101,South,Texas,2022-02-04,VIP
+C12102,Customer 2102,South,Florida,2022-11-27,Mid
+C12103,Customer 2103,South,Georgia,2023-06-03,No completed orders
+C12104,Customer 2104,West,Colorado,2023-07-27,Mid
+C12105,Customer 2105,South,Georgia,2022-07-29,High
+C12106,Customer 2106,West,Washington,2023-11-07,High
+C12107,Customer 2107,South,Florida,2023-04-21,Mid
+C12108,Customer 2108,South,Florida,2022-11-16,Mid
+C12109,Customer 2109,South,Georgia,2023-04-03,Low
+C12110,Customer 2110,South,Texas,2023-09-29,Low
+C12111,Customer 2111,South,Texas,2022-06-15,No completed orders
+C12112,Customer 2112,South,Georgia,2022-04-20,Low
+C12113,Customer 2113,Northeast,Massachusetts,2022-11-18,Mid
+C12114,Customer 2114,South,Florida,2022-03-03,Low
+C12115,Customer 2115,Midwest,Michigan,2023-09-03,Mid
+C12116,Customer 2116,South,Georgia,2023-12-10,Mid
+C12117,Customer 2117,West,California,2023-03-19,Mid
+C12118,Customer 2118,South,Florida,2023-12-17,Mid
+C12119,Customer 2119,West,Washington,2022-02-20,Low
+C12120,Customer 2120,West,Colorado,2023-04-07,Low
+C12121,Customer 2121,West,Colorado,2022-11-20,High
+C12122,Customer 2122,West,Washington,2022-07-22,Mid
+C12123,Customer 2123,Northeast,Pennsylvania,2022-08-16,Low
+C12124,Customer 2124,South,Florida,2023-02-02,Mid
+C12125,Customer 2125,Northeast,Pennsylvania,2023-04-14,High
+C12126,Customer 2126,West,Washington,2022-04-30,No completed orders
+C12127,Customer 2127,Midwest,Ohio,2023-03-25,Mid
+C12128,Customer 2128,South,Florida,2023-11-08,Low
+C12129,Customer 2129,West,Colorado,2022-01-08,Mid
+C12130,Customer 2130,Northeast,Massachusetts,2023-10-04,Low
+C12131,Customer 2131,Midwest,Illinois,2023-03-20,High
+C12132,Customer 2132,West,California,2022-09-07,Low
+C12133,Customer 2133,Northeast,Massachusetts,2023-06-21,High
+C12134,Customer 2134,Midwest,Michigan,2023-03-27,Mid
+C12135,Customer 2135,West,Washington,2023-07-16,Low
+C12136,Customer 2136,Northeast,Massachusetts,2022-03-01,Mid
+C12137,Customer 2137,South,Georgia,2022-02-13,Low
+C12138,Customer 2138,South,Florida,2023-04-14,Low
+C12139,Customer 2139,Midwest,Michigan,2022-08-10,VIP
+C12140,Customer 2140,Northeast,Massachusetts,2022-06-23,Mid
+C12141,Customer 2141,West,Colorado,2022-11-04,High
+C12142,Customer 2142,West,Colorado,2023-06-14,Low
+C12143,Customer 2143,Northeast,Massachusetts,2022-05-12,Low
+C12144,Customer 2144,South,Texas,2023-12-12,Mid
+C12145,Customer 2145,Midwest,Ohio,2022-11-04,Mid
+C12146,Customer 2146,Midwest,Illinois,2022-04-20,Mid
+C12147,Customer 2147,South,Florida,2022-02-21,Low
+C12148,Customer 2148,Northeast,New York,2023-09-18,Mid
+C12149,Customer 2149,Northeast,Massachusetts,2022-03-24,Mid
+C12150,Customer 2150,West,Washington,2022-11-02,Low
+C12151,Customer 2151,South,Texas,2023-05-04,No completed orders
+C12152,Customer 2152,West,California,2023-01-10,High
+C12153,Customer 2153,South,Florida,2022-07-11,No completed orders
+C12154,Customer 2154,West,California,2022-03-20,Mid
+C12155,Customer 2155,Northeast,Pennsylvania,2023-06-04,Low
+C12156,Customer 2156,Northeast,Pennsylvania,2022-12-24,VIP
+C12157,Customer 2157,West,Colorado,2022-02-05,Low
+C12158,Customer 2158,West,California,2022-05-13,No completed orders
+C12159,Customer 2159,South,Georgia,2023-02-15,Low
+C12160,Customer 2160,South,Florida,2022-05-03,No completed orders
+C12161,Customer 2161,South,Florida,2022-10-13,VIP
+C12162,Customer 2162,South,Texas,2022-04-01,Low
+C12163,Customer 2163,Northeast,Massachusetts,2023-08-05,Mid
+C12164,Customer 2164,West,Colorado,2023-04-06,No completed orders
+C12165,Customer 2165,South,Texas,2023-07-27,Mid
+C12166,Customer 2166,Midwest,Illinois,2022-02-08,Mid
+C12167,Customer 2167,Northeast,Massachusetts,2022-10-02,Low
+C12168,Customer 2168,Northeast,Massachusetts,2022-07-15,Low
+C12169,Customer 2169,Midwest,Ohio,2023-03-31,Mid
+C12170,Customer 2170,South,Florida,2023-08-23,Low
+C12171,Customer 2171,Midwest,Illinois,2022-06-16,Mid
+C12172,Customer 2172,Northeast,New York,2023-07-16,No completed orders
+C12173,Customer 2173,West,California,2023-02-28,High
+C12174,Customer 2174,West,California,2023-08-25,No completed orders
+C12175,Customer 2175,West,Colorado,2022-03-01,High
+C12176,Customer 2176,Northeast,Pennsylvania,2023-12-25,Mid
+C12177,Customer 2177,South,Florida,2022-11-14,Mid
+C12178,Customer 2178,South,Texas,2022-07-24,Mid
+C12179,Customer 2179,South,Florida,2022-05-14,Mid
+C12180,Customer 2180,South,Georgia,2023-12-20,No completed orders
+C12181,Customer 2181,Northeast,New York,2023-10-07,Mid
+C12182,Customer 2182,South,Florida,2022-04-06,Mid
+C12183,Customer 2183,South,Florida,2022-11-21,VIP
+C12184,Customer 2184,South,Texas,2023-06-20,No completed orders
+C12185,Customer 2185,Northeast,Massachusetts,2023-03-08,VIP
+C12186,Customer 2186,South,Florida,2022-05-18,Mid
+C12187,Customer 2187,Midwest,Ohio,2022-09-21,High
+C12188,Customer 2188,South,Georgia,2022-09-26,No completed orders
+C12189,Customer 2189,South,Florida,2022-07-30,No completed orders
+C12190,Customer 2190,South,Texas,2023-12-03,VIP
+C12191,Customer 2191,West,California,2022-05-29,No completed orders
+C12192,Customer 2192,South,Florida,2023-05-31,Low
+C12193,Customer 2193,Midwest,Michigan,2023-10-28,No completed orders
+C12194,Customer 2194,West,California,2023-08-04,VIP
+C12195,Customer 2195,South,Texas,2023-08-07,High
+C12196,Customer 2196,West,Colorado,2022-04-26,Mid
+C12197,Customer 2197,West,Washington,2022-04-08,No completed orders
+C12198,Customer 2198,Northeast,New York,2023-07-26,High
+C12199,Customer 2199,South,Texas,2023-06-30,No completed orders
+C12200,Customer 2200,Midwest,Ohio,2023-06-26,Low
+C12201,Customer 2201,West,Washington,2022-11-02,No completed orders
+C12202,Customer 2202,South,Florida,2023-01-18,VIP
+C12203,Customer 2203,Northeast,New York,2022-01-12,Mid
+C12204,Customer 2204,Midwest,Ohio,2022-08-01,No completed orders
+C12205,Customer 2205,Northeast,Pennsylvania,2023-01-21,Mid
+C12206,Customer 2206,West,California,2022-04-02,Mid
+C12207,Customer 2207,South,Florida,2022-04-05,No completed orders
+C12208,Customer 2208,West,California,2022-02-03,No completed orders
+C12209,Customer 2209,West,Washington,2022-06-03,Low
+C12210,Customer 2210,Midwest,Illinois,2023-12-26,Low
+C12211,Customer 2211,Midwest,Illinois,2023-05-24,Low
+C12212,Customer 2212,West,Colorado,2023-11-24,No completed orders
+C12213,Customer 2213,West,California,2022-07-07,Mid
+C12214,Customer 2214,West,Colorado,2023-03-14,Mid
+C12215,Customer 2215,Northeast,Massachusetts,2023-10-14,No completed orders
+C12216,Customer 2216,Midwest,Ohio,2022-09-14,High
+C12217,Customer 2217,Northeast,Massachusetts,2023-04-25,Low
+C12218,Customer 2218,West,Washington,2023-05-21,Mid
+C12219,Customer 2219,Midwest,Ohio,2023-08-31,No completed orders
+C12220,Customer 2220,South,Georgia,2023-12-09,Low
+C12221,Customer 2221,Northeast,Pennsylvania,2023-03-26,Mid
+C12222,Customer 2222,South,Texas,2023-03-02,High
+C12223,Customer 2223,Midwest,Michigan,2023-09-27,VIP
+C12224,Customer 2224,Northeast,New York,2023-05-15,Mid
+C12225,Customer 2225,Northeast,Pennsylvania,2022-09-22,VIP
+C12226,Customer 2226,West,California,2023-04-06,Mid
+C12227,Customer 2227,West,California,2023-02-05,No completed orders
+C12228,Customer 2228,Northeast,Pennsylvania,2022-06-16,VIP
+C12229,Customer 2229,South,Georgia,2023-01-12,VIP
+C12230,Customer 2230,West,California,2023-04-01,Mid
+C12231,Customer 2231,Midwest,Ohio,2023-10-22,No completed orders
+C12232,Customer 2232,Midwest,Ohio,2023-02-28,No completed orders
+C12233,Customer 2233,South,Florida,2022-05-01,VIP
+C12234,Customer 2234,South,Florida,2023-12-22,No completed orders
+C12235,Customer 2235,Northeast,Pennsylvania,2023-02-26,High
+C12236,Customer 2236,West,Colorado,2022-07-29,Low
+C12237,Customer 2237,Northeast,Massachusetts,2023-07-05,Mid
+C12238,Customer 2238,Northeast,Pennsylvania,2022-10-08,Low
+C12239,Customer 2239,West,Colorado,2022-09-28,Mid
+C12240,Customer 2240,West,California,2023-09-05,Mid
+C12241,Customer 2241,West,Colorado,2023-09-26,No completed orders
+C12242,Customer 2242,South,Georgia,2023-01-18,High
+C12243,Customer 2243,South,Texas,2022-09-30,Mid
+C12244,Customer 2244,South,Georgia,2023-09-23,No completed orders
+C12245,Customer 2245,South,Georgia,2022-05-07,High
+C12246,Customer 2246,South,Florida,2023-06-30,High
+C12247,Customer 2247,South,Florida,2023-03-03,VIP
+C12248,Customer 2248,Midwest,Ohio,2023-09-16,No completed orders
+C12249,Customer 2249,West,Colorado,2022-11-04,Mid
+C12250,Customer 2250,West,Colorado,2023-08-31,No completed orders
+C12251,Customer 2251,Northeast,Pennsylvania,2022-01-12,High
+C12252,Customer 2252,South,Florida,2023-07-08,High
+C12253,Customer 2253,Northeast,New York,2022-02-20,High
+C12254,Customer 2254,South,Georgia,2023-04-14,Low
+C12255,Customer 2255,South,Texas,2022-05-23,Mid
+C12256,Customer 2256,Northeast,New York,2023-12-05,High
+C12257,Customer 2257,West,California,2023-07-16,VIP
+C12258,Customer 2258,South,Georgia,2022-03-18,Mid
+C12259,Customer 2259,West,Washington,2023-10-14,Mid
+C12260,Customer 2260,Northeast,New York,2022-07-03,Mid
+C12261,Customer 2261,Northeast,New York,2023-02-03,VIP
+C12262,Customer 2262,South,Florida,2022-03-04,Low
+C12263,Customer 2263,Northeast,Pennsylvania,2022-03-19,High
+C12264,Customer 2264,South,Georgia,2022-06-26,Mid
+C12265,Customer 2265,West,Washington,2023-01-26,Mid
+C12266,Customer 2266,Northeast,Massachusetts,2023-02-01,High
+C12267,Customer 2267,Northeast,Pennsylvania,2023-09-17,High
+C12268,Customer 2268,Midwest,Michigan,2022-05-01,High
+C12269,Customer 2269,South,Texas,2023-07-02,High
+C12270,Customer 2270,Midwest,Michigan,2022-01-05,Mid
+C12271,Customer 2271,South,Florida,2022-08-01,No completed orders
+C12272,Customer 2272,West,Colorado,2022-05-08,High
+C12273,Customer 2273,Northeast,New York,2022-04-01,No completed orders
+C12274,Customer 2274,South,Texas,2023-03-03,No completed orders
+C12275,Customer 2275,Midwest,Michigan,2023-10-20,Mid
+C12276,Customer 2276,West,Colorado,2023-05-02,No completed orders
+C12277,Customer 2277,South,Texas,2023-09-16,High
+C12278,Customer 2278,Midwest,Michigan,2023-03-08,VIP
+C12279,Customer 2279,Northeast,New York,2022-02-09,Mid
+C12280,Customer 2280,Northeast,Pennsylvania,2022-09-10,VIP
+C12281,Customer 2281,Northeast,New York,2023-08-25,No completed orders
+C12282,Customer 2282,West,California,2022-02-02,No completed orders
+C12283,Customer 2283,South,Georgia,2022-03-12,Mid
+C12284,Customer 2284,West,Colorado,2023-09-01,No completed orders
+C12285,Customer 2285,Northeast,New York,2022-02-16,No completed orders
+C12286,Customer 2286,West,California,2023-12-02,High
+C12287,Customer 2287,West,Washington,2023-07-08,Low
+C12288,Customer 2288,Northeast,New York,2023-05-01,Mid
+C12289,Customer 2289,Northeast,Pennsylvania,2023-01-27,No completed orders
+C12290,Customer 2290,Northeast,Pennsylvania,2022-03-07,No completed orders
+C12291,Customer 2291,West,Colorado,2022-10-30,No completed orders
+C12292,Customer 2292,Northeast,New York,2023-08-13,High
+C12293,Customer 2293,South,Texas,2023-10-22,Mid
+C12294,Customer 2294,South,Georgia,2022-11-23,High
+C12295,Customer 2295,West,California,2023-09-05,Mid
+C12296,Customer 2296,South,Florida,2023-07-21,No completed orders
+C12297,Customer 2297,South,Florida,2022-02-12,Low
+C12298,Customer 2298,West,Colorado,2023-03-29,Low
+C12299,Customer 2299,Northeast,New York,2023-03-26,Low
+C12300,Customer 2300,West,Colorado,2023-02-01,No completed orders
+C12301,Customer 2301,Northeast,Pennsylvania,2023-07-18,Mid
+C12302,Customer 2302,South,Texas,2023-10-12,High
+C12303,Customer 2303,West,Washington,2023-02-06,Mid
+C12304,Customer 2304,Midwest,Illinois,2022-08-22,VIP
+C12305,Customer 2305,Midwest,Ohio,2023-12-19,Low
+C12306,Customer 2306,South,Texas,2023-12-05,Low
+C12307,Customer 2307,South,Texas,2023-05-16,Low
+C12308,Customer 2308,South,Florida,2023-04-13,Low
+C12309,Customer 2309,South,Florida,2022-03-18,High
+C12310,Customer 2310,South,Texas,2022-10-21,VIP
+C12311,Customer 2311,South,Texas,2022-05-25,No completed orders
+C12312,Customer 2312,South,Texas,2023-01-11,Mid
+C12313,Customer 2313,South,Georgia,2023-08-27,Mid
+C12314,Customer 2314,South,Florida,2022-06-13,Low
+C12315,Customer 2315,Northeast,New York,2023-12-29,No completed orders
+C12316,Customer 2316,West,California,2022-04-05,No completed orders
+C12317,Customer 2317,Midwest,Michigan,2022-03-13,No completed orders
+C12318,Customer 2318,Northeast,New York,2023-12-13,No completed orders
+C12319,Customer 2319,Midwest,Michigan,2022-03-15,VIP
+C12320,Customer 2320,West,Washington,2023-06-21,Low
+C12321,Customer 2321,Northeast,New York,2023-07-12,Mid
+C12322,Customer 2322,Northeast,New York,2022-08-29,Low
+C12323,Customer 2323,Northeast,New York,2022-02-16,High
+C12324,Customer 2324,Northeast,Pennsylvania,2022-08-14,No completed orders
+C12325,Customer 2325,West,Washington,2022-02-20,Mid
+C12326,Customer 2326,West,Washington,2023-05-06,No completed orders
+C12327,Customer 2327,Northeast,New York,2023-10-11,Mid
+C12328,Customer 2328,West,Colorado,2023-12-29,Mid
+C12329,Customer 2329,Northeast,New York,2023-08-08,Mid
+C12330,Customer 2330,Midwest,Ohio,2023-07-20,VIP
+C12331,Customer 2331,West,Colorado,2023-10-06,Mid
+C12332,Customer 2332,South,Georgia,2023-07-17,No completed orders
+C12333,Customer 2333,Northeast,Massachusetts,2023-04-20,High
+C12334,Customer 2334,Midwest,Michigan,2023-12-29,Low
+C12335,Customer 2335,West,California,2022-08-24,No completed orders
+C12336,Customer 2336,South,Georgia,2022-10-29,Mid
+C12337,Customer 2337,Northeast,Massachusetts,2023-10-24,Low
+C12338,Customer 2338,Northeast,Massachusetts,2022-08-16,No completed orders
+C12339,Customer 2339,Midwest,Illinois,2022-08-07,No completed orders
+C12340,Customer 2340,Midwest,Michigan,2022-04-22,High
+C12341,Customer 2341,West,Colorado,2022-07-21,Mid
+C12342,Customer 2342,West,Colorado,2023-03-10,No completed orders
+C12343,Customer 2343,West,California,2023-10-10,Mid
+C12344,Customer 2344,West,Washington,2022-04-10,High
+C12345,Customer 2345,South,Georgia,2023-05-13,High
+C12346,Customer 2346,Midwest,Ohio,2023-07-14,Low
+C12347,Customer 2347,South,Georgia,2023-10-16,Low
+C12348,Customer 2348,South,Georgia,2023-07-02,VIP
+C12349,Customer 2349,West,California,2022-04-24,Low
+C12350,Customer 2350,Midwest,Ohio,2022-12-23,No completed orders
+C12351,Customer 2351,West,California,2023-11-27,No completed orders
+C12352,Customer 2352,South,Florida,2023-10-26,No completed orders
+C12353,Customer 2353,South,Florida,2023-03-24,High
+C12354,Customer 2354,South,Georgia,2023-12-05,Low
+C12355,Customer 2355,Northeast,Pennsylvania,2023-05-03,No completed orders
+C12356,Customer 2356,Northeast,Massachusetts,2022-02-17,High
+C12357,Customer 2357,South,Florida,2023-10-30,Mid
+C12358,Customer 2358,Northeast,Massachusetts,2022-05-03,High
+C12359,Customer 2359,West,Washington,2022-10-05,No completed orders
+C12360,Customer 2360,Northeast,Massachusetts,2022-06-23,No completed orders
+C12361,Customer 2361,Northeast,Pennsylvania,2023-06-10,Mid
+C12362,Customer 2362,West,Colorado,2022-01-22,Low
+C12363,Customer 2363,Northeast,Pennsylvania,2023-04-13,Low
+C12364,Customer 2364,West,California,2023-09-23,Mid
+C12365,Customer 2365,West,Washington,2023-07-30,High
+C12366,Customer 2366,Northeast,Massachusetts,2022-08-13,Low
+C12367,Customer 2367,Midwest,Ohio,2023-10-17,No completed orders
+C12368,Customer 2368,Midwest,Ohio,2022-09-22,Mid
+C12369,Customer 2369,West,Colorado,2023-05-12,Low
+C12370,Customer 2370,West,Washington,2023-01-05,High
+C12371,Customer 2371,Midwest,Illinois,2022-02-19,Low
+C12372,Customer 2372,Midwest,Ohio,2022-01-03,No completed orders
+C12373,Customer 2373,South,Georgia,2022-05-14,Mid
+C12374,Customer 2374,Midwest,Illinois,2023-11-14,Low
+C12375,Customer 2375,West,California,2023-11-28,No completed orders
+C12376,Customer 2376,Midwest,Michigan,2022-10-27,No completed orders
+C12377,Customer 2377,Midwest,Illinois,2023-12-09,No completed orders
+C12378,Customer 2378,South,Florida,2022-02-06,Low
+C12379,Customer 2379,West,Colorado,2023-12-08,No completed orders
+C12380,Customer 2380,West,California,2022-06-18,Mid
+C12381,Customer 2381,Northeast,Massachusetts,2022-01-27,VIP
+C12382,Customer 2382,Northeast,New York,2023-07-08,Mid
+C12383,Customer 2383,South,Texas,2022-10-07,Mid
+C12384,Customer 2384,South,Texas,2022-08-02,Low
+C12385,Customer 2385,Midwest,Illinois,2023-07-09,Mid
+C12386,Customer 2386,Northeast,Massachusetts,2022-09-01,High
+C12387,Customer 2387,South,Florida,2023-07-04,Mid
+C12388,Customer 2388,Midwest,Illinois,2022-05-23,Low
+C12389,Customer 2389,Midwest,Michigan,2022-03-04,VIP
+C12390,Customer 2390,Midwest,Michigan,2022-08-26,Mid
+C12391,Customer 2391,West,California,2023-03-21,Mid
+C12392,Customer 2392,Midwest,Michigan,2022-06-14,No completed orders
+C12393,Customer 2393,West,California,2022-04-15,Low
+C12394,Customer 2394,Midwest,Ohio,2023-07-01,Low
+C12395,Customer 2395,South,Florida,2022-12-27,No completed orders
+C12396,Customer 2396,Midwest,Ohio,2022-11-11,Low
+C12397,Customer 2397,Northeast,Pennsylvania,2022-06-24,Mid
+C12398,Customer 2398,South,Georgia,2022-01-13,Low
+C12399,Customer 2399,South,Texas,2022-02-08,No completed orders
+C12400,Customer 2400,West,Washington,2023-05-13,High
+C12401,Customer 2401,Midwest,Michigan,2022-02-28,High
+C12402,Customer 2402,Northeast,Pennsylvania,2022-06-30,Low
+C12403,Customer 2403,Midwest,Michigan,2023-10-27,No completed orders
+C12404,Customer 2404,Northeast,Massachusetts,2022-09-09,No completed orders
+C12405,Customer 2405,West,California,2023-06-28,Low
+C12406,Customer 2406,West,Washington,2022-09-08,Low
+C12407,Customer 2407,Midwest,Michigan,2023-11-12,Low
+C12408,Customer 2408,Midwest,Michigan,2023-08-23,No completed orders
+C12409,Customer 2409,South,Georgia,2022-12-10,High
+C12410,Customer 2410,South,Georgia,2023-05-15,Mid
+C12411,Customer 2411,West,Washington,2022-10-29,Low
+C12412,Customer 2412,West,California,2023-11-21,No completed orders
+C12413,Customer 2413,South,Florida,2022-09-19,No completed orders
+C12414,Customer 2414,South,Florida,2023-09-03,Low
+C12415,Customer 2415,Northeast,Pennsylvania,2023-03-26,Mid
+C12416,Customer 2416,Northeast,Massachusetts,2023-04-15,Low
+C12417,Customer 2417,Northeast,Pennsylvania,2022-09-14,High
+C12418,Customer 2418,South,Texas,2023-08-31,High
+C12419,Customer 2419,West,Colorado,2023-06-29,Mid
+C12420,Customer 2420,South,Florida,2023-08-19,No completed orders
+C12421,Customer 2421,Northeast,Pennsylvania,2023-08-08,Mid
+C12422,Customer 2422,Northeast,Massachusetts,2022-04-26,No completed orders
+C12423,Customer 2423,South,Florida,2023-10-02,No completed orders
+C12424,Customer 2424,West,California,2023-09-07,No completed orders
+C12425,Customer 2425,South,Georgia,2022-06-27,Mid
+C12426,Customer 2426,West,Colorado,2023-12-18,Mid
+C12427,Customer 2427,West,Colorado,2023-01-20,Low
+C12428,Customer 2428,Northeast,New York,2022-08-23,Low
+C12429,Customer 2429,Midwest,Illinois,2022-06-13,Low
+C12430,Customer 2430,West,Colorado,2022-09-24,No completed orders
+C12431,Customer 2431,South,Texas,2022-01-28,No completed orders
+C12432,Customer 2432,Northeast,Massachusetts,2023-05-20,Mid
+C12433,Customer 2433,West,Washington,2023-06-01,High
+C12434,Customer 2434,West,Colorado,2023-05-03,Mid
+C12435,Customer 2435,South,Georgia,2023-02-05,Low
+C12436,Customer 2436,Midwest,Michigan,2022-09-22,Low
+C12437,Customer 2437,Northeast,New York,2023-06-13,Low
+C12438,Customer 2438,West,Washington,2023-09-29,Low
+C12439,Customer 2439,South,Georgia,2022-03-05,Mid
+C12440,Customer 2440,Northeast,Pennsylvania,2022-10-07,High
+C12441,Customer 2441,Midwest,Illinois,2023-12-28,No completed orders
+C12442,Customer 2442,West,Colorado,2023-09-22,Mid
+C12443,Customer 2443,West,Washington,2023-12-27,High
+C12444,Customer 2444,South,Texas,2022-05-14,Mid
+C12445,Customer 2445,Northeast,Massachusetts,2022-12-06,Mid
+C12446,Customer 2446,West,Colorado,2022-04-06,Mid
+C12447,Customer 2447,West,California,2023-09-25,Mid
+C12448,Customer 2448,South,Texas,2023-01-14,No completed orders
+C12449,Customer 2449,Midwest,Michigan,2022-06-27,High
+C12450,Customer 2450,South,Georgia,2022-03-07,Mid
+C12451,Customer 2451,South,Texas,2023-06-23,Low
+C12452,Customer 2452,Northeast,Pennsylvania,2023-08-16,Low
+C12453,Customer 2453,Northeast,Pennsylvania,2023-10-04,Mid
+C12454,Customer 2454,Northeast,Pennsylvania,2023-12-11,No completed orders
+C12455,Customer 2455,West,California,2023-08-18,High
+C12456,Customer 2456,Northeast,Massachusetts,2023-07-29,No completed orders
+C12457,Customer 2457,Northeast,Pennsylvania,2023-08-16,Low
+C12458,Customer 2458,South,Georgia,2023-12-31,Mid
+C12459,Customer 2459,Northeast,Massachusetts,2022-12-05,No completed orders
+C12460,Customer 2460,Northeast,New York,2023-07-08,High
+C12461,Customer 2461,Midwest,Illinois,2023-08-22,Mid
+C12462,Customer 2462,South,Texas,2022-03-26,Mid
+C12463,Customer 2463,Midwest,Illinois,2023-05-20,Low
+C12464,Customer 2464,West,California,2022-09-05,Mid
+C12465,Customer 2465,Northeast,New York,2022-04-07,Mid
+C12466,Customer 2466,West,Colorado,2022-05-05,High
+C12467,Customer 2467,West,Washington,2022-03-25,Mid
+C12468,Customer 2468,West,Washington,2023-10-18,VIP
+C12469,Customer 2469,Midwest,Michigan,2023-07-18,Low
+C12470,Customer 2470,Midwest,Ohio,2022-03-16,Low
+C12471,Customer 2471,Midwest,Ohio,2023-04-02,No completed orders
+C12472,Customer 2472,Midwest,Illinois,2023-04-28,No completed orders
+C12473,Customer 2473,Northeast,Massachusetts,2023-01-15,High
+C12474,Customer 2474,West,California,2023-03-19,Mid
+C12475,Customer 2475,Midwest,Ohio,2023-10-25,No completed orders
+C12476,Customer 2476,West,Colorado,2023-01-14,Low
+C12477,Customer 2477,South,Florida,2023-04-27,VIP
+C12478,Customer 2478,Northeast,New York,2023-02-21,No completed orders
+C12479,Customer 2479,South,Georgia,2022-10-17,No completed orders
+C12480,Customer 2480,South,Georgia,2023-10-13,No completed orders
+C12481,Customer 2481,South,Florida,2022-10-30,Mid
+C12482,Customer 2482,South,Texas,2023-08-07,No completed orders
+C12483,Customer 2483,South,Georgia,2023-03-18,Mid
+C12484,Customer 2484,South,Texas,2023-05-16,Mid
+C12485,Customer 2485,South,Georgia,2023-07-10,VIP
+C12486,Customer 2486,West,California,2023-06-22,VIP
+C12487,Customer 2487,Northeast,Massachusetts,2023-02-16,No completed orders
+C12488,Customer 2488,South,Georgia,2023-03-26,VIP
+C12489,Customer 2489,South,Texas,2023-01-07,No completed orders
+C12490,Customer 2490,South,Texas,2022-09-05,VIP
+C12491,Customer 2491,South,Texas,2023-06-15,No completed orders
+C12492,Customer 2492,Midwest,Ohio,2023-10-04,Mid
+C12493,Customer 2493,West,Washington,2023-05-30,Mid
+C12494,Customer 2494,South,Texas,2023-07-18,No completed orders
+C12495,Customer 2495,Midwest,Ohio,2023-08-30,Low
+C12496,Customer 2496,Northeast,Pennsylvania,2022-09-26,Low
+C12497,Customer 2497,South,Georgia,2022-02-15,Mid
+C12498,Customer 2498,South,Texas,2022-09-04,High
+C12499,Customer 2499,Northeast,Massachusetts,2023-07-06,No completed orders
+C12500,Customer 2500,Midwest,Illinois,2023-08-19,Low
+C12501,Customer 2501,Midwest,Ohio,2023-01-11,High
+C12502,Customer 2502,West,Colorado,2023-07-23,Low
+C12503,Customer 2503,South,Georgia,2022-02-24,Mid
+C12504,Customer 2504,Midwest,Illinois,2023-04-16,Low
+C12505,Customer 2505,South,Texas,2023-05-11,Mid
+C12506,Customer 2506,Northeast,Pennsylvania,2023-01-06,Low
+C12507,Customer 2507,Northeast,Pennsylvania,2023-06-08,High
+C12508,Customer 2508,Midwest,Illinois,2022-12-25,Mid
+C12509,Customer 2509,West,California,2023-01-18,No completed orders
+C12510,Customer 2510,Northeast,Massachusetts,2023-03-17,Low
+C12511,Customer 2511,Midwest,Ohio,2023-08-03,Low
+C12512,Customer 2512,West,Washington,2022-07-01,Mid
+C12513,Customer 2513,West,Colorado,2022-08-08,High
+C12514,Customer 2514,South,Georgia,2022-11-02,Mid
+C12515,Customer 2515,Midwest,Michigan,2022-05-28,No completed orders
+C12516,Customer 2516,Midwest,Illinois,2022-09-01,No completed orders
+C12517,Customer 2517,West,Colorado,2022-09-14,Low
+C12518,Customer 2518,Northeast,Pennsylvania,2022-08-18,Mid
+C12519,Customer 2519,West,Washington,2022-10-27,No completed orders
+C12520,Customer 2520,Northeast,Massachusetts,2023-01-04,VIP
+C12521,Customer 2521,West,Colorado,2023-05-24,No completed orders
+C12522,Customer 2522,Northeast,Pennsylvania,2022-08-10,No completed orders
+C12523,Customer 2523,Northeast,Massachusetts,2023-09-10,Low
+C12524,Customer 2524,Northeast,New York,2022-12-16,Mid
+C12525,Customer 2525,South,Florida,2023-06-11,Mid
+C12526,Customer 2526,South,Georgia,2022-03-25,Mid
+C12527,Customer 2527,Northeast,New York,2022-05-08,No completed orders
+C12528,Customer 2528,South,Georgia,2022-11-28,No completed orders
+C12529,Customer 2529,South,Texas,2022-09-25,No completed orders
+C12530,Customer 2530,West,Colorado,2022-12-29,No completed orders
+C12531,Customer 2531,West,Washington,2022-04-26,No completed orders
+C12532,Customer 2532,Midwest,Illinois,2022-12-12,Mid
+C12533,Customer 2533,Northeast,New York,2023-05-17,Mid
+C12534,Customer 2534,South,Texas,2023-06-16,Mid
+C12535,Customer 2535,West,Colorado,2022-07-01,No completed orders
+C12536,Customer 2536,Northeast,Massachusetts,2022-09-09,No completed orders
+C12537,Customer 2537,South,Georgia,2023-01-19,No completed orders
+C12538,Customer 2538,West,California,2023-01-14,Mid
+C12539,Customer 2539,West,Colorado,2023-08-02,No completed orders
+C12540,Customer 2540,South,Georgia,2022-10-12,Low
+C12541,Customer 2541,Midwest,Illinois,2023-05-05,Low
+C12542,Customer 2542,South,Florida,2023-10-08,No completed orders
+C12543,Customer 2543,West,Colorado,2022-08-06,Mid
+C12544,Customer 2544,Northeast,New York,2023-08-24,Mid
+C12545,Customer 2545,Northeast,New York,2022-08-31,VIP
+C12546,Customer 2546,Midwest,Michigan,2022-09-02,No completed orders
+C12547,Customer 2547,Northeast,Massachusetts,2023-04-22,Low
+C12548,Customer 2548,Midwest,Illinois,2023-03-30,Low
+C12549,Customer 2549,South,Georgia,2023-02-06,Mid
+C12550,Customer 2550,West,Colorado,2022-06-18,High
+C12551,Customer 2551,West,California,2022-03-12,Mid
+C12552,Customer 2552,South,Texas,2023-10-26,High
+C12553,Customer 2553,West,California,2023-10-01,High
+C12554,Customer 2554,South,Georgia,2023-10-10,Mid
+C12555,Customer 2555,South,Texas,2023-01-10,VIP
+C12556,Customer 2556,Northeast,Pennsylvania,2023-10-08,Mid
+C12557,Customer 2557,West,Washington,2022-12-12,High
+C12558,Customer 2558,West,Washington,2022-02-25,High
+C12559,Customer 2559,West,Colorado,2022-05-25,Mid
+C12560,Customer 2560,West,Colorado,2022-07-18,Mid
+C12561,Customer 2561,West,California,2022-10-03,Low
+C12562,Customer 2562,Northeast,New York,2023-11-17,VIP
+C12563,Customer 2563,West,California,2022-08-31,Low
+C12564,Customer 2564,Midwest,Michigan,2023-03-24,Mid
+C12565,Customer 2565,South,Florida,2022-07-17,Mid
+C12566,Customer 2566,Midwest,Illinois,2023-04-15,Mid
+C12567,Customer 2567,South,Texas,2023-02-19,Mid
+C12568,Customer 2568,South,Florida,2022-04-20,Mid
+C12569,Customer 2569,South,Georgia,2022-12-04,No completed orders
+C12570,Customer 2570,Northeast,Massachusetts,2022-03-18,High
+C12571,Customer 2571,South,Georgia,2023-10-12,Mid
+C12572,Customer 2572,West,Colorado,2023-05-30,High
+C12573,Customer 2573,Midwest,Michigan,2023-11-19,Mid
+C12574,Customer 2574,South,Florida,2023-10-02,Mid
+C12575,Customer 2575,South,Georgia,2022-06-10,Low
+C12576,Customer 2576,South,Georgia,2023-06-01,No completed orders
+C12577,Customer 2577,Northeast,Massachusetts,2022-03-15,Low
+C12578,Customer 2578,West,Washington,2023-12-03,No completed orders
+C12579,Customer 2579,Northeast,Pennsylvania,2023-07-28,Low
+C12580,Customer 2580,Midwest,Ohio,2023-05-12,High
+C12581,Customer 2581,West,California,2023-12-28,Mid
+C12582,Customer 2582,Midwest,Michigan,2023-09-11,Low
+C12583,Customer 2583,West,California,2023-09-23,Low
+C12584,Customer 2584,South,Georgia,2022-03-15,Low
+C12585,Customer 2585,West,Washington,2022-01-18,Mid
+C12586,Customer 2586,West,Washington,2023-12-03,No completed orders
+C12587,Customer 2587,West,California,2022-07-03,Low
+C12588,Customer 2588,Midwest,Ohio,2022-11-08,Low
+C12589,Customer 2589,West,Colorado,2022-02-01,High
+C12590,Customer 2590,West,California,2023-03-31,Mid
+C12591,Customer 2591,South,Georgia,2023-08-23,High
+C12592,Customer 2592,West,Colorado,2023-09-07,No completed orders
+C12593,Customer 2593,West,Colorado,2023-03-01,Mid
+C12594,Customer 2594,South,Florida,2023-04-28,Low
+C12595,Customer 2595,West,California,2023-01-11,Mid
+C12596,Customer 2596,South,Georgia,2022-11-22,Mid
+C12597,Customer 2597,Midwest,Ohio,2023-02-09,Low
+C12598,Customer 2598,Northeast,Massachusetts,2023-11-15,High
+C12599,Customer 2599,Northeast,Pennsylvania,2022-07-04,Mid
+C12600,Customer 2600,West,Colorado,2022-12-10,Mid
+C12601,Customer 2601,South,Texas,2023-03-16,No completed orders
+C12602,Customer 2602,South,Georgia,2023-02-21,VIP
+C12603,Customer 2603,South,Florida,2022-01-23,Mid
+C12604,Customer 2604,South,Georgia,2022-07-29,No completed orders
+C12605,Customer 2605,West,Washington,2023-04-17,No completed orders
+C12606,Customer 2606,West,Colorado,2023-05-22,No completed orders
+C12607,Customer 2607,Northeast,Pennsylvania,2023-06-21,No completed orders
+C12608,Customer 2608,Midwest,Michigan,2023-12-25,Mid
+C12609,Customer 2609,South,Georgia,2023-05-07,No completed orders
+C12610,Customer 2610,Midwest,Ohio,2023-02-28,Mid
+C12611,Customer 2611,South,Texas,2022-08-31,Mid
+C12612,Customer 2612,South,Florida,2022-09-28,Mid
+C12613,Customer 2613,South,Florida,2023-08-27,Mid
+C12614,Customer 2614,Midwest,Michigan,2022-12-09,Mid
+C12615,Customer 2615,South,Florida,2023-06-07,Low
+C12616,Customer 2616,South,Florida,2022-04-01,High
+C12617,Customer 2617,West,California,2022-04-04,Mid
+C12618,Customer 2618,West,Colorado,2022-06-07,Low
+C12619,Customer 2619,South,Florida,2022-05-23,High
+C12620,Customer 2620,West,California,2023-03-20,Mid
+C12621,Customer 2621,West,California,2023-04-11,High
+C12622,Customer 2622,Northeast,Pennsylvania,2023-02-12,Low
+C12623,Customer 2623,Midwest,Illinois,2022-07-31,Mid
+C12624,Customer 2624,South,Florida,2023-02-25,VIP
+C12625,Customer 2625,West,Washington,2022-03-29,Low
+C12626,Customer 2626,Northeast,New York,2022-12-12,No completed orders
+C12627,Customer 2627,Midwest,Illinois,2022-04-24,Low
+C12628,Customer 2628,South,Georgia,2022-02-26,No completed orders
+C12629,Customer 2629,South,Florida,2022-05-01,No completed orders
+C12630,Customer 2630,West,California,2022-03-23,No completed orders
+C12631,Customer 2631,South,Texas,2022-12-15,Mid
+C12632,Customer 2632,West,Washington,2023-02-03,Low
+C12633,Customer 2633,West,Colorado,2023-03-20,High
+C12634,Customer 2634,West,Colorado,2022-11-17,VIP
+C12635,Customer 2635,Northeast,New York,2022-05-09,No completed orders
+C12636,Customer 2636,West,Colorado,2022-01-16,Mid
+C12637,Customer 2637,Northeast,Pennsylvania,2023-06-05,High
+C12638,Customer 2638,South,Texas,2023-12-19,High
+C12639,Customer 2639,West,California,2022-07-25,Low
+C12640,Customer 2640,Midwest,Michigan,2022-05-30,High
+C12641,Customer 2641,South,Florida,2022-08-16,Low
+C12642,Customer 2642,South,Georgia,2022-06-06,Low
+C12643,Customer 2643,West,California,2022-06-13,No completed orders
+C12644,Customer 2644,Midwest,Illinois,2022-12-28,Mid
+C12645,Customer 2645,South,Texas,2023-07-28,Mid
+C12646,Customer 2646,West,California,2023-06-04,High
+C12647,Customer 2647,Northeast,Massachusetts,2023-12-02,No completed orders
+C12648,Customer 2648,Northeast,New York,2022-09-18,High
+C12649,Customer 2649,Midwest,Michigan,2022-12-26,No completed orders
+C12650,Customer 2650,West,Washington,2022-10-05,Low
+C12651,Customer 2651,South,Georgia,2022-01-31,No completed orders
+C12652,Customer 2652,South,Florida,2022-10-11,Low
+C12653,Customer 2653,Northeast,New York,2022-07-10,VIP
+C12654,Customer 2654,West,Washington,2022-12-16,VIP
+C12655,Customer 2655,Northeast,New York,2022-04-26,Low
+C12656,Customer 2656,South,Georgia,2023-06-26,No completed orders
+C12657,Customer 2657,West,Colorado,2023-09-08,No completed orders
+C12658,Customer 2658,Northeast,New York,2023-12-03,No completed orders
+C12659,Customer 2659,Midwest,Ohio,2022-03-03,High
+C12660,Customer 2660,South,Florida,2022-03-27,No completed orders
+C12661,Customer 2661,West,California,2023-12-07,Mid
+C12662,Customer 2662,South,Texas,2023-09-12,High
+C12663,Customer 2663,South,Georgia,2023-03-06,No completed orders
+C12664,Customer 2664,Northeast,New York,2022-08-23,No completed orders
+C12665,Customer 2665,West,Washington,2023-01-13,Mid
+C12666,Customer 2666,West,California,2023-01-27,High
+C12667,Customer 2667,Northeast,Massachusetts,2023-09-11,Mid
+C12668,Customer 2668,South,Texas,2023-01-22,Mid
+C12669,Customer 2669,West,Washington,2022-01-21,Low
+C12670,Customer 2670,Northeast,Massachusetts,2023-05-26,High
+C12671,Customer 2671,South,Florida,2023-07-22,Mid
+C12672,Customer 2672,Midwest,Ohio,2022-08-06,Mid
+C12673,Customer 2673,South,Texas,2022-03-27,Mid
+C12674,Customer 2674,South,Florida,2022-04-14,VIP
+C12675,Customer 2675,South,Georgia,2023-09-06,Mid
+C12676,Customer 2676,Northeast,Massachusetts,2022-11-23,Mid
+C12677,Customer 2677,South,Texas,2023-01-22,High
+C12678,Customer 2678,Midwest,Michigan,2023-12-03,Low
+C12679,Customer 2679,Midwest,Michigan,2022-02-14,Low
+C12680,Customer 2680,Northeast,Pennsylvania,2022-05-31,Low
+C12681,Customer 2681,West,Colorado,2023-09-01,Mid
+C12682,Customer 2682,Northeast,Pennsylvania,2023-01-30,Mid
+C12683,Customer 2683,West,Colorado,2022-01-20,Low
+C12684,Customer 2684,South,Florida,2023-05-29,Low
+C12685,Customer 2685,West,California,2022-04-12,Mid
+C12686,Customer 2686,Northeast,Massachusetts,2023-07-25,Low
+C12687,Customer 2687,Northeast,New York,2023-08-06,Low
+C12688,Customer 2688,South,Georgia,2023-08-25,VIP
+C12689,Customer 2689,Northeast,Massachusetts,2022-12-06,High
+C12690,Customer 2690,Northeast,Pennsylvania,2022-07-15,No completed orders
+C12691,Customer 2691,West,Washington,2023-10-06,No completed orders
+C12692,Customer 2692,West,Washington,2023-02-12,No completed orders
+C12693,Customer 2693,Northeast,Pennsylvania,2023-04-09,Low
+C12694,Customer 2694,West,Washington,2022-04-10,No completed orders
+C12695,Customer 2695,West,Washington,2023-04-01,Mid
+C12696,Customer 2696,West,Washington,2023-02-28,Mid
+C12697,Customer 2697,Midwest,Michigan,2022-08-02,Low
+C12698,Customer 2698,Midwest,Michigan,2023-07-14,No completed orders
+C12699,Customer 2699,South,Texas,2022-04-08,No completed orders
+C12700,Customer 2700,Midwest,Ohio,2023-06-10,No completed orders
+C12701,Customer 2701,West,Washington,2023-12-03,Low
+C12702,Customer 2702,Northeast,Massachusetts,2023-02-19,Mid
+C12703,Customer 2703,South,Texas,2022-03-18,No completed orders
+C12704,Customer 2704,Northeast,Pennsylvania,2023-02-08,VIP
+C12705,Customer 2705,West,Colorado,2023-01-22,High
+C12706,Customer 2706,South,Texas,2023-02-08,Mid
+C12707,Customer 2707,Midwest,Illinois,2022-07-18,No completed orders
+C12708,Customer 2708,West,Washington,2023-04-03,No completed orders
+C12709,Customer 2709,West,California,2022-07-12,Mid
+C12710,Customer 2710,Northeast,Pennsylvania,2023-02-12,Low
+C12711,Customer 2711,West,Colorado,2023-03-11,No completed orders
+C12712,Customer 2712,West,Colorado,2023-04-17,Low
+C12713,Customer 2713,Northeast,Massachusetts,2023-08-06,High
+C12714,Customer 2714,West,Colorado,2023-10-07,Mid
+C12715,Customer 2715,South,Texas,2023-07-22,No completed orders
+C12716,Customer 2716,Midwest,Illinois,2023-08-04,No completed orders
+C12717,Customer 2717,South,Texas,2023-09-27,No completed orders
+C12718,Customer 2718,South,Georgia,2022-06-27,Low
+C12719,Customer 2719,Northeast,Massachusetts,2022-08-02,No completed orders
+C12720,Customer 2720,Northeast,New York,2023-01-25,No completed orders
+C12721,Customer 2721,Northeast,New York,2022-12-06,Low
+C12722,Customer 2722,Midwest,Ohio,2023-05-28,Low
+C12723,Customer 2723,South,Texas,2022-01-07,Low
+C12724,Customer 2724,Northeast,Massachusetts,2022-04-12,Low
+C12725,Customer 2725,Midwest,Ohio,2023-06-30,No completed orders
+C12726,Customer 2726,Midwest,Illinois,2023-08-24,VIP
+C12727,Customer 2727,South,Texas,2022-08-09,Low
+C12728,Customer 2728,West,Washington,2022-08-15,Low
+C12729,Customer 2729,South,Florida,2023-02-14,Mid
+C12730,Customer 2730,West,California,2022-12-15,No completed orders
+C12731,Customer 2731,Northeast,Massachusetts,2022-05-04,Mid
+C12732,Customer 2732,West,Washington,2023-01-01,Low
+C12733,Customer 2733,West,California,2023-08-22,Mid
+C12734,Customer 2734,West,Washington,2023-06-17,No completed orders
+C12735,Customer 2735,Midwest,Illinois,2023-08-20,Low
+C12736,Customer 2736,Midwest,Illinois,2023-04-15,Mid
+C12737,Customer 2737,South,Texas,2023-10-03,VIP
+C12738,Customer 2738,Midwest,Illinois,2022-07-02,Mid
+C12739,Customer 2739,West,California,2022-02-03,High
+C12740,Customer 2740,West,Colorado,2022-03-25,High
+C12741,Customer 2741,South,Texas,2023-12-26,Mid
+C12742,Customer 2742,Northeast,Pennsylvania,2023-04-13,Low
+C12743,Customer 2743,Midwest,Michigan,2022-06-30,Low
+C12744,Customer 2744,Northeast,Pennsylvania,2023-09-16,No completed orders
+C12745,Customer 2745,South,Georgia,2022-08-14,Low
+C12746,Customer 2746,South,Texas,2023-03-13,Mid
+C12747,Customer 2747,West,Washington,2022-07-02,Mid
+C12748,Customer 2748,Northeast,Pennsylvania,2022-03-11,VIP
+C12749,Customer 2749,Northeast,Massachusetts,2022-07-15,Low
+C12750,Customer 2750,Northeast,New York,2022-06-16,Mid
+C12751,Customer 2751,West,Washington,2023-02-08,Low
+C12752,Customer 2752,Midwest,Michigan,2022-01-16,Low
+C12753,Customer 2753,Northeast,Pennsylvania,2022-06-25,No completed orders
+C12754,Customer 2754,Northeast,Massachusetts,2023-02-19,No completed orders
+C12755,Customer 2755,Midwest,Illinois,2022-10-15,Mid
+C12756,Customer 2756,South,Texas,2023-04-10,Mid
+C12757,Customer 2757,Midwest,Illinois,2023-04-24,Mid
+C12758,Customer 2758,South,Florida,2023-12-06,Mid
+C12759,Customer 2759,West,California,2023-09-03,No completed orders
+C12760,Customer 2760,South,Florida,2022-06-16,No completed orders
+C12761,Customer 2761,Midwest,Illinois,2023-05-21,Low
+C12762,Customer 2762,Northeast,New York,2023-04-03,Low
+C12763,Customer 2763,West,California,2023-03-10,Low
+C12764,Customer 2764,West,California,2023-08-07,High
+C12765,Customer 2765,West,Colorado,2022-04-18,Low
+C12766,Customer 2766,South,Georgia,2022-10-01,High
+C12767,Customer 2767,Northeast,Pennsylvania,2023-08-19,Mid
+C12768,Customer 2768,West,Washington,2023-10-14,High
+C12769,Customer 2769,West,California,2022-01-28,No completed orders
+C12770,Customer 2770,Northeast,Pennsylvania,2022-12-11,Mid
+C12771,Customer 2771,South,Florida,2022-07-12,Mid
+C12772,Customer 2772,South,Georgia,2022-05-03,High
+C12773,Customer 2773,West,Washington,2022-02-11,High
+C12774,Customer 2774,Midwest,Ohio,2023-01-28,Mid
+C12775,Customer 2775,Midwest,Ohio,2023-05-03,No completed orders
+C12776,Customer 2776,Midwest,Illinois,2023-01-23,No completed orders
+C12777,Customer 2777,South,Florida,2022-09-26,High
+C12778,Customer 2778,South,Georgia,2023-07-18,High
+C12779,Customer 2779,Northeast,New York,2023-04-21,Low
+C12780,Customer 2780,West,California,2023-10-26,No completed orders
+C12781,Customer 2781,South,Georgia,2022-09-11,Low
+C12782,Customer 2782,South,Florida,2022-06-24,No completed orders
+C12783,Customer 2783,South,Georgia,2022-11-29,VIP
+C12784,Customer 2784,Northeast,Massachusetts,2023-01-06,Low
+C12785,Customer 2785,Midwest,Ohio,2022-12-01,Mid
+C12786,Customer 2786,Northeast,Pennsylvania,2023-08-31,Low
+C12787,Customer 2787,Northeast,Massachusetts,2022-02-03,Mid
+C12788,Customer 2788,West,California,2023-01-21,Mid
+C12789,Customer 2789,South,Florida,2022-11-11,Mid
+C12790,Customer 2790,South,Texas,2022-06-03,Mid
+C12791,Customer 2791,South,Florida,2023-04-13,Mid
+C12792,Customer 2792,West,Colorado,2023-08-08,No completed orders
+C12793,Customer 2793,South,Texas,2023-02-03,Low
+C12794,Customer 2794,West,Colorado,2022-03-04,Low
+C12795,Customer 2795,West,Washington,2022-02-24,Mid
+C12796,Customer 2796,Midwest,Illinois,2022-11-04,High
+C12797,Customer 2797,South,Texas,2023-05-03,Mid
+C12798,Customer 2798,West,Colorado,2022-08-17,High
+C12799,Customer 2799,South,Georgia,2022-08-14,Mid
+C12800,Customer 2800,South,Georgia,2023-09-20,Mid
+C12801,Customer 2801,South,Florida,2022-01-11,Low
+C12802,Customer 2802,South,Florida,2022-02-28,No completed orders
+C12803,Customer 2803,Northeast,Massachusetts,2022-04-24,Mid
+C12804,Customer 2804,South,Florida,2023-12-20,No completed orders
+C12805,Customer 2805,Northeast,New York,2022-12-30,Low
+C12806,Customer 2806,South,Texas,2022-04-26,High
+C12807,Customer 2807,Midwest,Michigan,2022-08-15,Low
+C12808,Customer 2808,West,Washington,2023-12-09,Mid
+C12809,Customer 2809,Northeast,New York,2023-05-22,No completed orders
+C12810,Customer 2810,Midwest,Michigan,2022-06-13,Mid
+C12811,Customer 2811,South,Texas,2022-06-25,VIP
+C12812,Customer 2812,Northeast,Massachusetts,2022-02-24,No completed orders
+C12813,Customer 2813,South,Texas,2023-07-19,VIP
+C12814,Customer 2814,Northeast,Massachusetts,2022-04-11,No completed orders
+C12815,Customer 2815,Northeast,Massachusetts,2022-07-29,High
+C12816,Customer 2816,South,Georgia,2022-09-12,No completed orders
+C12817,Customer 2817,South,Georgia,2023-03-30,High
+C12818,Customer 2818,South,Georgia,2023-03-19,Low
+C12819,Customer 2819,Northeast,New York,2023-08-07,Mid
+C12820,Customer 2820,Northeast,New York,2022-08-06,No completed orders
+C12821,Customer 2821,Northeast,Pennsylvania,2022-10-09,No completed orders
+C12822,Customer 2822,South,Georgia,2022-10-11,High
+C12823,Customer 2823,South,Texas,2022-02-04,No completed orders
+C12824,Customer 2824,South,Texas,2023-06-23,High
+C12825,Customer 2825,Northeast,Massachusetts,2023-01-26,High
+C12826,Customer 2826,Northeast,New York,2022-12-14,No completed orders
+C12827,Customer 2827,West,California,2023-12-28,No completed orders
+C12828,Customer 2828,Northeast,Pennsylvania,2022-05-11,No completed orders
+C12829,Customer 2829,Northeast,Massachusetts,2023-12-09,No completed orders
+C12830,Customer 2830,Northeast,New York,2023-05-12,No completed orders
+C12831,Customer 2831,West,Washington,2022-06-11,No completed orders
+C12832,Customer 2832,Midwest,Ohio,2023-05-11,Low
+C12833,Customer 2833,Midwest,Ohio,2023-07-06,Mid
+C12834,Customer 2834,West,Colorado,2022-09-22,Low
+C12835,Customer 2835,Northeast,New York,2022-09-09,High
+C12836,Customer 2836,West,Washington,2023-09-02,Low
+C12837,Customer 2837,Northeast,Pennsylvania,2022-04-27,Low
+C12838,Customer 2838,Midwest,Ohio,2022-01-10,Mid
+C12839,Customer 2839,South,Georgia,2023-05-02,Low
+C12840,Customer 2840,South,Florida,2023-10-24,Low
+C12841,Customer 2841,West,Washington,2023-01-01,Low
+C12842,Customer 2842,Northeast,Pennsylvania,2022-04-09,Mid
+C12843,Customer 2843,West,Washington,2023-01-29,No completed orders
+C12844,Customer 2844,South,Georgia,2022-07-03,Mid
+C12845,Customer 2845,Midwest,Michigan,2023-08-27,Mid
+C12846,Customer 2846,West,Colorado,2023-03-23,No completed orders
+C12847,Customer 2847,Northeast,New York,2022-09-03,High
+C12848,Customer 2848,West,Washington,2023-04-01,High
+C12849,Customer 2849,Midwest,Michigan,2023-05-02,No completed orders
+C12850,Customer 2850,Midwest,Ohio,2023-05-11,Mid
+C12851,Customer 2851,Northeast,New York,2022-09-25,High
+C12852,Customer 2852,South,Texas,2023-02-21,Mid
+C12853,Customer 2853,Midwest,Michigan,2022-02-01,Mid
+C12854,Customer 2854,South,Texas,2022-10-22,No completed orders
+C12855,Customer 2855,Northeast,New York,2022-10-03,Low
+C12856,Customer 2856,South,Georgia,2023-01-26,Mid
+C12857,Customer 2857,West,California,2023-11-25,No completed orders
+C12858,Customer 2858,Northeast,Pennsylvania,2023-11-28,No completed orders
+C12859,Customer 2859,Midwest,Ohio,2022-12-19,Mid
+C12860,Customer 2860,West,Colorado,2023-04-17,No completed orders
+C12861,Customer 2861,Northeast,Massachusetts,2022-03-21,No completed orders
+C12862,Customer 2862,Northeast,Pennsylvania,2022-12-19,Mid
+C12863,Customer 2863,Midwest,Michigan,2023-05-18,Mid
+C12864,Customer 2864,Northeast,New York,2023-05-14,No completed orders
+C12865,Customer 2865,Midwest,Michigan,2023-12-05,Low
+C12866,Customer 2866,Midwest,Michigan,2022-12-07,No completed orders
+C12867,Customer 2867,Midwest,Illinois,2023-10-25,Mid
+C12868,Customer 2868,South,Texas,2023-12-16,VIP
+C12869,Customer 2869,Midwest,Illinois,2023-02-22,Low
+C12870,Customer 2870,Midwest,Illinois,2022-03-08,Mid
+C12871,Customer 2871,Northeast,Massachusetts,2022-10-02,VIP
+C12872,Customer 2872,Midwest,Michigan,2023-07-13,VIP
+C12873,Customer 2873,West,Washington,2023-02-28,Mid
+C12874,Customer 2874,Midwest,Illinois,2023-11-15,Low
+C12875,Customer 2875,South,Florida,2023-08-19,High
+C12876,Customer 2876,South,Texas,2022-02-16,Low
+C12877,Customer 2877,Northeast,Pennsylvania,2023-09-21,Mid
+C12878,Customer 2878,South,Texas,2022-09-18,No completed orders
+C12879,Customer 2879,Northeast,Pennsylvania,2023-08-21,No completed orders
+C12880,Customer 2880,West,Washington,2023-01-06,No completed orders
+C12881,Customer 2881,Northeast,New York,2022-11-29,High
+C12882,Customer 2882,West,Colorado,2022-02-22,High
+C12883,Customer 2883,Northeast,Massachusetts,2022-03-28,Low
+C12884,Customer 2884,South,Georgia,2023-03-11,Low
+C12885,Customer 2885,South,Florida,2023-02-20,Low
+C12886,Customer 2886,South,Georgia,2023-02-10,Low
+C12887,Customer 2887,West,Washington,2022-04-25,Mid
+C12888,Customer 2888,West,California,2023-01-08,Mid
+C12889,Customer 2889,West,California,2022-02-14,No completed orders
+C12890,Customer 2890,Northeast,Massachusetts,2022-04-16,Low
+C12891,Customer 2891,West,Washington,2022-12-31,Mid
+C12892,Customer 2892,Northeast,Pennsylvania,2023-03-27,Mid
+C12893,Customer 2893,West,Washington,2023-04-24,VIP
+C12894,Customer 2894,South,Georgia,2023-12-18,Mid
+C12895,Customer 2895,South,Texas,2023-09-16,Mid
+C12896,Customer 2896,Northeast,Massachusetts,2022-10-05,Mid
+C12897,Customer 2897,Northeast,Pennsylvania,2023-07-26,VIP
+C12898,Customer 2898,South,Texas,2022-03-11,Low
+C12899,Customer 2899,West,California,2023-09-18,Mid
+C12900,Customer 2900,West,Colorado,2022-10-10,No completed orders
+C12901,Customer 2901,West,Washington,2023-07-09,Mid
+C12902,Customer 2902,Northeast,Pennsylvania,2023-12-10,No completed orders
+C12903,Customer 2903,Midwest,Ohio,2023-05-29,No completed orders
+C12904,Customer 2904,South,Georgia,2023-11-03,Mid
+C12905,Customer 2905,South,Georgia,2022-01-08,Low
+C12906,Customer 2906,South,Georgia,2022-05-05,High
+C12907,Customer 2907,South,Texas,2023-04-03,Low
+C12908,Customer 2908,Midwest,Ohio,2023-01-30,Mid
+C12909,Customer 2909,Northeast,New York,2022-03-29,Mid
+C12910,Customer 2910,South,Texas,2023-06-09,Mid
+C12911,Customer 2911,Midwest,Illinois,2022-02-12,No completed orders
+C12912,Customer 2912,Northeast,Massachusetts,2023-12-25,Mid
+C12913,Customer 2913,West,Washington,2022-04-25,High
+C12914,Customer 2914,South,Georgia,2022-11-22,No completed orders
+C12915,Customer 2915,West,California,2023-08-25,Low
+C12916,Customer 2916,Midwest,Ohio,2023-01-11,High
+C12917,Customer 2917,Midwest,Michigan,2023-06-28,Mid
+C12918,Customer 2918,Midwest,Michigan,2023-05-29,Mid
+C12919,Customer 2919,West,California,2023-11-24,No completed orders
+C12920,Customer 2920,Midwest,Michigan,2022-12-05,High
+C12921,Customer 2921,South,Texas,2023-12-16,Mid
+C12922,Customer 2922,Northeast,Massachusetts,2023-01-13,High
+C12923,Customer 2923,Midwest,Ohio,2023-10-15,VIP
+C12924,Customer 2924,Northeast,Pennsylvania,2023-06-19,High
+C12925,Customer 2925,South,Georgia,2022-04-08,No completed orders
+C12926,Customer 2926,Northeast,Pennsylvania,2023-04-15,Low
+C12927,Customer 2927,South,Georgia,2023-10-04,No completed orders
+C12928,Customer 2928,Northeast,Massachusetts,2022-04-04,VIP
+C12929,Customer 2929,Midwest,Michigan,2023-09-05,No completed orders
+C12930,Customer 2930,West,California,2022-03-18,Low
+C12931,Customer 2931,West,Washington,2023-09-28,Mid
+C12932,Customer 2932,South,Texas,2023-07-30,Low
+C12933,Customer 2933,South,Georgia,2022-04-21,Low
+C12934,Customer 2934,Midwest,Michigan,2023-06-15,Mid
+C12935,Customer 2935,South,Georgia,2022-03-27,Low
+C12936,Customer 2936,Midwest,Michigan,2023-02-19,Low
+C12937,Customer 2937,Northeast,New York,2023-11-06,Mid
+C12938,Customer 2938,West,Colorado,2022-05-31,High
+C12939,Customer 2939,Northeast,Massachusetts,2022-05-07,No completed orders
+C12940,Customer 2940,West,Colorado,2022-11-05,No completed orders
+C12941,Customer 2941,Midwest,Michigan,2022-09-27,Mid
+C12942,Customer 2942,South,Florida,2022-02-05,Mid
+C12943,Customer 2943,West,California,2022-11-29,No completed orders
+C12944,Customer 2944,Northeast,Massachusetts,2022-07-09,Mid
+C12945,Customer 2945,West,Washington,2022-04-01,VIP
+C12946,Customer 2946,Midwest,Michigan,2022-07-21,High
+C12947,Customer 2947,Northeast,Massachusetts,2022-01-16,Mid
+C12948,Customer 2948,Northeast,Massachusetts,2023-10-30,High
+C12949,Customer 2949,West,Washington,2023-12-27,No completed orders
+C12950,Customer 2950,South,Texas,2022-09-26,No completed orders
+C12951,Customer 2951,West,California,2023-10-02,No completed orders
+C12952,Customer 2952,West,California,2022-12-03,No completed orders
+C12953,Customer 2953,Midwest,Ohio,2023-10-29,VIP
+C12954,Customer 2954,South,Florida,2022-05-07,No completed orders
+C12955,Customer 2955,Midwest,Michigan,2022-07-27,No completed orders
+C12956,Customer 2956,West,Colorado,2023-06-25,Low
+C12957,Customer 2957,Northeast,New York,2022-06-10,High
+C12958,Customer 2958,South,Texas,2023-08-25,No completed orders
+C12959,Customer 2959,Northeast,Massachusetts,2022-11-07,No completed orders
+C12960,Customer 2960,South,Georgia,2022-10-22,Mid
+C12961,Customer 2961,West,California,2022-11-27,VIP
+C12962,Customer 2962,South,Texas,2023-08-06,Low
+C12963,Customer 2963,Midwest,Illinois,2022-01-05,Mid
+C12964,Customer 2964,South,Florida,2023-07-03,Low
+C12965,Customer 2965,Northeast,Pennsylvania,2023-07-23,Mid
+C12966,Customer 2966,South,Georgia,2023-08-23,No completed orders
+C12967,Customer 2967,West,Washington,2023-12-29,Mid
+C12968,Customer 2968,Midwest,Illinois,2023-07-26,Mid
+C12969,Customer 2969,South,Florida,2023-01-21,Mid
+C12970,Customer 2970,West,Washington,2022-12-07,Low
+C12971,Customer 2971,Northeast,New York,2022-10-11,Mid
+C12972,Customer 2972,South,Georgia,2023-08-27,No completed orders
+C12973,Customer 2973,Northeast,Pennsylvania,2022-10-14,Low
+C12974,Customer 2974,West,California,2023-02-23,Mid
+C12975,Customer 2975,Midwest,Illinois,2022-03-12,Mid
+C12976,Customer 2976,Midwest,Illinois,2022-08-20,No completed orders
+C12977,Customer 2977,Northeast,Pennsylvania,2022-07-14,Mid
+C12978,Customer 2978,Northeast,Massachusetts,2022-11-14,No completed orders
+C12979,Customer 2979,Midwest,Illinois,2023-01-02,Mid
+C12980,Customer 2980,South,Texas,2023-06-08,High
+C12981,Customer 2981,West,California,2022-11-12,VIP
+C12982,Customer 2982,West,Washington,2022-04-20,Low
+C12983,Customer 2983,South,Georgia,2023-02-02,High
+C12984,Customer 2984,West,California,2022-02-09,High
+C12985,Customer 2985,West,California,2023-09-12,No completed orders
+C12986,Customer 2986,South,Florida,2023-07-17,High
+C12987,Customer 2987,Midwest,Michigan,2022-06-14,No completed orders
+C12988,Customer 2988,West,Washington,2022-07-12,Mid
+C12989,Customer 2989,South,Texas,2022-01-21,No completed orders
+C12990,Customer 2990,West,California,2022-09-24,No completed orders
+C12991,Customer 2991,Northeast,Pennsylvania,2022-01-28,Low
+C12992,Customer 2992,Midwest,Michigan,2023-11-15,Low
+C12993,Customer 2993,West,Colorado,2022-04-08,High
+C12994,Customer 2994,Midwest,Ohio,2023-04-27,High
+C12995,Customer 2995,South,Georgia,2023-02-21,Low
+C12996,Customer 2996,Midwest,Ohio,2022-06-22,No completed orders
+C12997,Customer 2997,Northeast,New York,2023-08-13,Low
+C12998,Customer 2998,Northeast,Massachusetts,2022-03-21,VIP
+C12999,Customer 2999,South,Georgia,2023-10-10,No completed orders

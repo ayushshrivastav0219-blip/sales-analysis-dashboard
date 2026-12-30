@@ -1,0 +1,29 @@
+product_id,product_name,category,list_price,unit_cost
+P101,Wireless Earbuds,Electronics,79,61.62
+P102,Smart Watch,Electronics,199,155.22
+P103,Bluetooth Speaker,Electronics,59,46.02
+P104,4K Monitor,Electronics,329,256.62
+P105,Mechanical Keyboard,Electronics,99,77.22
+P106,Action Camera,Electronics,249,194.22
+P107,Air Fryer,Home & Kitchen,119,73.78
+P108,Coffee Maker,Home & Kitchen,89,55.18
+P109,Blender,Home & Kitchen,64,39.68
+P110,Cookware Set,Home & Kitchen,149,92.38
+P111,Robot Vacuum,Home & Kitchen,279,172.98
+P112,Knife Block,Home & Kitchen,74,45.88
+P113,Running Shoes,Fashion,89,42.72
+P114,Denim Jacket,Fashion,69,33.12
+P115,Leather Wallet,Fashion,39,18.72
+P116,Sunglasses,Fashion,49,23.52
+P117,Backpack,Fashion,59,28.32
+P118,Cotton T-Shirt 3-Pack,Fashion,29,13.92
+P119,Face Serum,Beauty,34,14.28
+P120,Hair Dryer,Beauty,69,28.98
+P121,Perfume,Beauty,85,35.7
+P122,Skincare Kit,Beauty,55,23.1
+P123,Electric Trimmer,Beauty,45,18.9
+P124,Yoga Mat,Sports & Outdoors,32,18.88
+P125,Dumbbell Set,Sports & Outdoors,139,82.01
+P126,Camping Tent,Sports & Outdoors,169,99.71
+P127,Water Bottle,Sports & Outdoors,24,14.16
+P128,Cycling Helmet,Sports & Outdoors,54,31.86

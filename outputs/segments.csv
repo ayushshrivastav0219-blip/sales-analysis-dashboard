@@ -1,0 +1,5 @@
+segment,customers,total_sales,share_pct,orders_per_customer
+VIP,221,720029.7,33.8,14.6
+High,442,690186.35,32.4,7.5
+Mid,885,606466.2,28.5,3.8
+Low,664,110581.4,5.2,1.6

@@ -1,0 +1,18 @@
+table,issue,rows_affected,action
+customers,Exact duplicate rows,60,Removed
+products,Exact duplicate rows,2,Removed
+orders,Exact duplicate rows,180,Removed
+order_items,Exact duplicate rows,243,Removed
+transactions,Exact duplicate rows,120,Removed
+products,Inconsistent category casing,7,Mapped to canonical names
+products,Stray spaces in product name,4,Trimmed
+orders,Inconsistent region casing/spaces,1139,Standardised
+orders,Missing region,360,Filled from customer master
+orders,Mixed date formats,1200,Converted to ISO dates
+orders,Inconsistent status casing,480,Standardised
+order_items,Missing unit price,304,Filled from product list price
+order_items,Negative quantity,40,Sign corrected
+order_items,Placeholder quantity 999,20,Solved from the payment amount
+order_items,Missing discount,405,Solved from the payment amount
+order_items,Orders with more than one possible solution,0,First solution used; order total still exact
+transactions,Order total differs from payment,0,Reconciliation check after cleaning

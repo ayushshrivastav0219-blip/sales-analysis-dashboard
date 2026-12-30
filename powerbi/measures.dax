@@ -1,0 +1,21 @@
+// Calculated table: Modeling > New table. Then "Mark as date table" on DimDate[Date].
+DimDate =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2024, 1, 1 ), DATE ( 2025, 12, 31 ) ),
+    "Year", YEAR ( [Date] ),
+    "Month", FORMAT ( [Date], "YYYY-MM" ),
+    "Quarter", "Q" & QUARTER ( [Date] )
+)
+
+// Measures: Modeling > New measure, one at a time.
+Total Sales = CALCULATE ( SUM ( sales_fact[net_sales] ), sales_fact[status] = "Completed" )
+Total Orders = CALCULATE ( DISTINCTCOUNT ( sales_fact[order_id] ), sales_fact[status] = "Completed" )
+Avg Order Value = DIVIDE ( [Total Sales], [Total Orders] )
+Units Sold = CALCULATE ( SUM ( sales_fact[quantity] ), sales_fact[status] = "Completed" )
+Customers = CALCULATE ( DISTINCTCOUNT ( sales_fact[customer_id] ), sales_fact[status] = "Completed" )
+Gross Profit = CALCULATE ( SUM ( sales_fact[profit] ), sales_fact[status] = "Completed" )
+Gross Margin % = DIVIDE ( [Gross Profit], [Total Sales] )
+Sales Previous Year = CALCULATE ( [Total Sales], SAMEPERIODLASTYEAR ( DimDate[Date] ) )
+YoY Growth % = IF ( NOT ISBLANK ( [Sales Previous Year] ), DIVIDE ( [Total Sales] - [Sales Previous Year], [Sales Previous Year] ) )
+Sales Share % = DIVIDE ( [Total Sales], CALCULATE ( [Total Sales], ALLSELECTED () ) )
+Lost Order Value = CALCULATE ( SUM ( sales_fact[net_sales] ), sales_fact[status] IN { "Returned", "Cancelled" } )
